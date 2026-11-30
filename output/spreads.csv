@@ -1823,7 +1823,7 @@ Bitcoin / Gold ratio,20261126,17.1092
 Bitcoin / Gold ratio,20261127,16.4486
 Bitcoin / Gold ratio,20261128,16.2989
 Bitcoin / Gold ratio,20261129,16.4742
-Bitcoin / Gold ratio,20261130,16.1622
+Bitcoin / Gold ratio,20261130,16.3319
 High yield spread,20231204,3.8
 High yield spread,20231205,3.8
 High yield spread,20231206,3.79
@@ -2606,6 +2606,7 @@ High yield spread,20261123,3.63
 High yield spread,20261124,3.72
 High yield spread,20261125,3.77
 High yield spread,20261126,3.77
+High yield spread,20261127,3.68
 Investment grade spread,20231204,1.1
 Investment grade spread,20231205,1.11
 Investment grade spread,20231206,1.12
@@ -3387,6 +3388,7 @@ Investment grade spread,20261123,0.97
 Investment grade spread,20261124,0.98
 Investment grade spread,20261125,0.99
 Investment grade spread,20261126,0.99
+Investment grade spread,20261127,0.97
 US 10y real yield (TIPS),20231204,2.07
 US 10y real yield (TIPS),20231205,2.01
 US 10y real yield (TIPS),20231206,1.98
@@ -4132,6 +4134,7 @@ US 10y real yield (TIPS),20261123,2.79
 US 10y real yield (TIPS),20261124,2.79
 US 10y real yield (TIPS),20261125,2.73
 US 10y real yield (TIPS),20261127,2.79
+US 10y real yield (TIPS),20261130,2.78
 US 10y breakeven inflation,20231204,2.21
 US 10y breakeven inflation,20231205,2.17
 US 10y breakeven inflation,20231206,2.14
@@ -4877,3 +4880,4 @@ US 10y breakeven inflation,20261123,2.13
 US 10y breakeven inflation,20261124,2.12
 US 10y breakeven inflation,20261125,2.12
 US 10y breakeven inflation,20261127,2.15
+US 10y breakeven inflation,20261130,2.15
