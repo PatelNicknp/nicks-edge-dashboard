@@ -1,55 +1,55 @@
 symbol,flag,high_impact,medium_impact,banner,checked_pt,checked_pt_sort
-EURGBP,medium,None in the next 24 hours,EUR German Prelim CPI m/m Sun 11:29 PM PT | EUR ECB President Lagarde Speaks Mon 6:30 AM PT (+1 more),Lighter news risk: EUR German Prelim CPI m/m Sun 11:29 PM PT | EUR ECB President Lagarde Speaks Mon 6:30 AM PT (+1 more),Sun 2026-11-29 12:51 PM PT,202611291251
-EURAUD,medium,None in the next 24 hours,EUR German Prelim CPI m/m Sun 11:29 PM PT | EUR ECB President Lagarde Speaks Mon 6:30 AM PT (+1 more),Lighter news risk: EUR German Prelim CPI m/m Sun 11:29 PM PT | EUR ECB President Lagarde Speaks Mon 6:30 AM PT (+1 more),Sun 2026-11-29 12:51 PM PT,202611291251
-EURNZD,medium,None in the next 24 hours,EUR German Prelim CPI m/m Sun 11:29 PM PT | EUR ECB President Lagarde Speaks Mon 6:30 AM PT (+1 more),Lighter news risk: EUR German Prelim CPI m/m Sun 11:29 PM PT | EUR ECB President Lagarde Speaks Mon 6:30 AM PT (+1 more),Sun 2026-11-29 12:51 PM PT,202611291251
-EURUSD,medium,None in the next 24 hours,EUR German Prelim CPI m/m Sun 11:29 PM PT | EUR ECB President Lagarde Speaks Mon 6:30 AM PT (+1 more),Lighter news risk: EUR German Prelim CPI m/m Sun 11:29 PM PT | EUR ECB President Lagarde Speaks Mon 6:30 AM PT (+1 more),Sun 2026-11-29 12:51 PM PT,202611291251
-EURCAD,HIGH,CAD GDP m/m Mon 5:30 AM PT,EUR German Prelim CPI m/m Sun 11:29 PM PT | EUR ECB President Lagarde Speaks Mon 6:30 AM PT (+1 more),News risk: CAD GDP m/m Mon 5:30 AM PT,Sun 2026-11-29 12:51 PM PT,202611291251
-EURCHF,medium,None in the next 24 hours,EUR German Prelim CPI m/m Sun 11:29 PM PT | EUR ECB President Lagarde Speaks Mon 6:30 AM PT (+1 more),Lighter news risk: EUR German Prelim CPI m/m Sun 11:29 PM PT | EUR ECB President Lagarde Speaks Mon 6:30 AM PT (+1 more),Sun 2026-11-29 12:51 PM PT,202611291251
-EURJPY,HIGH,JPY BOJ Gov Ueda Speaks Sun 5:05 PM PT,EUR German Prelim CPI m/m Sun 11:29 PM PT | EUR ECB President Lagarde Speaks Mon 6:30 AM PT (+1 more),News risk: JPY BOJ Gov Ueda Speaks Sun 5:05 PM PT,Sun 2026-11-29 12:51 PM PT,202611291251
-GBPAUD,none,None in the next 24 hours,,No high-impact news in the next 24 hours,Sun 2026-11-29 12:51 PM PT,202611291251
-GBPNZD,none,None in the next 24 hours,,No high-impact news in the next 24 hours,Sun 2026-11-29 12:51 PM PT,202611291251
-GBPUSD,none,None in the next 24 hours,,No high-impact news in the next 24 hours,Sun 2026-11-29 12:51 PM PT,202611291251
-GBPCAD,HIGH,CAD GDP m/m Mon 5:30 AM PT,,News risk: CAD GDP m/m Mon 5:30 AM PT,Sun 2026-11-29 12:51 PM PT,202611291251
-GBPCHF,none,None in the next 24 hours,,No high-impact news in the next 24 hours,Sun 2026-11-29 12:51 PM PT,202611291251
-GBPJPY,HIGH,JPY BOJ Gov Ueda Speaks Sun 5:05 PM PT,,News risk: JPY BOJ Gov Ueda Speaks Sun 5:05 PM PT,Sun 2026-11-29 12:51 PM PT,202611291251
-AUDNZD,none,None in the next 24 hours,,No high-impact news in the next 24 hours,Sun 2026-11-29 12:51 PM PT,202611291251
-AUDUSD,none,None in the next 24 hours,,No high-impact news in the next 24 hours,Sun 2026-11-29 12:51 PM PT,202611291251
-AUDCAD,HIGH,CAD GDP m/m Mon 5:30 AM PT,,News risk: CAD GDP m/m Mon 5:30 AM PT,Sun 2026-11-29 12:51 PM PT,202611291251
-AUDCHF,none,None in the next 24 hours,,No high-impact news in the next 24 hours,Sun 2026-11-29 12:51 PM PT,202611291251
-AUDJPY,HIGH,JPY BOJ Gov Ueda Speaks Sun 5:05 PM PT,,News risk: JPY BOJ Gov Ueda Speaks Sun 5:05 PM PT,Sun 2026-11-29 12:51 PM PT,202611291251
-NZDUSD,none,None in the next 24 hours,,No high-impact news in the next 24 hours,Sun 2026-11-29 12:51 PM PT,202611291251
-NZDCAD,HIGH,CAD GDP m/m Mon 5:30 AM PT,,News risk: CAD GDP m/m Mon 5:30 AM PT,Sun 2026-11-29 12:51 PM PT,202611291251
-NZDCHF,none,None in the next 24 hours,,No high-impact news in the next 24 hours,Sun 2026-11-29 12:51 PM PT,202611291251
-NZDJPY,HIGH,JPY BOJ Gov Ueda Speaks Sun 5:05 PM PT,,News risk: JPY BOJ Gov Ueda Speaks Sun 5:05 PM PT,Sun 2026-11-29 12:51 PM PT,202611291251
-USDCAD,HIGH,CAD GDP m/m Mon 5:30 AM PT,,News risk: CAD GDP m/m Mon 5:30 AM PT,Sun 2026-11-29 12:51 PM PT,202611291251
-USDCHF,none,None in the next 24 hours,,No high-impact news in the next 24 hours,Sun 2026-11-29 12:51 PM PT,202611291251
-USDJPY,HIGH,JPY BOJ Gov Ueda Speaks Sun 5:05 PM PT,,News risk: JPY BOJ Gov Ueda Speaks Sun 5:05 PM PT,Sun 2026-11-29 12:51 PM PT,202611291251
-CADCHF,HIGH,CAD GDP m/m Mon 5:30 AM PT,,News risk: CAD GDP m/m Mon 5:30 AM PT,Sun 2026-11-29 12:51 PM PT,202611291251
-CADJPY,HIGH,JPY BOJ Gov Ueda Speaks Sun 5:05 PM PT | CAD GDP m/m Mon 5:30 AM PT,,News risk: JPY BOJ Gov Ueda Speaks Sun 5:05 PM PT | CAD GDP m/m Mon 5:30 AM PT,Sun 2026-11-29 12:51 PM PT,202611291251
-CHFJPY,HIGH,JPY BOJ Gov Ueda Speaks Sun 5:05 PM PT,,News risk: JPY BOJ Gov Ueda Speaks Sun 5:05 PM PT,Sun 2026-11-29 12:51 PM PT,202611291251
-USDZAR,none,None in the next 24 hours,,No high-impact news in the next 24 hours,Sun 2026-11-29 12:51 PM PT,202611291251
-EUR Index,medium,None in the next 24 hours,EUR German Prelim CPI m/m Sun 11:29 PM PT | EUR ECB President Lagarde Speaks Mon 6:30 AM PT (+1 more),Lighter news risk: EUR German Prelim CPI m/m Sun 11:29 PM PT | EUR ECB President Lagarde Speaks Mon 6:30 AM PT (+1 more),Sun 2026-11-29 12:51 PM PT,202611291251
-GBP Index,none,None in the next 24 hours,,No high-impact news in the next 24 hours,Sun 2026-11-29 12:51 PM PT,202611291251
-AUD Index,none,None in the next 24 hours,,No high-impact news in the next 24 hours,Sun 2026-11-29 12:51 PM PT,202611291251
-NZD Index,none,None in the next 24 hours,,No high-impact news in the next 24 hours,Sun 2026-11-29 12:51 PM PT,202611291251
-USD Index,none,None in the next 24 hours,,No high-impact news in the next 24 hours,Sun 2026-11-29 12:51 PM PT,202611291251
-CAD Index,HIGH,CAD GDP m/m Mon 5:30 AM PT,,News risk: CAD GDP m/m Mon 5:30 AM PT,Sun 2026-11-29 12:51 PM PT,202611291251
-CHF Index,none,None in the next 24 hours,,No high-impact news in the next 24 hours,Sun 2026-11-29 12:51 PM PT,202611291251
-JPY Index,HIGH,JPY BOJ Gov Ueda Speaks Sun 5:05 PM PT,,News risk: JPY BOJ Gov Ueda Speaks Sun 5:05 PM PT,Sun 2026-11-29 12:51 PM PT,202611291251
-SPX500,none,None in the next 24 hours,,No high-impact news in the next 24 hours,Sun 2026-11-29 12:51 PM PT,202611291251
-NAS100,none,None in the next 24 hours,,No high-impact news in the next 24 hours,Sun 2026-11-29 12:51 PM PT,202611291251
-DOW,none,None in the next 24 hours,,No high-impact news in the next 24 hours,Sun 2026-11-29 12:51 PM PT,202611291251
-CHINA50,none,None in the next 24 hours,,No high-impact news in the next 24 hours,Sun 2026-11-29 12:51 PM PT,202611291251
-GER40,medium,None in the next 24 hours,EUR German Prelim CPI m/m Sun 11:29 PM PT | EUR ECB President Lagarde Speaks Mon 6:30 AM PT (+1 more),Lighter news risk: EUR German Prelim CPI m/m Sun 11:29 PM PT | EUR ECB President Lagarde Speaks Mon 6:30 AM PT (+1 more),Sun 2026-11-29 12:51 PM PT,202611291251
-UK100,none,None in the next 24 hours,,No high-impact news in the next 24 hours,Sun 2026-11-29 12:51 PM PT,202611291251
-JPN225,HIGH,JPY BOJ Gov Ueda Speaks Sun 5:05 PM PT,,News risk: JPY BOJ Gov Ueda Speaks Sun 5:05 PM PT,Sun 2026-11-29 12:51 PM PT,202611291251
-GOLD,none,None in the next 24 hours,,No high-impact news in the next 24 hours,Sun 2026-11-29 12:51 PM PT,202611291251
-SILVER,none,None in the next 24 hours,,No high-impact news in the next 24 hours,Sun 2026-11-29 12:51 PM PT,202611291251
-USOIL,none,None in the next 24 hours,,No high-impact news in the next 24 hours,Sun 2026-11-29 12:51 PM PT,202611291251
-BTCUSD,none,None in the next 24 hours,,No high-impact news in the next 24 hours,Sun 2026-11-29 12:51 PM PT,202611291251
-US10T,none,None in the next 24 hours,,No high-impact news in the next 24 hours,Sun 2026-11-29 12:51 PM PT,202611291251
-RUSSELL,none,None in the next 24 hours,,No high-impact news in the next 24 hours,Sun 2026-11-29 12:51 PM PT,202611291251
-PLATINUM,none,None in the next 24 hours,,No high-impact news in the next 24 hours,Sun 2026-11-29 12:51 PM PT,202611291251
-COPPER,none,None in the next 24 hours,,No high-impact news in the next 24 hours,Sun 2026-11-29 12:51 PM PT,202611291251
-NATGAS,none,None in the next 24 hours,,No high-impact news in the next 24 hours,Sun 2026-11-29 12:51 PM PT,202611291251
-ETHUSD,none,None in the next 24 hours,,No high-impact news in the next 24 hours,Sun 2026-11-29 12:51 PM PT,202611291251
+EURGBP,medium,None in the next 24 hours,EUR German Prelim CPI m/m Sun 11:29 PM PT | EUR ECB President Lagarde Speaks Mon 6:30 AM PT (+1 more),Lighter news risk: EUR German Prelim CPI m/m Sun 11:29 PM PT | EUR ECB President Lagarde Speaks Mon 6:30 AM PT (+1 more),Sun 2026-11-29 05:36 PM PT,202611291736
+EURAUD,medium,None in the next 24 hours,EUR German Prelim CPI m/m Sun 11:29 PM PT | EUR ECB President Lagarde Speaks Mon 6:30 AM PT (+1 more),Lighter news risk: EUR German Prelim CPI m/m Sun 11:29 PM PT | EUR ECB President Lagarde Speaks Mon 6:30 AM PT (+1 more),Sun 2026-11-29 05:36 PM PT,202611291736
+EURNZD,medium,None in the next 24 hours,EUR German Prelim CPI m/m Sun 11:29 PM PT | EUR ECB President Lagarde Speaks Mon 6:30 AM PT (+1 more),Lighter news risk: EUR German Prelim CPI m/m Sun 11:29 PM PT | EUR ECB President Lagarde Speaks Mon 6:30 AM PT (+1 more),Sun 2026-11-29 05:36 PM PT,202611291736
+EURUSD,medium,None in the next 24 hours,EUR German Prelim CPI m/m Sun 11:29 PM PT | EUR ECB President Lagarde Speaks Mon 6:30 AM PT (+1 more),Lighter news risk: EUR German Prelim CPI m/m Sun 11:29 PM PT | EUR ECB President Lagarde Speaks Mon 6:30 AM PT (+1 more),Sun 2026-11-29 05:36 PM PT,202611291736
+EURCAD,HIGH,CAD GDP m/m Mon 5:30 AM PT,EUR German Prelim CPI m/m Sun 11:29 PM PT | EUR ECB President Lagarde Speaks Mon 6:30 AM PT (+1 more),News risk: CAD GDP m/m Mon 5:30 AM PT,Sun 2026-11-29 05:36 PM PT,202611291736
+EURCHF,medium,None in the next 24 hours,EUR German Prelim CPI m/m Sun 11:29 PM PT | EUR ECB President Lagarde Speaks Mon 6:30 AM PT (+1 more),Lighter news risk: EUR German Prelim CPI m/m Sun 11:29 PM PT | EUR ECB President Lagarde Speaks Mon 6:30 AM PT (+1 more),Sun 2026-11-29 05:36 PM PT,202611291736
+EURJPY,medium,None in the next 24 hours,EUR German Prelim CPI m/m Sun 11:29 PM PT | EUR ECB President Lagarde Speaks Mon 6:30 AM PT (+1 more),Lighter news risk: EUR German Prelim CPI m/m Sun 11:29 PM PT | EUR ECB President Lagarde Speaks Mon 6:30 AM PT (+1 more),Sun 2026-11-29 05:36 PM PT,202611291736
+GBPAUD,none,None in the next 24 hours,,No high-impact news in the next 24 hours,Sun 2026-11-29 05:36 PM PT,202611291736
+GBPNZD,none,None in the next 24 hours,,No high-impact news in the next 24 hours,Sun 2026-11-29 05:36 PM PT,202611291736
+GBPUSD,none,None in the next 24 hours,,No high-impact news in the next 24 hours,Sun 2026-11-29 05:36 PM PT,202611291736
+GBPCAD,HIGH,CAD GDP m/m Mon 5:30 AM PT,,News risk: CAD GDP m/m Mon 5:30 AM PT,Sun 2026-11-29 05:36 PM PT,202611291736
+GBPCHF,none,None in the next 24 hours,,No high-impact news in the next 24 hours,Sun 2026-11-29 05:36 PM PT,202611291736
+GBPJPY,none,None in the next 24 hours,,No high-impact news in the next 24 hours,Sun 2026-11-29 05:36 PM PT,202611291736
+AUDNZD,none,None in the next 24 hours,,No high-impact news in the next 24 hours,Sun 2026-11-29 05:36 PM PT,202611291736
+AUDUSD,none,None in the next 24 hours,,No high-impact news in the next 24 hours,Sun 2026-11-29 05:36 PM PT,202611291736
+AUDCAD,HIGH,CAD GDP m/m Mon 5:30 AM PT,,News risk: CAD GDP m/m Mon 5:30 AM PT,Sun 2026-11-29 05:36 PM PT,202611291736
+AUDCHF,none,None in the next 24 hours,,No high-impact news in the next 24 hours,Sun 2026-11-29 05:36 PM PT,202611291736
+AUDJPY,none,None in the next 24 hours,,No high-impact news in the next 24 hours,Sun 2026-11-29 05:36 PM PT,202611291736
+NZDUSD,none,None in the next 24 hours,,No high-impact news in the next 24 hours,Sun 2026-11-29 05:36 PM PT,202611291736
+NZDCAD,HIGH,CAD GDP m/m Mon 5:30 AM PT,,News risk: CAD GDP m/m Mon 5:30 AM PT,Sun 2026-11-29 05:36 PM PT,202611291736
+NZDCHF,none,None in the next 24 hours,,No high-impact news in the next 24 hours,Sun 2026-11-29 05:36 PM PT,202611291736
+NZDJPY,none,None in the next 24 hours,,No high-impact news in the next 24 hours,Sun 2026-11-29 05:36 PM PT,202611291736
+USDCAD,HIGH,CAD GDP m/m Mon 5:30 AM PT,,News risk: CAD GDP m/m Mon 5:30 AM PT,Sun 2026-11-29 05:36 PM PT,202611291736
+USDCHF,none,None in the next 24 hours,,No high-impact news in the next 24 hours,Sun 2026-11-29 05:36 PM PT,202611291736
+USDJPY,none,None in the next 24 hours,,No high-impact news in the next 24 hours,Sun 2026-11-29 05:36 PM PT,202611291736
+CADCHF,HIGH,CAD GDP m/m Mon 5:30 AM PT,,News risk: CAD GDP m/m Mon 5:30 AM PT,Sun 2026-11-29 05:36 PM PT,202611291736
+CADJPY,HIGH,CAD GDP m/m Mon 5:30 AM PT,,News risk: CAD GDP m/m Mon 5:30 AM PT,Sun 2026-11-29 05:36 PM PT,202611291736
+CHFJPY,none,None in the next 24 hours,,No high-impact news in the next 24 hours,Sun 2026-11-29 05:36 PM PT,202611291736
+USDZAR,none,None in the next 24 hours,,No high-impact news in the next 24 hours,Sun 2026-11-29 05:36 PM PT,202611291736
+EUR Index,medium,None in the next 24 hours,EUR German Prelim CPI m/m Sun 11:29 PM PT | EUR ECB President Lagarde Speaks Mon 6:30 AM PT (+1 more),Lighter news risk: EUR German Prelim CPI m/m Sun 11:29 PM PT | EUR ECB President Lagarde Speaks Mon 6:30 AM PT (+1 more),Sun 2026-11-29 05:36 PM PT,202611291736
+GBP Index,none,None in the next 24 hours,,No high-impact news in the next 24 hours,Sun 2026-11-29 05:36 PM PT,202611291736
+AUD Index,none,None in the next 24 hours,,No high-impact news in the next 24 hours,Sun 2026-11-29 05:36 PM PT,202611291736
+NZD Index,none,None in the next 24 hours,,No high-impact news in the next 24 hours,Sun 2026-11-29 05:36 PM PT,202611291736
+USD Index,none,None in the next 24 hours,,No high-impact news in the next 24 hours,Sun 2026-11-29 05:36 PM PT,202611291736
+CAD Index,HIGH,CAD GDP m/m Mon 5:30 AM PT,,News risk: CAD GDP m/m Mon 5:30 AM PT,Sun 2026-11-29 05:36 PM PT,202611291736
+CHF Index,none,None in the next 24 hours,,No high-impact news in the next 24 hours,Sun 2026-11-29 05:36 PM PT,202611291736
+JPY Index,none,None in the next 24 hours,,No high-impact news in the next 24 hours,Sun 2026-11-29 05:36 PM PT,202611291736
+SPX500,none,None in the next 24 hours,,No high-impact news in the next 24 hours,Sun 2026-11-29 05:36 PM PT,202611291736
+NAS100,none,None in the next 24 hours,,No high-impact news in the next 24 hours,Sun 2026-11-29 05:36 PM PT,202611291736
+DOW,none,None in the next 24 hours,,No high-impact news in the next 24 hours,Sun 2026-11-29 05:36 PM PT,202611291736
+CHINA50,none,None in the next 24 hours,,No high-impact news in the next 24 hours,Sun 2026-11-29 05:36 PM PT,202611291736
+GER40,medium,None in the next 24 hours,EUR German Prelim CPI m/m Sun 11:29 PM PT | EUR ECB President Lagarde Speaks Mon 6:30 AM PT (+1 more),Lighter news risk: EUR German Prelim CPI m/m Sun 11:29 PM PT | EUR ECB President Lagarde Speaks Mon 6:30 AM PT (+1 more),Sun 2026-11-29 05:36 PM PT,202611291736
+UK100,none,None in the next 24 hours,,No high-impact news in the next 24 hours,Sun 2026-11-29 05:36 PM PT,202611291736
+JPN225,none,None in the next 24 hours,,No high-impact news in the next 24 hours,Sun 2026-11-29 05:36 PM PT,202611291736
+GOLD,none,None in the next 24 hours,,No high-impact news in the next 24 hours,Sun 2026-11-29 05:36 PM PT,202611291736
+SILVER,none,None in the next 24 hours,,No high-impact news in the next 24 hours,Sun 2026-11-29 05:36 PM PT,202611291736
+USOIL,none,None in the next 24 hours,,No high-impact news in the next 24 hours,Sun 2026-11-29 05:36 PM PT,202611291736
+BTCUSD,none,None in the next 24 hours,,No high-impact news in the next 24 hours,Sun 2026-11-29 05:36 PM PT,202611291736
+US10T,none,None in the next 24 hours,,No high-impact news in the next 24 hours,Sun 2026-11-29 05:36 PM PT,202611291736
+RUSSELL,none,None in the next 24 hours,,No high-impact news in the next 24 hours,Sun 2026-11-29 05:36 PM PT,202611291736
+PLATINUM,none,None in the next 24 hours,,No high-impact news in the next 24 hours,Sun 2026-11-29 05:36 PM PT,202611291736
+COPPER,none,None in the next 24 hours,,No high-impact news in the next 24 hours,Sun 2026-11-29 05:36 PM PT,202611291736
+NATGAS,none,None in the next 24 hours,,No high-impact news in the next 24 hours,Sun 2026-11-29 05:36 PM PT,202611291736
+ETHUSD,none,None in the next 24 hours,,No high-impact news in the next 24 hours,Sun 2026-11-29 05:36 PM PT,202611291736
