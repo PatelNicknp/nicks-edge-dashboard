@@ -35,15 +35,15 @@ UK,Jobs,Employment change,Employment Change 3M/3M,20261117,156K,,102K,,0,higher,
 UK,Jobs,Unemployment rate,Unemployment Rate,20261117,4.6%,4.7%,4.7%,-0.1,1,lower,ok
 UK,Jobs,Jobless claims,Claimant Count Change,20261117,33.2K,25.4K,9.8K,7800.0,-1,lower,ok
 JP,Growth,GDP,GDP,20261115,0.0%,0.1%,0.4%,-0.1,-1,higher,ok
-JP,Growth,Manufacturing PMI,S&P Global Manufacturing PMI,20261123,53.7,53.5,53.3,0.2,1,higher,ok
+JP,Growth,Manufacturing PMI,S&P Global Manufacturing PMI,20261130,53.6,53.7,53.7,-0.1,-1,higher,ok
 JP,Growth,Services PMI,S&P Global Services PMI,20261123,50.5,,51.7,,0,higher,no forecast
 JP,Growth,Retail sales,Retail Sales,20261129,3.6%,2.7%,2.4%,0.9,1,higher,ok
 JP,Growth,Consumer confidence,Household Confidence,20261029,35.0,35.1,35.4,-0.1,-1,higher,ok
 JP,Inflation,CPI y/y,National Core CPI,20261119,2.2%,2.3%,2.1%,-0.1,-1,higher,ok
 JP,Inflation,PPI y/y,PPI,20261111,7.1%,6.5%,6.8%,0.6,1,higher,ok
 JP,Inflation,Interest rate,BoJ Interest Rate Decision,20261029,1.25%,1.25%,1.25%,0.0,0,higher,ok
-JP,Jobs,Employment change,Jobs/applications ratio,20261029,1.19,1.18,1.18,0.01,1,higher,ok
-JP,Jobs,Unemployment rate,Unemployment Rate,20261029,2.4%,2.5%,2.5%,-0.1,1,lower,ok
+JP,Jobs,Employment change,Jobs/applications ratio,20261130,1.19,1.19,1.19,0.0,0,higher,ok
+JP,Jobs,Unemployment rate,Unemployment Rate,20261130,2.4%,2.4%,2.4%,0.0,0,lower,ok
 CH,Growth,GDP,GDP,20261130,-0.1%,0.2%,1.7%,-0.3,-1,higher,ok
 CH,Growth,Manufacturing PMI,procure.ch Manufacturing PMI,20261102,56.7,55.3,55.3,1.4,1,higher,ok
 CH,Growth,Retail sales,Retail Sales,20261102,1.6%,3.0%,3.9%,-1.4,-1,higher,ok
