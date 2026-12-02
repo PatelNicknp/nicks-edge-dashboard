@@ -22,7 +22,7 @@ EZ,Inflation,CPI y/y,CPI,20261201,3.7%,3.8%,4.0%,-0.1,-1,higher,ok
 EZ,Inflation,PPI y/y,PPI,20261105,11.1%,10.9%,8.3%,0.2,1,higher,ok
 EZ,Inflation,Interest rate,Deposit Facility Rate,20261029,2.50%,2.50%,2.50%,0.0,0,higher,ok
 EZ,Jobs,Employment change,Employment Change,20261113,0.1%,0.2%,0.1%,-0.1,-1,higher,ok
-EZ,Jobs,Unemployment rate,Unemployment Rate,20261030,6.5%,6.4%,6.5%,0.1,-1,lower,ok
+EZ,Jobs,Unemployment rate,Unemployment Rate,20261202,6.6%,6.5%,6.5%,0.1,-1,lower,ok
 UK,Growth,GDP,GDP,20261112,0.7%,0.7%,0.5%,0.0,0,higher,ok
 UK,Growth,Manufacturing PMI,S&P Global Manufacturing PMI,20261201,53.0,52.7,52.8,0.3,1,higher,ok
 UK,Growth,Services PMI,S&P Global Services PMI,20261123,52.0,53.0,52.8,-1.0,-1,higher,ok
@@ -38,7 +38,7 @@ JP,Growth,GDP,GDP,20261115,0.0%,0.1%,0.4%,-0.1,-1,higher,ok
 JP,Growth,Manufacturing PMI,S&P Global Manufacturing PMI,20261130,53.6,53.7,53.3,-0.1,-1,higher,ok
 JP,Growth,Services PMI,S&P Global Services PMI,20261123,50.5,,51.7,,0,higher,no forecast
 JP,Growth,Retail sales,Retail Sales,20261129,3.6%,2.7%,2.4%,0.9,1,higher,ok
-JP,Growth,Consumer confidence,Household Confidence,20261029,35.0,35.1,35.4,-0.1,-1,higher,ok
+JP,Growth,Consumer confidence,Household Confidence,20261202,34.5,34.6,35.0,-0.1,-1,higher,ok
 JP,Inflation,CPI y/y,National Core CPI,20261119,2.2%,2.3%,2.1%,-0.1,-1,higher,ok
 JP,Inflation,PPI y/y,PPI,20261111,7.1%,6.5%,6.8%,0.6,1,higher,ok
 JP,Inflation,Interest rate,BoJ Interest Rate Decision,20261029,1.25%,1.25%,1.25%,0.0,0,higher,ok
@@ -48,7 +48,7 @@ CH,Growth,GDP,GDP,20261130,-0.1%,0.2%,1.7%,-0.3,-1,higher,ok
 CH,Growth,Manufacturing PMI,procure.ch Manufacturing PMI,20261201,56.7,56.2,56.7,0.5,1,higher,ok
 CH,Growth,Retail sales,Retail Sales,20261201,3.8%,1.8%,2.0%,2.0,1,higher,ok
 CH,Growth,Consumer confidence,SECO Consumer Climate,20261106,-43,-35,-33,-8.0,-1,higher,ok
-CH,Inflation,CPI y/y,CPI,20261103,1.5%,1.3%,1.0%,0.2,1,higher,ok
+CH,Inflation,CPI y/y,CPI,20261202,-0.3%,-0.2%,0.2%,-0.1,-1,higher,ok
 CH,Inflation,PPI y/y,PPI,20261113,0.9%,0.2%,0.3%,0.7,1,higher,ok
 CH,Inflation,Interest rate,SNB Interest Rate Decision,20260924,0.00%,0.00%,0.00%,0.0,0,higher,ok
 CH,Jobs,Employment change,Employment Level,20261126,5.684M,,5.698M,,0,higher,no forecast
@@ -62,7 +62,7 @@ CA,Inflation,PPI y/y,IPPI,20261119,0.3%,0.4%,1.5%,-0.1,-1,higher,ok
 CA,Inflation,Interest rate,BoC Interest Rate Decision,20261028,2.50%,2.50%,2.25%,0.0,0,higher,ok
 CA,Jobs,Employment change,Employment Change,20261106,-4.7K,14.6K,-68.3K,-19300.0,-1,higher,ok
 CA,Jobs,Unemployment rate,Unemployment Rate,20261106,6.7%,6.5%,6.5%,0.2,-1,lower,ok
-AU,Growth,GDP,GDP,20260901,0.4%,0.3%,0.3%,0.1,1,higher,ok
+AU,Growth,GDP,GDP,20261201,0.3%,0.5%,0.5%,-0.2,-1,higher,ok
 AU,Growth,Manufacturing PMI,S&P Global Manufacturing PMI,20261130,49.1,48.7,49.6,0.4,1,higher,ok
 AU,Growth,Services PMI,S&P Global Services PMI,20261122,46.2,,48.5,,0,higher,no forecast
 AU,Growth,Consumer confidence,Westpac Consumer Sentiment,20261110,-2.7%,,-4.7%,,0,higher,no forecast
