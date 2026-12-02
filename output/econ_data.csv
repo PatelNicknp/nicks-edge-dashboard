@@ -12,7 +12,7 @@ US,Jobs,Employment change,Nonfarm Payrolls,20261106,165K,65K,60K,100000.0,1,high
 US,Jobs,Unemployment rate,Unemployment Rate,20261106,4.1%,4.2%,4.2%,-0.1,1,lower,ok
 US,Jobs,Jobless claims,Initial Jobless Claims,20261125,189K,201K,202K,-12000.0,1,lower,ok
 US,Jobs,JOLTS,JOLTS Job Openings,20261201,7.739M,7.440M,7.525M,299000.0,1,higher,ok
-US,Jobs,ADP,ADP Nonfarm Employment Change,20261104,86K,67K,86K,19000.0,1,higher,ok
+US,Jobs,ADP,ADP Nonfarm Employment Change,20261202,76K,80K,67K,-4000.0,-1,higher,ok
 EZ,Growth,GDP,GDP,20261113,0.4%,0.4%,0.6%,0.0,0,higher,ok
 EZ,Growth,Manufacturing PMI,HCOB Eurozone Manufacturing PMI,20261201,53.0,52.9,52.7,0.1,1,higher,ok
 EZ,Growth,Services PMI,HCOB Eurozone Services PMI,20261123,51.2,51.8,51.4,-0.6,-1,higher,ok
