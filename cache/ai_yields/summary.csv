@@ -1,10 +1,10 @@
 currency,kind,level,change_4w,as_of,compared_with,source,status,note,fetched
-EUR,2y,3.07,0.12,2026-12-04,2026-11-06,"Bundesbank, German 2-year Bund yield",OK,,2026-12-06 20:41
-GBP,2y,4.92,0.17,2026-12-04,one month earlier,"Trading Economics, UK 2-year gilt (Bank of England has no free daily 2-year file)",OK,,2026-12-06 20:41
-AUD,2y,4.668,-0.157,2026-12-02,2026-11-04,"Reserve Bank of Australia, 2-year government bond yield",OK,,2026-12-06 20:41
-NZD,2y,3.92,0.09,2026-12-07,one month earlier,"Trading Economics, NZ 2-year yield (RBNZ blocks automated downloads)",OK,,2026-12-06 20:41
-USD,2y,4.86,0.4,2026-12-03,2026-11-05,FRED DGS2,OK,,2026-12-06 20:41
-CAD,2y,3.45,0.28,2026-12-03,2026-11-05,"Bank of Canada, 2-year benchmark bond yield",OK,,2026-12-06 20:41
-CHF,2y,0.36,0.16,2026-12-04,one month earlier,"Trading Economics, Swiss 2-year yield (SNB daily file is not current)",OK,,2026-12-06 20:41
-JPY,2y,1.852,0.12,2026-12-04,2026-11-06,"Japan Ministry of Finance, 2-year JGB yield",OK,,2026-12-06 20:41
-ZAR,proxy,7.1,0.25,2026-10-01,2026-09-01,"FRED IR3TIB01ZAM156N, South Africa 3-month interbank rate (monthly), proxy",OK,"Monthly 3-month rate, last month against the month before. Not a 2-year yield.",2026-12-06 20:41
+EUR,2y,3.07,0.12,2026-12-04,2026-11-06,"Bundesbank, German 2-year Bund yield",OK,,2026-12-06 23:56
+GBP,2y,4.92,0.16,2026-12-06,one month earlier,"Trading Economics, UK 2-year gilt (Bank of England has no free daily 2-year file)",OK,,2026-12-06 23:56
+AUD,2y,4.668,-0.157,2026-12-02,2026-11-04,"Reserve Bank of Australia, 2-year government bond yield",OK,,2026-12-06 23:56
+NZD,2y,3.92,0.09,2026-12-07,one month earlier,"Trading Economics, NZ 2-year yield (RBNZ blocks automated downloads)",OK,,2026-12-06 23:56
+USD,2y,4.86,0.4,2026-12-03,2026-11-05,FRED DGS2,OK,,2026-12-06 23:56
+CAD,2y,3.45,0.28,2026-12-03,2026-11-05,"Bank of Canada, 2-year benchmark bond yield",OK,,2026-12-06 23:56
+CHF,2y,0.35,0.19,2026-12-07,one month earlier,"Trading Economics, Swiss 2-year yield (SNB daily file is not current)",OK,,2026-12-06 23:56
+JPY,2y,1.852,0.12,2026-12-04,2026-11-06,"Japan Ministry of Finance, 2-year JGB yield",OK,,2026-12-06 23:56
+ZAR,proxy,7.1,0.25,2026-10-01,2026-09-01,"FRED IR3TIB01ZAM156N, South Africa 3-month interbank rate (monthly), proxy",OK,"Monthly 3-month rate, last month against the month before. Not a 2-year yield.",2026-12-06 23:56

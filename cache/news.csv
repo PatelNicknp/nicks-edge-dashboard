@@ -30,6 +30,8 @@ Reserve Bank of NZ,2026-11-02 03:00,RBNZ registers Revolut as a bank in New Zeal
 Reserve Bank of NZ,2026-10-29 04:00,RBNZ appoints Director of Prudential Supervision,https://www.rbnz.govt.nz/news-and-events/news/2026/10/rbnz-appoints-director-of-prudential-supervision
 Reserve Bank of NZ,2026-10-27 04:00,OCR held at 2.75%,https://www.rbnz.govt.nz/news-and-events/news/2026/10/ocr-held-at-2-75-percent
 Reserve Bank of NZ,2026-10-18 04:00,New framework supports access to basic transaction services,https://www.rbnz.govt.nz/news-and-events/news/2026/10/new-framework-supports-access-to-basic-transaction-services
+Bank of Japan,2026-12-06 22:00,Amounts Outstanding in the Call Money Market (Nov.),http://www.boj.or.jp/en/statistics/market/short/call/call.xlsx
+Bank of Japan,2026-12-06 21:00,Consumption Activity Index,http://www.boj.or.jp/en/research/research_data/cai/index.htm
 Bank of Japan,2026-12-06 15:50,Monetary Base and the Bank of Japan's Transactions (Nov.),http://www.boj.or.jp/en/statistics/boj/other/mbt/mbt2611.pdf
 Bank of Japan,2026-12-06 15:50,Bank of Japan's Transactions with the Government (Nov.),http://www.boj.or.jp/en/statistics/boj/other/tseifu/release/2026/seifu2611.pdf
 Bank of Japan,2026-12-06 15:50,Market Operations by the Bank of Japan (Nov.),http://www.boj.or.jp/en/statistics/boj/fm/ope/m_release/2026/ope2611.xlsx
@@ -38,9 +40,7 @@ Bank of Japan,2026-12-02 15:50,Sources of Changes in Current Account Balances (P
 Bank of Japan,2026-12-02 00:00,Japanese Government Bonds Held by the Bank of Japan,http://www.boj.or.jp/en/statistics/boj/other/mei/release/2026/mei261130.xlsx
 Bank of Japan,2026-12-02 00:00,Collateral Accepted by the Bank of Japan (End of Nov.),http://www.boj.or.jp/en/statistics/boj/other/col/col2611.xlsx
 Bank of Japan,2026-12-01 17:00,Bank of Japan Accounts (November 30),http://www.boj.or.jp/en/statistics/boj/other/acmai/release/2026/ac261130.htm
-Bank of Japan,2026-12-01 15:50,Average Contract Interest Rates on Loans and Discounts (Oct.),http://www.boj.or.jp/en/statistics/dl/loan/yaku/yaku2610.pdf
-Bank of Japan,2026-12-01 15:50,Monetary Base (Nov.),http://www.boj.or.jp/en/statistics/boj/other/mb/mb.htm
-Investing.com Forex,2026-12-06 19:51,Asian currencies mixed as dollar holds near yearly highs ahead of policy decisions,https://www.investing.com/news/forex-news/asian-currencies-mixed-as-dollar-holds-near-yearly-highs-ahead-of-policy-decisions-5069906
+Investing.com Forex,2026-12-06 22:37,Asian currencies mixed as dollar holds near yearly highs ahead of policy decisions,https://www.investing.com/news/forex-news/asian-currencies-mixed-as-dollar-holds-near-yearly-highs-ahead-of-policy-decisions-5069906
 Investing.com Forex,2026-12-05 05:18,"Bitcoin down 13.8% at $41,399",https://www.investing.com/news/forex-news/bitcoin-down-138-at-41399-5068949
 Investing.com Forex,2026-12-04 14:08,Dollar retreats after US jobs data but gained for sixth straight week,https://www.investing.com/news/forex-news/dollar-at-20mth-high-ahead-of-payrolls-test-asia-fx-falls-on-rate-hike-jitters-5066151
 Investing.com Forex,2026-12-04 05:42,U.S. Treasury yields fall after shock payrolls contraction,https://www.investing.com/news/forex-news/german-bunds-rally-toward-3rd-weekly-gain-on-ai-selloff-payrolls-caution-5066502
@@ -62,11 +62,11 @@ CNBC Markets,2026-12-03 04:00,Bitcoin vs. AI: Inside the high-stakes competition
 CNBC Markets,2026-12-01 17:10,"Warren Buffett, the billionaire sage of investing, dies at age 96",https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html
 BBC Business,2026-12-06 20:25,New 23-hour-a-day Wall Street trading kicks off in Asia,https://www.bbc.co.uk/news/articles/cm7025epy6n3o?at_medium=RSS&at_campaign=rss
 BBC Business,2026-12-06 16:05,Will more budget airlines go bankrupt and ticket prices go up?,https://www.bbc.co.uk/news/articles/cklyew7pg22go?at_medium=RSS&at_campaign=rss
-BBC Business,2026-12-06 16:05,Dodging rounds and ditching impulse buys - three ways to save in December,https://www.bbc.co.uk/news/articles/cm5y1qvxlvedo?at_medium=RSS&at_campaign=rss
+BBC Business,2026-12-06 23:51,'You do you' - three ways to stop overspending in December,https://www.bbc.co.uk/news/articles/cm5y1qvxlvedo?at_medium=RSS&at_campaign=rss
 BBC Business,2026-12-06 06:43,Business secretary warns against laws to slow AI development,https://www.bbc.co.uk/news/articles/cwm2j1j8j2g1o?at_medium=RSS&at_campaign=rss
-BBC Business,2026-12-06 10:46,The powerful figures and detail behind Man City deception - over 958 pages,https://www.bbc.co.uk/sport/football/articles/c60rkx81qxg7o?at_medium=RSS&at_campaign=rss
-BBC Business,2026-12-06 16:28,"India's chipmaking ambitions are taking off, but the real challenge is ahead",https://www.bbc.co.uk/news/articles/c54gn3mwgx8no?at_medium=RSS&at_campaign=rss
 BBC Business,2026-12-05 17:04,Jensen Huang's Senate grilling may be just a preview for what big tech has coming,https://www.bbc.co.uk/news/articles/cmlywz07290po?at_medium=RSS&at_campaign=rss
+BBC Business,2026-12-06 16:28,India wants to be a chip powerhouse. What's standing in its way?,https://www.bbc.co.uk/news/articles/c54gn3mwgx8no?at_medium=RSS&at_campaign=rss
+BBC Business,2026-12-06 10:46,The powerful figures and detail behind Man City deception - over 958 pages,https://www.bbc.co.uk/sport/football/articles/c60rkx81qxg7o?at_medium=RSS&at_campaign=rss
 BBC Business,2026-12-05 16:57,Do you need a back-up bank account? Why millions of people already have one,https://www.bbc.co.uk/news/articles/c6174zezjlvzo?at_medium=RSS&at_campaign=rss
 BBC Business,2026-12-06 03:04,Two British men freed after 18 years in Dubai prison,https://www.bbc.co.uk/news/articles/c6x208vg39yvo?at_medium=RSS&at_campaign=rss
 BBC Business,2026-12-04 17:32,Warren Buffett made billions - here's what you can learn from his approach to money,https://www.bbc.co.uk/news/articles/ck879lwz3xl9o?at_medium=RSS&at_campaign=rss
