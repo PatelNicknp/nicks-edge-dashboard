@@ -91,7 +91,7 @@ CN,Inflation,Interest rate,PBoC Loan Prime Rate,20261119,3.00%,3.00%,3.00%,0.0,0
 CN,Jobs,Unemployment rate,Chinese Unemployment Rate,20261115,5.1%,5.2%,5.2%,-0.1,1,lower,ok
 ZA,Growth,GDP,GDP,20261201,1.1%,,1.0%,,0,higher,no forecast
 ZA,Growth,Manufacturing PMI,S&P Global Manufacturing PMI,20261203,48.8,,49.0,,0,higher,no forecast
-ZA,Growth,Retail sales,Retail Sales,20261118,2.4%,,3.2%,,0,higher,no forecast
+ZA,Growth,Retail sales,Retail Sales,20261209,2.1%,,2.5%,,0,higher,no forecast
 ZA,Inflation,CPI y/y,CPI,20261118,5.2%,5.2%,4.5%,0.0,0,higher,ok
 ZA,Inflation,PPI y/y,PPI,20261126,8.1%,,6.2%,,0,higher,no forecast
 ZA,Inflation,Interest rate,Interest Rate Decision,20261119,7.25%,7.25%,7.25%,0.0,0,higher,ok
