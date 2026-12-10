@@ -7,7 +7,7 @@ US,Growth,Consumer confidence,CB Consumer Confidence,20261124,103.3,92.4,91.9,10
 US,Inflation,CPI y/y,CPI,20261110,0.4%,0.3%,0.6%,0.1,1,higher,ok
 US,Inflation,PPI y/y,PPI,20261113,6.5%,6.6%,6.3%,-0.1,-1,higher,ok
 US,Inflation,PCE y/y,PCE Price index,20261125,3.8%,3.8%,3.7%,0.0,0,higher,ok
-US,Inflation,Interest rate,Fed Interest Rate Decision,20261028,4.00%,4.00%,4.00%,0.0,0,higher,ok
+US,Inflation,Interest rate,Fed Interest Rate Decision,20261209,4.25%,4.25%,4.00%,0.0,0,higher,ok
 US,Jobs,Employment change,Nonfarm Payrolls,20261204,-6K,92K,144K,-98000.0,-1,higher,ok
 US,Jobs,Unemployment rate,Unemployment Rate,20261204,4.0%,4.1%,4.1%,-0.1,1,lower,ok
 US,Jobs,Jobless claims,Initial Jobless Claims,20261203,181K,192K,191K,-11000.0,1,lower,ok
@@ -40,7 +40,7 @@ JP,Growth,Services PMI,S&P Global Services PMI,20261202,50.9,50.5,51.7,0.4,1,hig
 JP,Growth,Retail sales,Retail Sales,20261129,3.6%,2.7%,2.4%,0.9,1,higher,ok
 JP,Growth,Consumer confidence,Household Confidence,20261202,34.5,34.6,35.0,-0.1,-1,higher,ok
 JP,Inflation,CPI y/y,National Core CPI,20261119,2.2%,2.3%,2.1%,-0.1,-1,higher,ok
-JP,Inflation,PPI y/y,PPI,20261111,7.1%,6.5%,6.8%,0.6,1,higher,ok
+JP,Inflation,PPI y/y,PPI,20261209,7.7%,7.1%,7.4%,0.6,1,higher,ok
 JP,Inflation,Interest rate,BoJ Interest Rate Decision,20261029,1.25%,1.25%,1.25%,0.0,0,higher,ok
 JP,Jobs,Employment change,Jobs/applications ratio,20261130,1.19,1.19,1.19,0.0,0,higher,ok
 JP,Jobs,Unemployment rate,Unemployment Rate,20261130,2.4%,2.4%,2.4%,0.0,0,lower,ok
