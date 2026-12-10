@@ -70,11 +70,9 @@ Wed 2026-12-09 03:50 PM PT,202612091550,JPY,Low,BSI Manufacturing Index,8.2,7.6,
 Wed 2026-12-09 03:50 PM PT,202612091550,JPY,Low,PPI y/y,7.1%,7.1%,released,Forex Factory weekly feed
 Wed 2026-12-09 04:01 PM PT,202612091601,GBP,Low,RICS House Price Balance,-37%,-36%,released,Forex Factory weekly feed
 Wed 2026-12-09 11:00 PM PT,202612092300,EUR,Low,German Final CPI m/m,-0.5%,-0.5%,released,Forex Factory weekly feed
-Thu 2026-12-10 12:30 AM PT,202612100030,CHF,High,SNB Monetary Policy Assessment,,,upcoming,Forex Factory weekly feed
-Thu 2026-12-10 12:30 AM PT,202612100030,CHF,High,SNB Policy Rate,0.00%,0.00%,upcoming,Forex Factory weekly feed
-Thu 2026-12-10 01:00 AM PT,202612100100,CHF,High,SNB Press Conference,,,upcoming,Forex Factory weekly feed
-Thu 2026-12-10 01:03 AM PT,202612100103,CNY,Low,M2 Money Supply y/y,7.1%,7.1%,upcoming,Forex Factory weekly feed
-Thu 2026-12-10 01:03 AM PT,202612100103,CNY,Low,New Loans,220B,-100B,upcoming,Forex Factory weekly feed
+Thu 2026-12-10 12:30 AM PT,202612100030,CHF,High,SNB Monetary Policy Assessment,,,released,Forex Factory weekly feed
+Thu 2026-12-10 12:30 AM PT,202612100030,CHF,High,SNB Policy Rate,0.00%,0.00%,released,Forex Factory weekly feed
+Thu 2026-12-10 01:00 AM PT,202612100100,CHF,High,SNB Press Conference,,,released,Forex Factory weekly feed
 Thu 2026-12-10 02:15 AM PT,202612100215,EUR,Low,Eurogroup Meetings,,,upcoming,Forex Factory weekly feed
 Thu 2026-12-10 05:30 AM PT,202612100530,USD,High,Core CPI m/m,0.2%,0.3%,upcoming,Forex Factory weekly feed
 Thu 2026-12-10 05:30 AM PT,202612100530,USD,High,Core CPI y/y,2.9%,2.6%,upcoming,Forex Factory weekly feed
@@ -94,6 +92,8 @@ Thu 2026-12-10 11:00 PM PT,202612102300,GBP,Low,Industrial Production m/m,-0.1%,
 Thu 2026-12-10 11:00 PM PT,202612102300,GBP,Low,Manufacturing Production m/m,0.0%,0.7%,upcoming,Forex Factory weekly feed
 Thu 2026-12-10 11:45 PM PT,202612102345,EUR,Low,French Final CPI m/m,-0.7%,-0.7%,upcoming,Forex Factory weekly feed
 Fri 2026-12-11 01:00 AM PT,202612110100,EUR,Low,Italian Industrial Production m/m,-0.2%,1.2%,upcoming,Forex Factory weekly feed
+Fri 2026-12-11 01:03 AM PT,202612110103,CNY,Low,M2 Money Supply y/y,7.1%,7.1%,upcoming,Forex Factory weekly feed
+Fri 2026-12-11 01:03 AM PT,202612110103,CNY,Low,New Loans,220B,-100B,upcoming,Forex Factory weekly feed
 Fri 2026-12-11 01:30 AM PT,202612110130,GBP,Low,Consumer Inflation Expectations,,3.2%,upcoming,Forex Factory weekly feed
 Fri 2026-12-11 02:00 AM PT,202612110200,EUR,Low,Italian Quarterly Unemployment Rate,5.6%,5.6%,upcoming,Forex Factory weekly feed
 Fri 2026-12-11 02:15 AM PT,202612110215,EUR,Low,ECOFIN Meetings,,,upcoming,Forex Factory weekly feed
