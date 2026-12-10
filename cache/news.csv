@@ -30,6 +30,7 @@ Reserve Bank of NZ,2026-11-11 03:00,RBNZ Reverse Stress Test demonstrates resili
 Reserve Bank of NZ,2026-11-05 03:00,Reserve Bank files DCS disclosure charge against Westpac New Zealand Limited,https://www.rbnz.govt.nz/news-and-events/news/2026/11/reserve-bank-files-dcs-disclosure-charge-against-westpac-new-zealand-limited
 Reserve Bank of NZ,2026-11-02 03:00,RBNZ registers Revolut as a bank in New Zealand,https://www.rbnz.govt.nz/news-and-events/news/2026/11/rbnz-registers-revolut-as-a-bank-in-new-zealand
 Reserve Bank of NZ,2026-10-29 04:00,RBNZ appoints Director of Prudential Supervision,https://www.rbnz.govt.nz/news-and-events/news/2026/10/rbnz-appoints-director-of-prudential-supervision
+Bank of Japan,2026-12-09 23:30,Basic Figures on Fails (Nov.),http://www.boj.or.jp/en/statistics/set/bffail/sjgb2611.pdf
 Bank of Japan,2026-12-09 18:00,(Research Paper) IMES DPS: Estimating the Effects of Bank Lending Attitude on Corporate Credit: A Machine Learning Approach,http://www.boj.or.jp/en/research/imes/dps/dpse261210b.htm
 Bank of Japan,2026-12-09 18:00,(Research Paper) IMES DPS: Nonlinearities in Passive Demand Shocks: An Explainable AI Approach to the Bank of Japan's ETF Purchases,http://www.boj.or.jp/en/research/imes/dps/dpse261210a.htm
 Bank of Japan,2026-12-09 15:50,Corporate Goods Price Index (Nov.),http://www.boj.or.jp/en/statistics/pi/cgpi_release/cgpi2611.pdf
@@ -39,8 +40,7 @@ Bank of Japan,2026-12-07 17:00,Warning against Scams Using the Bank of Japan's N
 Bank of Japan,2026-12-07 15:50,Principal Figures of Financial Institutions (Nov.),http://www.boj.or.jp/en/statistics/dl/depo/kashi/kasi2611.pdf
 Bank of Japan,2026-12-06 22:00,Amounts Outstanding in the Call Money Market (Nov.),http://www.boj.or.jp/en/statistics/market/short/call/call.xlsx
 Bank of Japan,2026-12-06 21:00,Consumption Activity Index,http://www.boj.or.jp/en/research/research_data/cai/index.htm
-Bank of Japan,2026-12-06 15:50,Monetary Base and the Bank of Japan's Transactions (Nov.),http://www.boj.or.jp/en/statistics/boj/other/mbt/mbt2611.pdf
-Investing.com Forex,2026-12-09 20:05,Asia FX: Yen hovers near intervention zone as dollar firms after Fed hike,https://www.investing.com/news/forex-news/asia-fx-yen-hovers-near-intervention-zone-as-dollar-firms-after-fed-hike-5078107
+Investing.com Forex,2026-12-09 21:59,Asia FX: Yen steadies near 161 as dollar firms after Fed hike,https://www.investing.com/news/forex-news/asia-fx-yen-hovers-near-intervention-zone-as-dollar-firms-after-fed-hike-5078107
 Investing.com Forex,2026-12-09 11:26,Short-term U.S. Treasury yields turn higher as Fed signals more rate hikes in 2027,https://www.investing.com/news/forex-news/euro-yields-hold-near-4month-lows-ahead-of-fed-rate-call-5075615
 Investing.com Forex,2026-12-09 11:13,U.S. dollar jumps after Fed hikes key interest rate,https://www.investing.com/news/forex-news/asian-currencies-hold-steady-kiwi-gains-after-rbnz-hike-5075297
 Investing.com Forex,2026-12-08 14:32,Dollar clings near 21-month peak ahead of Fed; Aussie hovers near 1-year low,https://www.investing.com/news/forex-news/asian-currencies-mixed-as-dollar-firms-rba-holds-won-rally-reverses-5072440
@@ -50,6 +50,7 @@ Investing.com Forex,2026-12-08 05:29,U.S. yields edge higher ahead of auction an
 Investing.com Forex,2026-12-08 03:20,Sterling today: Pound steady as dollar braces for Fed decision,https://www.investing.com/news/forex-news/sterling-today-pound-steady-as-dollar-braces-for-fed-decision-5073145
 Investing.com Forex,2026-12-08 02:39,Citi sees USD/JPY intervention likely below 164 level,https://www.investing.com/news/forex-news/citi-sees-usdjpy-intervention-likely-below-164-level-93CH-5072995
 Investing.com Forex,2026-12-07 20:59,Aussie dollar near 1-yr low after RBA hold; ANZ flags earlier easing risks,https://www.investing.com/news/forex-news/aussie-dollar-near-1yr-low-after-rba-hold-anz-flags-earlier-easing-risks-5072488
+CNBC Markets,2026-12-09 23:24,"Chinese AI models lose ground as U.S. rivals dominate on performance, overcome cost gap",https://www.cnbc.com/2026/12/10/china-us-ai-race-costs.html
 CNBC Markets,2026-12-09 14:10,Here are the five key takeaways from the Fed rate decision and Warsh's press conference,https://www.cnbc.com/2026/12/09/fed-rate-decision-warshs-press-conference-takeaways.html
 CNBC Markets,2026-12-09 14:31,DoubleLine’s Gundlach warns of ‘classic signs of credit deterioration’ as Fed points to more rate hikes ahead,https://www.cnbc.com/2026/12/09/gundlach-credit-deterioration-fed-rate-hike.html
 CNBC Markets,2026-12-09 06:35,"Jamie Dimon, David Solomon to attend White House AI security meeting",https://www.cnbc.com/2026/12/09/white-house-ai-security-meeting.html
@@ -59,14 +60,13 @@ CNBC Markets,2026-12-07 12:42,The Fed's looming interest rate increase is the ea
 CNBC Markets,2026-12-08 09:01,Kalshi wants the Supreme Court to punt on sports prediction markets case,https://www.cnbc.com/2026/12/07/kalshi-wants-scotus-to-punt-on-sports-prediction-markets-case.html
 CNBC Markets,2026-12-06 16:52,China’s $3 trillion succession-planning test for Beijing’s ‘common prosperity’,https://www.cnbc.com/2026/12/07/china-wealth-succession-common-prosperity.html
 CNBC Markets,2026-12-05 08:58,Trump just signed a law to speed up energy projects. What it means for consumers and businesses,https://www.cnbc.com/2026/12/05/baaja-permitting-law-energy-data-centers.html
-CNBC Markets,2026-12-04 14:49,Odds that Jensen Huang departs Nvidia again rise after congressional testimony,https://www.cnbc.com/2026/12/04/odds-jensen-huang-departs-nvidia-again-rise-after-testimony.html
 BBC Business,2026-12-09 19:59,Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal,https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss
 BBC Business,2026-12-09 13:02,Federal Reserve hikes US interest rate and signals further rises likely in 2027,https://www.bbc.co.uk/news/articles/cxlylp5lg25vo?at_medium=RSS&at_campaign=rss
 BBC Business,2026-12-09 11:05,Businesses told to patch systems over vulnerability in Microsoft software,https://www.bbc.co.uk/news/articles/c6j9mpxz8e7go?at_medium=RSS&at_campaign=rss
 BBC Business,2026-12-09 11:19,NI numbers and account information stolen in Hargreaves Lansdown cyber-attack,https://www.bbc.co.uk/news/articles/c6vg2zw3z7wqo?at_medium=RSS&at_campaign=rss
-BBC Business,2026-12-09 09:45,Megaspeed denies links to man accused of diverting Nvidia chips to China,https://www.bbc.co.uk/news/articles/c6jd7pvllve8o?at_medium=RSS&at_campaign=rss
-BBC Business,2026-12-09 16:00,"More teetotallers, more trade wars - the woes facing California's wine industry",https://www.bbc.co.uk/news/articles/crx20e1vw5gno?at_medium=RSS&at_campaign=rss
-BBC Business,2026-12-09 12:30,UK government drops JCB from event after claims it sold diggers to Russia,https://www.bbc.co.uk/news/articles/cq1j62w4drdgo?at_medium=RSS&at_campaign=rss
 BBC Business,2026-12-09 15:05,"Can $34,000 buy you a decent job in China? This family thought so",https://www.bbc.co.uk/news/articles/cwx2e13md5k8o?at_medium=RSS&at_campaign=rss
-BBC Business,2026-12-09 13:05,Fed raises interest rates as Trump demands a cut - here's what it means,https://www.bbc.co.uk/news/articles/cr15jxzv4w24o?at_medium=RSS&at_campaign=rss
+BBC Business,2026-12-09 16:00,"More teetotallers, more trade wars - the woes facing California's wine industry",https://www.bbc.co.uk/news/articles/crx20e1vw5gno?at_medium=RSS&at_campaign=rss
 BBC Business,2026-12-09 06:44,Why the Man City scandal's been met by a wall of silence in Abu Dhabi,https://www.bbc.co.uk/news/articles/c5rmgpnkwr4xo?at_medium=RSS&at_campaign=rss
+BBC Business,2026-12-09 12:30,UK government drops JCB from event after claims it sold diggers to Russia,https://www.bbc.co.uk/news/articles/cq1j62w4drdgo?at_medium=RSS&at_campaign=rss
+BBC Business,2026-12-09 13:05,Fed raises interest rates as Trump demands a cut - here's what it means,https://www.bbc.co.uk/news/articles/cr15jxzv4w24o?at_medium=RSS&at_campaign=rss
+BBC Business,2026-12-09 09:45,Megaspeed denies links to man accused of diverting Nvidia chips to China,https://www.bbc.co.uk/news/articles/c6jd7pvllve8o?at_medium=RSS&at_campaign=rss
