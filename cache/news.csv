@@ -1,4 +1,5 @@
 source,published_pt,headline,link
+Federal Reserve,2026-12-10 08:45,Agencies issue final rules to modernize the regulatory capital framework and maintain the strength of the banking system,https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261210a.htm
 Federal Reserve,2026-12-09 11:00,Federal Reserve issues FOMC statement,https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm
 Federal Reserve,2026-12-09 11:00,Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting,https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm
 Federal Reserve,2026-12-04 13:30,Federal Reserve Board announces approval of application by First Bancorp,https://www.federalreserve.gov/newsevents/pressreleases/orders20261204a.htm
@@ -8,7 +9,6 @@ Federal Reserve,2026-11-25 12:00,Agencies announce dollar thresholds for applica
 Federal Reserve,2026-11-24 11:00,"Minutes of the Board's discount rate meetings on October 19 and October 28, 2026",https://www.federalreserve.gov/newsevents/pressreleases/monetary20261124a.htm
 Federal Reserve,2026-11-20 13:15,Federal Reserve announces College Fed Challenge winners,https://www.federalreserve.gov/newsevents/pressreleases/other20261120b.htm
 Federal Reserve,2026-11-20 07:00,Federal Reserve Board releases results from survey of senior financial officers at banks about their strategies and practices for managing reserve balances,https://www.federalreserve.gov/newsevents/pressreleases/other20261120a.htm
-Federal Reserve,2026-11-19 08:00,Federal Reserve Board issues enforcement action with former employee of First Security Bancorp,https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261119a.htm
 Bank of England,2026-12-09 07:00,First meeting of the Systemic Resilience Council,https://www.bankofengland.co.uk/news/2026/december/first-meeting-of-the-systemic-resilience-council
 Bank of England,2026-12-07 00:30,FCA and Bank of England set out path to transform UK wholesale markets through tokenisation,https://www.bankofengland.co.uk/news/2026/december/fca-and-bank-of-england-set-out-path-to-tranform-uk-wholesale-markets-through-tokenisation
 Bank of England,2026-12-04 04:00,Nathanaël Benjamin reappointed to the Financial Policy Committee,https://www.bankofengland.co.uk/news/2026/december/nathanael-benjamin-reappointed-to-the-financial-policy-committee
@@ -40,16 +40,16 @@ Bank of Japan,2026-12-07 17:00,Warning against Scams Using the Bank of Japan's N
 Bank of Japan,2026-12-07 15:50,Principal Figures of Financial Institutions (Nov.),http://www.boj.or.jp/en/statistics/dl/depo/kashi/kasi2611.pdf
 Bank of Japan,2026-12-06 22:00,Amounts Outstanding in the Call Money Market (Nov.),http://www.boj.or.jp/en/statistics/market/short/call/call.xlsx
 Bank of Japan,2026-12-06 21:00,Consumption Activity Index,http://www.boj.or.jp/en/research/research_data/cai/index.htm
-Investing.com Forex,2026-12-10 01:15,Global yields cling near multi-month lows as haven flows defy Fed hike,https://www.investing.com/news/forex-news/global-yields-cling-near-multimonth-lows-as-haven-flows-defy-fed-hike-5078455
-Investing.com Forex,2026-12-09 21:59,Asia FX: Yen steadies near 161 as dollar firms after Fed hike,https://www.investing.com/news/forex-news/asia-fx-yen-hovers-near-intervention-zone-as-dollar-firms-after-fed-hike-5078107
+Investing.com Forex,2026-12-10 05:40,Short-dated Treasury yields rise as CPI powers January Fed rate hike bets,https://www.investing.com/news/forex-news/global-yields-cling-near-multimonth-lows-as-haven-flows-defy-fed-hike-5078455
+Investing.com Forex,2026-12-10 04:12,Canadian dollar weakens as BoC signals pause,https://www.investing.com/news/forex-news/canadian-dollar-weakens-as-boc-signals-pause-5079062
+Investing.com Forex,2026-12-10 02:49,"RBNZ rate hike to 3% shifts NZD/AUD outlook, Citi says",https://www.investing.com/news/forex-news/rbnz-rate-hike-to-3-shifts-nzdaud-outlook-citi-says-93CH-5078735
+Investing.com Forex,2026-12-10 02:35,BofA warns ECB may tighten EUR liquidity with reserve requirement rise,https://www.investing.com/news/forex-news/bofa-warns-ecb-may-tighten-eur-liquidity-with-reserve-requirement-rise-93CH-5078713
+Investing.com Forex,2026-12-10 02:24,Dollar reclaims footing near 21-month high after hawkish Fed hike,https://www.investing.com/news/forex-news/asia-fx-yen-hovers-near-intervention-zone-as-dollar-firms-after-fed-hike-5078107
 Investing.com Forex,2026-12-09 11:26,Short-term U.S. Treasury yields turn higher as Fed signals more rate hikes in 2027,https://www.investing.com/news/forex-news/euro-yields-hold-near-4month-lows-ahead-of-fed-rate-call-5075615
 Investing.com Forex,2026-12-09 11:13,U.S. dollar jumps after Fed hikes key interest rate,https://www.investing.com/news/forex-news/asian-currencies-hold-steady-kiwi-gains-after-rbnz-hike-5075297
 Investing.com Forex,2026-12-08 14:32,Dollar clings near 21-month peak ahead of Fed; Aussie hovers near 1-year low,https://www.investing.com/news/forex-news/asian-currencies-mixed-as-dollar-firms-rba-holds-won-rally-reverses-5072440
 Investing.com Forex,2026-12-08 11:50,Nomura raises Bank of England rate hike forecast to three,https://www.investing.com/news/forex-news/nomura-raises-bank-of-england-rate-hike-forecast-to-three-93CH-5074505
 Investing.com Forex,2026-12-08 06:04,"Canadian dollar steadies as oil weighs, traders await central bank rate decisions",https://www.investing.com/news/forex-news/canadian-dollar-steadies-as-oil-weighs-traders-await-central-bank-rate-decisions-5073860
-Investing.com Forex,2026-12-08 05:29,U.S. yields edge higher ahead of auction and Fed decision,https://www.investing.com/news/forex-news/global-bonds-rally-as-rba-pause-and-tech-jitters-fuel-bids-ahead-of-fed-5072724
-Investing.com Forex,2026-12-08 03:20,Sterling today: Pound steady as dollar braces for Fed decision,https://www.investing.com/news/forex-news/sterling-today-pound-steady-as-dollar-braces-for-fed-decision-5073145
-Investing.com Forex,2026-12-08 02:39,Citi sees USD/JPY intervention likely below 164 level,https://www.investing.com/news/forex-news/citi-sees-usdjpy-intervention-likely-below-164-level-93CH-5072995
 CNBC Markets,2026-12-09 23:24,"Chinese AI models lose ground as U.S. rivals dominate on performance, overcome cost gap",https://www.cnbc.com/2026/12/10/china-us-ai-race-costs.html
 CNBC Markets,2026-12-09 14:10,Here are the five key takeaways from the Fed rate decision and Warsh's press conference,https://www.cnbc.com/2026/12/09/fed-rate-decision-warshs-press-conference-takeaways.html
 CNBC Markets,2026-12-09 14:31,DoubleLine’s Gundlach warns of ‘classic signs of credit deterioration’ as Fed points to more rate hikes ahead,https://www.cnbc.com/2026/12/09/gundlach-credit-deterioration-fed-rate-hike.html
@@ -59,14 +59,14 @@ CNBC Markets,2026-12-08 08:48,"Kalshi and Wall Street are building sports indexe
 CNBC Markets,2026-12-07 12:42,The Fed's looming interest rate increase is the easy part. What comes next will be harder,https://www.cnbc.com/2026/12/07/fed-rate-hike-december-2026-outlook.html
 CNBC Markets,2026-12-08 09:01,Kalshi wants the Supreme Court to punt on sports prediction markets case,https://www.cnbc.com/2026/12/07/kalshi-wants-scotus-to-punt-on-sports-prediction-markets-case.html
 CNBC Markets,2026-12-06 16:52,China’s $3 trillion succession-planning test for Beijing’s ‘common prosperity’,https://www.cnbc.com/2026/12/07/china-wealth-succession-common-prosperity.html
-CNBC Markets,2026-12-05 08:58,Trump just signed a law to speed up energy projects. What it means for consumers and businesses,https://www.cnbc.com/2026/12/05/baaja-permitting-law-energy-data-centers.html
-BBC Business,2026-12-10 01:49,Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal,https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss
-BBC Business,2026-12-10 00:18,Ofcom not 'shying away from fight' with tech firms on under-16s social media ban,https://www.bbc.co.uk/news/articles/c84gnypv12qxo?at_medium=RSS&at_campaign=rss
-BBC Business,2026-12-09 13:02,Federal Reserve hikes US interest rate and signals further rises likely in 2027,https://www.bbc.co.uk/news/articles/cxlylp5lg25vo?at_medium=RSS&at_campaign=rss
-BBC Business,2026-12-09 11:05,Businesses told to patch systems over vulnerability in Microsoft software,https://www.bbc.co.uk/news/articles/c6j9mpxz8e7go?at_medium=RSS&at_campaign=rss
-BBC Business,2026-12-09 11:19,NI numbers and account information stolen in Hargreaves Lansdown cyber-attack,https://www.bbc.co.uk/news/articles/c6vg2zw3z7wqo?at_medium=RSS&at_campaign=rss
+CNBC Markets,2026-12-10 07:04,Trump just signed a law to speed up energy projects. What it means for consumers and businesses,https://www.cnbc.com/2026/12/05/baaja-permitting-law-energy-data-centers.html
+BBC Business,2026-12-10 06:17,Iceland supermarket bought jet before boss was made UK cost-of-living champion,https://www.bbc.co.uk/news/articles/cwly4e14vxxzo?at_medium=RSS&at_campaign=rss
+BBC Business,2026-12-10 02:10,Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal,https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss
+BBC Business,2026-12-10 04:48,"Royal Mail six-day delivery duty may need to change, regulator says",https://www.bbc.co.uk/news/articles/cw8r72k8kp0xo?at_medium=RSS&at_campaign=rss
+BBC Business,2026-12-10 05:26,Hargreaves Lansdown customers struggle to access checking service after cyber-attack,https://www.bbc.co.uk/news/articles/c8lydr5k9wryo?at_medium=RSS&at_campaign=rss
+BBC Business,2026-12-10 04:03,A £17 foundation bought online left a burning rash. Here's how to spot fake make-up,https://www.bbc.co.uk/news/articles/cqrmgvd2dg8mo?at_medium=RSS&at_campaign=rss
 BBC Business,2026-12-09 16:00,"More teetotallers, more trade wars - the woes facing California's wine industry",https://www.bbc.co.uk/news/articles/crx20e1vw5gno?at_medium=RSS&at_campaign=rss
-BBC Business,2026-12-09 15:05,Chinese graduates are paying to secure office jobs - only to find they may have been scammed,https://www.bbc.co.uk/news/articles/cwx2e13md5k8o?at_medium=RSS&at_campaign=rss
-BBC Business,2026-12-09 13:05,Fed raises interest rates as Trump demands a cut - here's what it means,https://www.bbc.co.uk/news/articles/cr15jxzv4w24o?at_medium=RSS&at_campaign=rss
-BBC Business,2026-12-09 06:44,Why the Man City scandal's been met by a wall of silence in Abu Dhabi,https://www.bbc.co.uk/news/articles/c5rmgpnkwr4xo?at_medium=RSS&at_campaign=rss
-BBC Business,2026-12-10 01:49,UK government drops JCB from event after claims it sold diggers to Russia,https://www.bbc.co.uk/news/articles/cq1j62w4drdgo?at_medium=RSS&at_campaign=rss
+BBC Business,2026-12-10 06:37,US inflation steady at 3.7% - here's what is happening with prices,https://www.bbc.co.uk/news/articles/cwy8lx3pg4k2o?at_medium=RSS&at_campaign=rss
+BBC Business,2026-12-10 00:18,Ofcom not 'shying away from fight' with tech firms on under-16s social media ban,https://www.bbc.co.uk/news/articles/c84gnypv12qxo?at_medium=RSS&at_campaign=rss
+BBC Business,2026-12-10 06:54,Gatwick Airport announces £7bn investment,https://www.bbc.co.uk/news/articles/ckp80rv1rr14o?at_medium=RSS&at_campaign=rss
+BBC Business,2026-12-09 13:02,Federal Reserve hikes US interest rate and signals further rises likely in 2027,https://www.bbc.co.uk/news/articles/cxlylp5lg25vo?at_medium=RSS&at_campaign=rss

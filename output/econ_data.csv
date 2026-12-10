@@ -4,13 +4,13 @@ US,Growth,Manufacturing PMI,ISM Manufacturing PMI,20261201,55.4,55.0,55.5,0.4,1,
 US,Growth,Services PMI,ISM Non-Manufacturing PMI,20261203,55.8,54.6,54.5,1.2,1,higher,ok
 US,Growth,Retail sales,Retail Sales,20261117,0.2%,0.1%,0.8%,0.1,1,higher,ok
 US,Growth,Consumer confidence,CB Consumer Confidence,20261124,103.3,92.4,91.9,10.9,1,higher,ok
-US,Inflation,CPI y/y,CPI,20261110,0.4%,0.3%,0.6%,0.1,1,higher,ok
+US,Inflation,CPI y/y,CPI,20261210,3.7%,3.7%,3.7%,0.0,0,higher,ok
 US,Inflation,PPI y/y,PPI,20261113,6.5%,6.6%,6.3%,-0.1,-1,higher,ok
 US,Inflation,PCE y/y,PCE Price index,20261125,3.8%,3.8%,3.7%,0.0,0,higher,ok
 US,Inflation,Interest rate,Fed Interest Rate Decision,20261209,4.25%,4.25%,4.00%,0.0,0,higher,ok
 US,Jobs,Employment change,Nonfarm Payrolls,20261204,-6K,92K,144K,-98000.0,-1,higher,ok
 US,Jobs,Unemployment rate,Unemployment Rate,20261204,4.0%,4.1%,4.1%,-0.1,1,lower,ok
-US,Jobs,Jobless claims,Initial Jobless Claims,20261203,181K,192K,191K,-11000.0,1,lower,ok
+US,Jobs,Jobless claims,Initial Jobless Claims,20261210,193K,192K,181K,1000.0,-1,lower,ok
 US,Jobs,JOLTS,JOLTS Job Openings,20261201,7.739M,7.440M,7.525M,299000.0,1,higher,ok
 US,Jobs,ADP,ADP Nonfarm Employment Change,20261202,76K,80K,67K,-4000.0,-1,higher,ok
 EZ,Growth,GDP,GDP,20261207,0.4%,0.4%,0.7%,0.0,0,higher,ok
@@ -50,7 +50,7 @@ CH,Growth,Retail sales,Retail Sales,20261201,3.8%,1.8%,2.0%,2.0,1,higher,ok
 CH,Growth,Consumer confidence,SECO Consumer Climate,20261106,-43,-35,-33,-8.0,-1,higher,ok
 CH,Inflation,CPI y/y,CPI,20261202,-0.3%,-0.2%,0.2%,-0.1,-1,higher,ok
 CH,Inflation,PPI y/y,PPI,20261113,0.9%,0.2%,0.3%,0.7,1,higher,ok
-CH,Inflation,Interest rate,SNB Interest Rate Decision,20260924,0.00%,0.00%,0.00%,0.0,0,higher,ok
+CH,Inflation,Interest rate,SNB Interest Rate Decision,20261210,0.00%,0.00%,0.00%,0.0,0,higher,ok
 CH,Jobs,Employment change,Employment Level,20261126,5.684M,,5.698M,,0,higher,no forecast
 CH,Jobs,Unemployment rate,Unemployment Rate s.a.,20261207,3.1%,3.1%,3.1%,0.0,0,lower,ok
 CA,Growth,GDP,GDP,20261130,-0.3%,-0.1%,0.0%,-0.2,-1,higher,ok
