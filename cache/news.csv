@@ -20,6 +20,7 @@ Bank of England,2026-11-26 02:30,Financial Policy Committee Record - November 20
 Bank of England,2026-11-25 02:00,Regulators implement growth-friendly securitisation reforms,https://www.bankofengland.co.uk/news/2026/november/regulators-implement-growth-friendly-securitisation-reforms
 Bank of England,2026-11-24 08:00,Daniel E. Pinto appointed to the Bank of England’s Financial Policy Committee,https://www.bankofengland.co.uk/news/2026/november/daniel-pinto-appointment-fpc
 Reserve Bank of Australia,2026-12-09 21:45,Appointments to the Payments System Board,https://www.rba.gov.au/media-releases/2026/mr-26-35.html
+Bank of Japan,2026-12-10 21:00,Semiannual Report on Currency and Monetary Control (Summary),http://www.boj.or.jp/en/mopo/diet/d_report/hanki26b.htm
 Bank of Japan,2026-12-09 23:30,Basic Figures on Fails (Nov.),http://www.boj.or.jp/en/statistics/set/bffail/sjgb2611.pdf
 Bank of Japan,2026-12-09 18:00,(Research Paper) IMES DPS: Estimating the Effects of Bank Lending Attitude on Corporate Credit: A Machine Learning Approach,http://www.boj.or.jp/en/research/imes/dps/dpse261210b.htm
 Bank of Japan,2026-12-09 18:00,(Research Paper) IMES DPS: Nonlinearities in Passive Demand Shocks: An Explainable AI Approach to the Bank of Japan's ETF Purchases,http://www.boj.or.jp/en/research/imes/dps/dpse261210a.htm
@@ -29,7 +30,8 @@ Bank of Japan,2026-12-08 15:50,Money Stock (Nov.),http://www.boj.or.jp/en/statis
 Bank of Japan,2026-12-07 17:00,Warning against Scams Using the Bank of Japan's Name,http://www.boj.or.jp/en/about/organization/notice/index.htm
 Bank of Japan,2026-12-07 15:50,Principal Figures of Financial Institutions (Nov.),http://www.boj.or.jp/en/statistics/dl/depo/kashi/kasi2611.pdf
 Bank of Japan,2026-12-06 22:00,Amounts Outstanding in the Call Money Market (Nov.),http://www.boj.or.jp/en/statistics/market/short/call/call.xlsx
-Bank of Japan,2026-12-06 21:00,Consumption Activity Index,http://www.boj.or.jp/en/research/research_data/cai/index.htm
+Investing.com Forex,2026-12-10 22:43,Asian FX pressured as dollar holds near 21-month high; yen faces intervention risk,https://www.investing.com/news/forex-news/asian-currencies-slide-as-dollar-eyes-seventh-weekly-gain-yen-near-fourmonth-low-5080985
+Investing.com Forex,2026-12-10 22:09,Global bonds surge as AI financing rout sends investors fleeing tech,https://www.investing.com/news/forex-news/global-bonds-surge-as-ai-financing-rout-sends-investors-fleeing-tech-5081097
 Investing.com Forex,2026-12-10 15:08,Dollar reclaims footing near 21-month high after hawkish Fed hike,https://www.investing.com/news/forex-news/asia-fx-yen-hovers-near-intervention-zone-as-dollar-firms-after-fed-hike-5078107
 Investing.com Forex,2026-12-10 05:40,Short-dated Treasury yields rise as CPI powers January Fed rate hike bets,https://www.investing.com/news/forex-news/global-yields-cling-near-multimonth-lows-as-haven-flows-defy-fed-hike-5078455
 Investing.com Forex,2026-12-10 04:12,Canadian dollar weakens as BoC signals pause,https://www.investing.com/news/forex-news/canadian-dollar-weakens-as-boc-signals-pause-5079062
@@ -38,8 +40,6 @@ Investing.com Forex,2026-12-10 02:35,BofA warns ECB may tighten EUR liquidity wi
 Investing.com Forex,2026-12-09 11:26,Short-term U.S. Treasury yields turn higher as Fed signals more rate hikes in 2027,https://www.investing.com/news/forex-news/euro-yields-hold-near-4month-lows-ahead-of-fed-rate-call-5075615
 Investing.com Forex,2026-12-09 11:13,U.S. dollar jumps after Fed hikes key interest rate,https://www.investing.com/news/forex-news/asian-currencies-hold-steady-kiwi-gains-after-rbnz-hike-5075297
 Investing.com Forex,2026-12-08 14:32,Dollar clings near 21-month peak ahead of Fed; Aussie hovers near 1-year low,https://www.investing.com/news/forex-news/asian-currencies-mixed-as-dollar-firms-rba-holds-won-rally-reverses-5072440
-Investing.com Forex,2026-12-08 11:50,Nomura raises Bank of England rate hike forecast to three,https://www.investing.com/news/forex-news/nomura-raises-bank-of-england-rate-hike-forecast-to-three-93CH-5074505
-Investing.com Forex,2026-12-08 06:04,"Canadian dollar steadies as oil weighs, traders await central bank rate decisions",https://www.investing.com/news/forex-news/canadian-dollar-steadies-as-oil-weighs-traders-await-central-bank-rate-decisions-5073860
 CNBC Markets,2026-12-10 13:12,Prediction markets whiff on Time ‘Person of the Year’ after Dario Amodei revealed as winner,https://www.cnbc.com/2026/12/10/time-person-year-dario-amodei-prediction-markets.html
 CNBC Markets,2026-12-10 17:35,"Chinese AI models lose ground as U.S. rivals dominate on performance, overcome cost gap",https://www.cnbc.com/2026/12/10/china-us-ai-race-costs.html
 CNBC Markets,2026-12-09 14:10,Here are the five key takeaways from the Fed rate decision and Warsh's press conference,https://www.cnbc.com/2026/12/09/fed-rate-decision-warshs-press-conference-takeaways.html
@@ -50,13 +50,13 @@ CNBC Markets,2026-12-08 08:48,"Kalshi and Wall Street are building sports indexe
 CNBC Markets,2026-12-07 12:42,The Fed's looming interest rate increase is the easy part. What comes next will be harder,https://www.cnbc.com/2026/12/07/fed-rate-hike-december-2026-outlook.html
 CNBC Markets,2026-12-08 09:01,Kalshi wants the Supreme Court to punt on sports prediction markets case,https://www.cnbc.com/2026/12/07/kalshi-wants-scotus-to-punt-on-sports-prediction-markets-case.html
 CNBC Markets,2026-12-06 16:52,China’s $3 trillion succession-planning test for Beijing’s ‘common prosperity’,https://www.cnbc.com/2026/12/07/china-wealth-succession-common-prosperity.html
-BBC Business,2026-12-10 16:00,Drivers charged up to 12p more per litre for petrol in 'blackspots',https://www.bbc.co.uk/news/articles/cky97rvwd9eyo?at_medium=RSS&at_campaign=rss
+BBC Business,2026-12-11 01:00,UK economy stalls in October but overall growth robust,https://www.bbc.co.uk/news/articles/c34gnyrvexzpo?at_medium=RSS&at_campaign=rss
+BBC Business,2026-12-11 00:45,Drivers charged up to 12p more per litre for petrol in 'blackspots',https://www.bbc.co.uk/news/articles/cky97rvwd9eyo?at_medium=RSS&at_campaign=rss
 BBC Business,2026-12-10 16:01,Should you always go to work socials?,https://www.bbc.co.uk/news/articles/cm62y945g52wo?at_medium=RSS&at_campaign=rss
+BBC Business,2026-12-10 11:49,Construction jobs shielded as visa rules tightened further,https://www.bbc.co.uk/news/articles/cw143yg8x843o?at_medium=RSS&at_campaign=rss
+BBC Business,2026-12-10 22:20,What GWR renationalisation means for passengers,https://www.bbc.co.uk/news/articles/cm62pr935z04o?at_medium=RSS&at_campaign=rss
+BBC Business,2026-12-10 16:02,Why packaging is becoming collectable,https://www.bbc.co.uk/news/articles/cv4g171z0e99o?at_medium=RSS&at_campaign=rss
 BBC Business,2026-12-10 18:42,Huang says Nvidia will overhaul chip sales model amid smuggling concerns,https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss
+BBC Business,2026-12-10 20:44,Who is Time Person of The Year Dario Amodei?,https://www.bbc.co.uk/news/articles/c6d71w0v1030o?at_medium=RSS&at_campaign=rss
 BBC Business,2026-12-10 06:17,Iceland supermarket bought jet before boss was made UK cost-of-living champion,https://www.bbc.co.uk/news/articles/cwly4e14vxxzo?at_medium=RSS&at_campaign=rss
 BBC Business,2026-12-10 04:48,"Royal Mail six-day delivery duty may need to change, regulator says",https://www.bbc.co.uk/news/articles/cw8r72k8kp0xo?at_medium=RSS&at_campaign=rss
-BBC Business,2026-12-10 16:02,Why packaging is becoming collectable,https://www.bbc.co.uk/news/articles/cv4g171z0e99o?at_medium=RSS&at_campaign=rss
-BBC Business,2026-12-10 02:10,Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal,https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss
-BBC Business,2026-12-10 05:26,Hargreaves Lansdown customers struggle to access checking service after cyber-attack,https://www.bbc.co.uk/news/articles/c8lydr5k9wryo?at_medium=RSS&at_campaign=rss
-BBC Business,2026-12-10 04:03,A £17 foundation bought online left a burning rash. Here's how to spot fake make-up,https://www.bbc.co.uk/news/articles/cqrmgvd2dg8mo?at_medium=RSS&at_campaign=rss
-BBC Business,2026-12-10 06:37,US inflation steady at 3.7% - here's what is happening with prices,https://www.bbc.co.uk/news/articles/cwy8lx3pg4k2o?at_medium=RSS&at_campaign=rss
