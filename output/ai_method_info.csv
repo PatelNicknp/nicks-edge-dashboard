@@ -4,8 +4,8 @@ risk_detail,VIX 26.2 (+42% in 5 days); S&P 500 below its 50-day average (7047 vs
 risk_votes,"vix -1, spx -1, credit -1"
 yield_band_pct,0.05
 cot_report,2026-12-01
-rate_forecast_checked,2026-12-10 14:55
-prices_as_of,2026-12-10
+rate_forecast_checked,2026-12-10 17:59
+prices_as_of,2026-12-11
 switch_policy,true
 switch_yield_gap,true
 switch_data_momentum,true
