@@ -1,55 +1,55 @@
 symbol,flag,high_impact,medium_impact,banner,checked_pt,checked_pt_sort
-EURGBP,HIGH,GBP Unemployment Rate Mon 11:00 PM PT,GBP Average Earnings Index 3m/y Mon 11:00 PM PT,News risk: GBP Unemployment Rate Mon 11:00 PM PT,Mon 2026-12-14 12:12 AM PT,202612140012
-EURAUD,none,None in the next 24 hours,,No high-impact news in the next 24 hours,Mon 2026-12-14 12:12 AM PT,202612140012
-EURNZD,none,None in the next 24 hours,,No high-impact news in the next 24 hours,Mon 2026-12-14 12:12 AM PT,202612140012
-EURUSD,none,None in the next 24 hours,,No high-impact news in the next 24 hours,Mon 2026-12-14 12:12 AM PT,202612140012
-EURCAD,HIGH,CAD CPI m/m Mon 5:30 AM PT | CAD Median CPI y/y Mon 5:30 AM PT (+1 more),CAD Common CPI y/y Mon 5:30 AM PT,News risk: CAD CPI m/m Mon 5:30 AM PT | CAD Median CPI y/y Mon 5:30 AM PT (+1 more),Mon 2026-12-14 12:12 AM PT,202612140012
-EURCHF,none,None in the next 24 hours,,No high-impact news in the next 24 hours,Mon 2026-12-14 12:12 AM PT,202612140012
-EURJPY,none,None in the next 24 hours,,No high-impact news in the next 24 hours,Mon 2026-12-14 12:12 AM PT,202612140012
-GBPAUD,HIGH,GBP Unemployment Rate Mon 11:00 PM PT,GBP Average Earnings Index 3m/y Mon 11:00 PM PT,News risk: GBP Unemployment Rate Mon 11:00 PM PT,Mon 2026-12-14 12:12 AM PT,202612140012
-GBPNZD,HIGH,GBP Unemployment Rate Mon 11:00 PM PT,GBP Average Earnings Index 3m/y Mon 11:00 PM PT,News risk: GBP Unemployment Rate Mon 11:00 PM PT,Mon 2026-12-14 12:12 AM PT,202612140012
-GBPUSD,HIGH,GBP Unemployment Rate Mon 11:00 PM PT,GBP Average Earnings Index 3m/y Mon 11:00 PM PT,News risk: GBP Unemployment Rate Mon 11:00 PM PT,Mon 2026-12-14 12:12 AM PT,202612140012
-GBPCAD,HIGH,CAD CPI m/m Mon 5:30 AM PT | CAD Median CPI y/y Mon 5:30 AM PT (+2 more),CAD Common CPI y/y Mon 5:30 AM PT | GBP Average Earnings Index 3m/y Mon 11:00 PM PT,News risk: CAD CPI m/m Mon 5:30 AM PT | CAD Median CPI y/y Mon 5:30 AM PT (+2 more),Mon 2026-12-14 12:12 AM PT,202612140012
-GBPCHF,HIGH,GBP Unemployment Rate Mon 11:00 PM PT,GBP Average Earnings Index 3m/y Mon 11:00 PM PT,News risk: GBP Unemployment Rate Mon 11:00 PM PT,Mon 2026-12-14 12:12 AM PT,202612140012
-GBPJPY,HIGH,GBP Unemployment Rate Mon 11:00 PM PT,GBP Average Earnings Index 3m/y Mon 11:00 PM PT,News risk: GBP Unemployment Rate Mon 11:00 PM PT,Mon 2026-12-14 12:12 AM PT,202612140012
-AUDNZD,none,None in the next 24 hours,,No high-impact news in the next 24 hours,Mon 2026-12-14 12:12 AM PT,202612140012
-AUDUSD,none,None in the next 24 hours,,No high-impact news in the next 24 hours,Mon 2026-12-14 12:12 AM PT,202612140012
-AUDCAD,HIGH,CAD CPI m/m Mon 5:30 AM PT | CAD Median CPI y/y Mon 5:30 AM PT (+1 more),CAD Common CPI y/y Mon 5:30 AM PT,News risk: CAD CPI m/m Mon 5:30 AM PT | CAD Median CPI y/y Mon 5:30 AM PT (+1 more),Mon 2026-12-14 12:12 AM PT,202612140012
-AUDCHF,none,None in the next 24 hours,,No high-impact news in the next 24 hours,Mon 2026-12-14 12:12 AM PT,202612140012
-AUDJPY,none,None in the next 24 hours,,No high-impact news in the next 24 hours,Mon 2026-12-14 12:12 AM PT,202612140012
-NZDUSD,none,None in the next 24 hours,,No high-impact news in the next 24 hours,Mon 2026-12-14 12:12 AM PT,202612140012
-NZDCAD,HIGH,CAD CPI m/m Mon 5:30 AM PT | CAD Median CPI y/y Mon 5:30 AM PT (+1 more),CAD Common CPI y/y Mon 5:30 AM PT,News risk: CAD CPI m/m Mon 5:30 AM PT | CAD Median CPI y/y Mon 5:30 AM PT (+1 more),Mon 2026-12-14 12:12 AM PT,202612140012
-NZDCHF,none,None in the next 24 hours,,No high-impact news in the next 24 hours,Mon 2026-12-14 12:12 AM PT,202612140012
-NZDJPY,none,None in the next 24 hours,,No high-impact news in the next 24 hours,Mon 2026-12-14 12:12 AM PT,202612140012
-USDCAD,HIGH,CAD CPI m/m Mon 5:30 AM PT | CAD Median CPI y/y Mon 5:30 AM PT (+1 more),CAD Common CPI y/y Mon 5:30 AM PT,News risk: CAD CPI m/m Mon 5:30 AM PT | CAD Median CPI y/y Mon 5:30 AM PT (+1 more),Mon 2026-12-14 12:12 AM PT,202612140012
-USDCHF,none,None in the next 24 hours,,No high-impact news in the next 24 hours,Mon 2026-12-14 12:12 AM PT,202612140012
-USDJPY,none,None in the next 24 hours,,No high-impact news in the next 24 hours,Mon 2026-12-14 12:12 AM PT,202612140012
-CADCHF,HIGH,CAD CPI m/m Mon 5:30 AM PT | CAD Median CPI y/y Mon 5:30 AM PT (+1 more),CAD Common CPI y/y Mon 5:30 AM PT,News risk: CAD CPI m/m Mon 5:30 AM PT | CAD Median CPI y/y Mon 5:30 AM PT (+1 more),Mon 2026-12-14 12:12 AM PT,202612140012
-CADJPY,HIGH,CAD CPI m/m Mon 5:30 AM PT | CAD Median CPI y/y Mon 5:30 AM PT (+1 more),CAD Common CPI y/y Mon 5:30 AM PT,News risk: CAD CPI m/m Mon 5:30 AM PT | CAD Median CPI y/y Mon 5:30 AM PT (+1 more),Mon 2026-12-14 12:12 AM PT,202612140012
-CHFJPY,none,None in the next 24 hours,,No high-impact news in the next 24 hours,Mon 2026-12-14 12:12 AM PT,202612140012
-USDZAR,none,None in the next 24 hours,,No high-impact news in the next 24 hours,Mon 2026-12-14 12:12 AM PT,202612140012
-EUR Index,none,None in the next 24 hours,,No high-impact news in the next 24 hours,Mon 2026-12-14 12:12 AM PT,202612140012
-GBP Index,HIGH,GBP Unemployment Rate Mon 11:00 PM PT,GBP Average Earnings Index 3m/y Mon 11:00 PM PT,News risk: GBP Unemployment Rate Mon 11:00 PM PT,Mon 2026-12-14 12:12 AM PT,202612140012
-AUD Index,none,None in the next 24 hours,,No high-impact news in the next 24 hours,Mon 2026-12-14 12:12 AM PT,202612140012
-NZD Index,none,None in the next 24 hours,,No high-impact news in the next 24 hours,Mon 2026-12-14 12:12 AM PT,202612140012
-USD Index,none,None in the next 24 hours,,No high-impact news in the next 24 hours,Mon 2026-12-14 12:12 AM PT,202612140012
-CAD Index,HIGH,CAD CPI m/m Mon 5:30 AM PT | CAD Median CPI y/y Mon 5:30 AM PT (+1 more),CAD Common CPI y/y Mon 5:30 AM PT,News risk: CAD CPI m/m Mon 5:30 AM PT | CAD Median CPI y/y Mon 5:30 AM PT (+1 more),Mon 2026-12-14 12:12 AM PT,202612140012
-CHF Index,none,None in the next 24 hours,,No high-impact news in the next 24 hours,Mon 2026-12-14 12:12 AM PT,202612140012
-JPY Index,none,None in the next 24 hours,,No high-impact news in the next 24 hours,Mon 2026-12-14 12:12 AM PT,202612140012
-SPX500,none,None in the next 24 hours,,No high-impact news in the next 24 hours,Mon 2026-12-14 12:12 AM PT,202612140012
-NAS100,none,None in the next 24 hours,,No high-impact news in the next 24 hours,Mon 2026-12-14 12:12 AM PT,202612140012
-DOW,none,None in the next 24 hours,,No high-impact news in the next 24 hours,Mon 2026-12-14 12:12 AM PT,202612140012
-CHINA50,none,None in the next 24 hours,,No high-impact news in the next 24 hours,Mon 2026-12-14 12:12 AM PT,202612140012
-GER40,none,None in the next 24 hours,,No high-impact news in the next 24 hours,Mon 2026-12-14 12:12 AM PT,202612140012
-UK100,HIGH,GBP Unemployment Rate Mon 11:00 PM PT,GBP Average Earnings Index 3m/y Mon 11:00 PM PT,News risk: GBP Unemployment Rate Mon 11:00 PM PT,Mon 2026-12-14 12:12 AM PT,202612140012
-JPN225,none,None in the next 24 hours,,No high-impact news in the next 24 hours,Mon 2026-12-14 12:12 AM PT,202612140012
-GOLD,none,None in the next 24 hours,,No high-impact news in the next 24 hours,Mon 2026-12-14 12:12 AM PT,202612140012
-SILVER,none,None in the next 24 hours,,No high-impact news in the next 24 hours,Mon 2026-12-14 12:12 AM PT,202612140012
-USOIL,none,None in the next 24 hours,,No high-impact news in the next 24 hours,Mon 2026-12-14 12:12 AM PT,202612140012
-BTCUSD,none,None in the next 24 hours,,No high-impact news in the next 24 hours,Mon 2026-12-14 12:12 AM PT,202612140012
-US10T,none,None in the next 24 hours,,No high-impact news in the next 24 hours,Mon 2026-12-14 12:12 AM PT,202612140012
-RUSSELL,none,None in the next 24 hours,,No high-impact news in the next 24 hours,Mon 2026-12-14 12:12 AM PT,202612140012
-PLATINUM,none,None in the next 24 hours,,No high-impact news in the next 24 hours,Mon 2026-12-14 12:12 AM PT,202612140012
-COPPER,none,None in the next 24 hours,,No high-impact news in the next 24 hours,Mon 2026-12-14 12:12 AM PT,202612140012
-NATGAS,none,None in the next 24 hours,,No high-impact news in the next 24 hours,Mon 2026-12-14 12:12 AM PT,202612140012
-ETHUSD,none,None in the next 24 hours,,No high-impact news in the next 24 hours,Mon 2026-12-14 12:12 AM PT,202612140012
+EURGBP,HIGH,GBP Unemployment Rate Mon 11:00 PM PT,GBP Average Earnings Index 3m/y Mon 11:00 PM PT,News risk: GBP Unemployment Rate Mon 11:00 PM PT,Mon 2026-12-14 07:32 AM PT,202612140732
+EURAUD,none,None in the next 24 hours,,No high-impact news in the next 24 hours,Mon 2026-12-14 07:32 AM PT,202612140732
+EURNZD,none,None in the next 24 hours,,No high-impact news in the next 24 hours,Mon 2026-12-14 07:32 AM PT,202612140732
+EURUSD,HIGH,USD Core PPI m/m Tue 5:30 AM PT | USD PPI m/m Tue 5:30 AM PT,,News risk: USD Core PPI m/m Tue 5:30 AM PT | USD PPI m/m Tue 5:30 AM PT,Mon 2026-12-14 07:32 AM PT,202612140732
+EURCAD,none,None in the next 24 hours,,No high-impact news in the next 24 hours,Mon 2026-12-14 07:32 AM PT,202612140732
+EURCHF,none,None in the next 24 hours,,No high-impact news in the next 24 hours,Mon 2026-12-14 07:32 AM PT,202612140732
+EURJPY,none,None in the next 24 hours,,No high-impact news in the next 24 hours,Mon 2026-12-14 07:32 AM PT,202612140732
+GBPAUD,HIGH,GBP Unemployment Rate Mon 11:00 PM PT,GBP Average Earnings Index 3m/y Mon 11:00 PM PT,News risk: GBP Unemployment Rate Mon 11:00 PM PT,Mon 2026-12-14 07:32 AM PT,202612140732
+GBPNZD,HIGH,GBP Unemployment Rate Mon 11:00 PM PT,GBP Average Earnings Index 3m/y Mon 11:00 PM PT,News risk: GBP Unemployment Rate Mon 11:00 PM PT,Mon 2026-12-14 07:32 AM PT,202612140732
+GBPUSD,HIGH,GBP Unemployment Rate Mon 11:00 PM PT | USD Core PPI m/m Tue 5:30 AM PT (+1 more),GBP Average Earnings Index 3m/y Mon 11:00 PM PT,News risk: GBP Unemployment Rate Mon 11:00 PM PT | USD Core PPI m/m Tue 5:30 AM PT (+1 more),Mon 2026-12-14 07:32 AM PT,202612140732
+GBPCAD,HIGH,GBP Unemployment Rate Mon 11:00 PM PT,GBP Average Earnings Index 3m/y Mon 11:00 PM PT,News risk: GBP Unemployment Rate Mon 11:00 PM PT,Mon 2026-12-14 07:32 AM PT,202612140732
+GBPCHF,HIGH,GBP Unemployment Rate Mon 11:00 PM PT,GBP Average Earnings Index 3m/y Mon 11:00 PM PT,News risk: GBP Unemployment Rate Mon 11:00 PM PT,Mon 2026-12-14 07:32 AM PT,202612140732
+GBPJPY,HIGH,GBP Unemployment Rate Mon 11:00 PM PT,GBP Average Earnings Index 3m/y Mon 11:00 PM PT,News risk: GBP Unemployment Rate Mon 11:00 PM PT,Mon 2026-12-14 07:32 AM PT,202612140732
+AUDNZD,none,None in the next 24 hours,,No high-impact news in the next 24 hours,Mon 2026-12-14 07:32 AM PT,202612140732
+AUDUSD,HIGH,USD Core PPI m/m Tue 5:30 AM PT | USD PPI m/m Tue 5:30 AM PT,,News risk: USD Core PPI m/m Tue 5:30 AM PT | USD PPI m/m Tue 5:30 AM PT,Mon 2026-12-14 07:32 AM PT,202612140732
+AUDCAD,none,None in the next 24 hours,,No high-impact news in the next 24 hours,Mon 2026-12-14 07:32 AM PT,202612140732
+AUDCHF,none,None in the next 24 hours,,No high-impact news in the next 24 hours,Mon 2026-12-14 07:32 AM PT,202612140732
+AUDJPY,none,None in the next 24 hours,,No high-impact news in the next 24 hours,Mon 2026-12-14 07:32 AM PT,202612140732
+NZDUSD,HIGH,USD Core PPI m/m Tue 5:30 AM PT | USD PPI m/m Tue 5:30 AM PT,,News risk: USD Core PPI m/m Tue 5:30 AM PT | USD PPI m/m Tue 5:30 AM PT,Mon 2026-12-14 07:32 AM PT,202612140732
+NZDCAD,none,None in the next 24 hours,,No high-impact news in the next 24 hours,Mon 2026-12-14 07:32 AM PT,202612140732
+NZDCHF,none,None in the next 24 hours,,No high-impact news in the next 24 hours,Mon 2026-12-14 07:32 AM PT,202612140732
+NZDJPY,none,None in the next 24 hours,,No high-impact news in the next 24 hours,Mon 2026-12-14 07:32 AM PT,202612140732
+USDCAD,HIGH,USD Core PPI m/m Tue 5:30 AM PT | USD PPI m/m Tue 5:30 AM PT,,News risk: USD Core PPI m/m Tue 5:30 AM PT | USD PPI m/m Tue 5:30 AM PT,Mon 2026-12-14 07:32 AM PT,202612140732
+USDCHF,HIGH,USD Core PPI m/m Tue 5:30 AM PT | USD PPI m/m Tue 5:30 AM PT,,News risk: USD Core PPI m/m Tue 5:30 AM PT | USD PPI m/m Tue 5:30 AM PT,Mon 2026-12-14 07:32 AM PT,202612140732
+USDJPY,HIGH,USD Core PPI m/m Tue 5:30 AM PT | USD PPI m/m Tue 5:30 AM PT,,News risk: USD Core PPI m/m Tue 5:30 AM PT | USD PPI m/m Tue 5:30 AM PT,Mon 2026-12-14 07:32 AM PT,202612140732
+CADCHF,none,None in the next 24 hours,,No high-impact news in the next 24 hours,Mon 2026-12-14 07:32 AM PT,202612140732
+CADJPY,none,None in the next 24 hours,,No high-impact news in the next 24 hours,Mon 2026-12-14 07:32 AM PT,202612140732
+CHFJPY,none,None in the next 24 hours,,No high-impact news in the next 24 hours,Mon 2026-12-14 07:32 AM PT,202612140732
+USDZAR,HIGH,USD Core PPI m/m Tue 5:30 AM PT | USD PPI m/m Tue 5:30 AM PT,,News risk: USD Core PPI m/m Tue 5:30 AM PT | USD PPI m/m Tue 5:30 AM PT,Mon 2026-12-14 07:32 AM PT,202612140732
+EUR Index,none,None in the next 24 hours,,No high-impact news in the next 24 hours,Mon 2026-12-14 07:32 AM PT,202612140732
+GBP Index,HIGH,GBP Unemployment Rate Mon 11:00 PM PT,GBP Average Earnings Index 3m/y Mon 11:00 PM PT,News risk: GBP Unemployment Rate Mon 11:00 PM PT,Mon 2026-12-14 07:32 AM PT,202612140732
+AUD Index,none,None in the next 24 hours,,No high-impact news in the next 24 hours,Mon 2026-12-14 07:32 AM PT,202612140732
+NZD Index,none,None in the next 24 hours,,No high-impact news in the next 24 hours,Mon 2026-12-14 07:32 AM PT,202612140732
+USD Index,HIGH,USD Core PPI m/m Tue 5:30 AM PT | USD PPI m/m Tue 5:30 AM PT,,News risk: USD Core PPI m/m Tue 5:30 AM PT | USD PPI m/m Tue 5:30 AM PT,Mon 2026-12-14 07:32 AM PT,202612140732
+CAD Index,none,None in the next 24 hours,,No high-impact news in the next 24 hours,Mon 2026-12-14 07:32 AM PT,202612140732
+CHF Index,none,None in the next 24 hours,,No high-impact news in the next 24 hours,Mon 2026-12-14 07:32 AM PT,202612140732
+JPY Index,none,None in the next 24 hours,,No high-impact news in the next 24 hours,Mon 2026-12-14 07:32 AM PT,202612140732
+SPX500,HIGH,USD Core PPI m/m Tue 5:30 AM PT | USD PPI m/m Tue 5:30 AM PT,,News risk: USD Core PPI m/m Tue 5:30 AM PT | USD PPI m/m Tue 5:30 AM PT,Mon 2026-12-14 07:32 AM PT,202612140732
+NAS100,HIGH,USD Core PPI m/m Tue 5:30 AM PT | USD PPI m/m Tue 5:30 AM PT,,News risk: USD Core PPI m/m Tue 5:30 AM PT | USD PPI m/m Tue 5:30 AM PT,Mon 2026-12-14 07:32 AM PT,202612140732
+DOW,HIGH,USD Core PPI m/m Tue 5:30 AM PT | USD PPI m/m Tue 5:30 AM PT,,News risk: USD Core PPI m/m Tue 5:30 AM PT | USD PPI m/m Tue 5:30 AM PT,Mon 2026-12-14 07:32 AM PT,202612140732
+CHINA50,HIGH,USD Core PPI m/m Tue 5:30 AM PT | USD PPI m/m Tue 5:30 AM PT,,News risk: USD Core PPI m/m Tue 5:30 AM PT | USD PPI m/m Tue 5:30 AM PT,Mon 2026-12-14 07:32 AM PT,202612140732
+GER40,HIGH,USD Core PPI m/m Tue 5:30 AM PT | USD PPI m/m Tue 5:30 AM PT,,News risk: USD Core PPI m/m Tue 5:30 AM PT | USD PPI m/m Tue 5:30 AM PT,Mon 2026-12-14 07:32 AM PT,202612140732
+UK100,HIGH,GBP Unemployment Rate Mon 11:00 PM PT | USD Core PPI m/m Tue 5:30 AM PT (+1 more),GBP Average Earnings Index 3m/y Mon 11:00 PM PT,News risk: GBP Unemployment Rate Mon 11:00 PM PT | USD Core PPI m/m Tue 5:30 AM PT (+1 more),Mon 2026-12-14 07:32 AM PT,202612140732
+JPN225,HIGH,USD Core PPI m/m Tue 5:30 AM PT | USD PPI m/m Tue 5:30 AM PT,,News risk: USD Core PPI m/m Tue 5:30 AM PT | USD PPI m/m Tue 5:30 AM PT,Mon 2026-12-14 07:32 AM PT,202612140732
+GOLD,HIGH,USD Core PPI m/m Tue 5:30 AM PT | USD PPI m/m Tue 5:30 AM PT,,News risk: USD Core PPI m/m Tue 5:30 AM PT | USD PPI m/m Tue 5:30 AM PT,Mon 2026-12-14 07:32 AM PT,202612140732
+SILVER,HIGH,USD Core PPI m/m Tue 5:30 AM PT | USD PPI m/m Tue 5:30 AM PT,,News risk: USD Core PPI m/m Tue 5:30 AM PT | USD PPI m/m Tue 5:30 AM PT,Mon 2026-12-14 07:32 AM PT,202612140732
+USOIL,HIGH,USD Core PPI m/m Tue 5:30 AM PT | USD PPI m/m Tue 5:30 AM PT,,News risk: USD Core PPI m/m Tue 5:30 AM PT | USD PPI m/m Tue 5:30 AM PT,Mon 2026-12-14 07:32 AM PT,202612140732
+BTCUSD,HIGH,USD Core PPI m/m Tue 5:30 AM PT | USD PPI m/m Tue 5:30 AM PT,,News risk: USD Core PPI m/m Tue 5:30 AM PT | USD PPI m/m Tue 5:30 AM PT,Mon 2026-12-14 07:32 AM PT,202612140732
+US10T,HIGH,USD Core PPI m/m Tue 5:30 AM PT | USD PPI m/m Tue 5:30 AM PT,,News risk: USD Core PPI m/m Tue 5:30 AM PT | USD PPI m/m Tue 5:30 AM PT,Mon 2026-12-14 07:32 AM PT,202612140732
+RUSSELL,HIGH,USD Core PPI m/m Tue 5:30 AM PT | USD PPI m/m Tue 5:30 AM PT,,News risk: USD Core PPI m/m Tue 5:30 AM PT | USD PPI m/m Tue 5:30 AM PT,Mon 2026-12-14 07:32 AM PT,202612140732
+PLATINUM,HIGH,USD Core PPI m/m Tue 5:30 AM PT | USD PPI m/m Tue 5:30 AM PT,,News risk: USD Core PPI m/m Tue 5:30 AM PT | USD PPI m/m Tue 5:30 AM PT,Mon 2026-12-14 07:32 AM PT,202612140732
+COPPER,HIGH,USD Core PPI m/m Tue 5:30 AM PT | USD PPI m/m Tue 5:30 AM PT,,News risk: USD Core PPI m/m Tue 5:30 AM PT | USD PPI m/m Tue 5:30 AM PT,Mon 2026-12-14 07:32 AM PT,202612140732
+NATGAS,HIGH,USD Core PPI m/m Tue 5:30 AM PT | USD PPI m/m Tue 5:30 AM PT,,News risk: USD Core PPI m/m Tue 5:30 AM PT | USD PPI m/m Tue 5:30 AM PT,Mon 2026-12-14 07:32 AM PT,202612140732
+ETHUSD,HIGH,USD Core PPI m/m Tue 5:30 AM PT | USD PPI m/m Tue 5:30 AM PT,,News risk: USD Core PPI m/m Tue 5:30 AM PT | USD PPI m/m Tue 5:30 AM PT,Mon 2026-12-14 07:32 AM PT,202612140732
