@@ -33,15 +33,15 @@ Tue 2026-12-15 02:00 AM PT,202612150200,EUR,Low,Industrial Production m/m,-0.1%,
 Tue 2026-12-15 02:00 AM PT,202612150200,EUR,Low,German ZEW Economic Sentiment,31.5,35.6,released,Forex Factory weekly feed
 Tue 2026-12-15 02:00 AM PT,202612150200,EUR,Low,ZEW Economic Sentiment,23.3,26.5,released,Forex Factory weekly feed
 Tue 2026-12-15 04:00 AM PT,202612150400,USD,Low,FOMC Member Bowman Speaks,,,released,Forex Factory weekly feed
-Tue 2026-12-15 05:15 AM PT,202612150515,CAD,Low,Housing Starts,248K,245K,upcoming,Forex Factory weekly feed
-Tue 2026-12-15 05:15 AM PT,202612150515,USD,Low,ADP Weekly Employment Change,,9.0K,upcoming,Forex Factory weekly feed
-Tue 2026-12-15 05:30 AM PT,202612150530,CAD,Low,Wholesale Sales m/m,-1.7%,0.7%,upcoming,Forex Factory weekly feed
-Tue 2026-12-15 05:30 AM PT,202612150530,USD,High,Core PPI m/m,0.2%,0.3%,upcoming,Forex Factory weekly feed
-Tue 2026-12-15 05:30 AM PT,202612150530,USD,High,PPI m/m,-0.1%,0.3%,upcoming,Forex Factory weekly feed
-Tue 2026-12-15 05:30 AM PT,202612150530,USD,Low,Empire State Manufacturing Index,10.4,7.8,upcoming,Forex Factory weekly feed
-Tue 2026-12-15 07:00 AM PT,202612150700,USD,Low,FOMC Member Bowman Speaks,,,upcoming,Forex Factory weekly feed
-Tue 2026-12-15 07:50 AM PT,202612150750,NZD,Low,GDT Price Index,,-3.6%,upcoming,Forex Factory weekly feed
-Tue 2026-12-15 08:15 AM PT,202612150815,All,Low,G20 Meetings,,,upcoming,Forex Factory weekly feed
+Tue 2026-12-15 05:15 AM PT,202612150515,CAD,Low,Housing Starts,248K,245K,released,Forex Factory weekly feed
+Tue 2026-12-15 05:15 AM PT,202612150515,USD,Low,ADP Weekly Employment Change,,9.0K,released,Forex Factory weekly feed
+Tue 2026-12-15 05:30 AM PT,202612150530,CAD,Low,Wholesale Sales m/m,-1.7%,0.7%,released,Forex Factory weekly feed
+Tue 2026-12-15 05:30 AM PT,202612150530,USD,High,Core PPI m/m,0.2%,0.3%,released,Forex Factory weekly feed
+Tue 2026-12-15 05:30 AM PT,202612150530,USD,High,PPI m/m,-0.1%,0.3%,released,Forex Factory weekly feed
+Tue 2026-12-15 05:30 AM PT,202612150530,USD,Low,Empire State Manufacturing Index,10.4,7.8,released,Forex Factory weekly feed
+Tue 2026-12-15 06:13 AM PT,202612150613,NZD,Low,GDT Price Index,,-3.6%,released,Forex Factory weekly feed
+Tue 2026-12-15 07:00 AM PT,202612150700,USD,Low,FOMC Member Bowman Speaks,,,released,Forex Factory weekly feed
+Tue 2026-12-15 08:15 AM PT,202612150815,All,Low,G20 Meetings,,,released,Forex Factory weekly feed
 Tue 2026-12-15 10:15 AM PT,202612151015,USD,Low,FOMC Member Williams Speaks,,,upcoming,Forex Factory weekly feed
 Tue 2026-12-15 11:20 AM PT,202612151120,CAD,Medium,BOC Gov Macklem Speaks,,,upcoming,Forex Factory weekly feed
 Tue 2026-12-15 12:00 PM PT,202612151200,NZD,Low,Westpac Consumer Sentiment,,89.5,upcoming,Forex Factory weekly feed
@@ -81,7 +81,7 @@ Wed 2026-12-16 06:45 AM PT,202612160645,USD,Low,Flash Manufacturing PMI,54.0,54.
 Wed 2026-12-16 06:45 AM PT,202612160645,USD,Low,Flash Services PMI,54.4,54.7,upcoming,Forex Factory weekly feed
 Wed 2026-12-16 07:00 AM PT,202612160700,USD,Low,Business Inventories m/m,0.7%,0.5%,upcoming,Forex Factory weekly feed
 Wed 2026-12-16 07:00 AM PT,202612160700,USD,Low,NAHB Housing Market Index,26,25,upcoming,Forex Factory weekly feed
-Wed 2026-12-16 07:30 AM PT,202612160730,USD,Low,Crude Oil Inventories,,2.4M,upcoming,Forex Factory weekly feed
+Wed 2026-12-16 07:30 AM PT,202612160730,USD,Low,Crude Oil Inventories,2.1M,2.4M,upcoming,Forex Factory weekly feed
 Wed 2026-12-16 01:45 PM PT,202612161345,NZD,High,GDP q/q,0.5%,0.2%,upcoming,Forex Factory weekly feed
 Wed 2026-12-16 04:00 PM PT,202612161600,AUD,Low,MI Inflation Expectations,,5.3%,upcoming,Forex Factory weekly feed
 Wed 2026-12-16 04:30 PM PT,202612161630,AUD,High,Employment Change,23.0K,-43.5K,upcoming,Forex Factory weekly feed
