@@ -2,9 +2,9 @@ currency,kind,level,change_4w,as_of,compared_with,source,status,note
 EUR,2y,2.95,-0.16,2026-12-15,2026-11-17,"Bundesbank, German 2-year Bund yield",OK,
 GBP,2y,4.67,-0.34,2026-12-15,one month earlier,"Trading Economics, UK 2-year gilt (Bank of England has no free daily 2-year file)",OK,
 AUD,2y,4.545,-0.262,2026-12-09,2026-11-11,"Reserve Bank of Australia, 2-year government bond yield",OK,
-NZD,2y,3.86,-0.11,2026-12-15,one month earlier,"Trading Economics, NZ 2-year yield (RBNZ blocks automated downloads)",OK,
-USD,2y,4.72,-0.11,2026-12-14,2026-11-16,FRED DGS2,OK,
+NZD,2y,3.85,-0.12,2026-12-16,one month earlier,"Trading Economics, NZ 2-year yield (RBNZ blocks automated downloads)",OK,
+USD,2y,4.67,-0.13,2026-12-15,2026-11-17,FRED DGS2,OK,
 CAD,2y,3.14,-0.16,2026-12-14,2026-11-16,"Bank of Canada, 2-year benchmark bond yield",OK,
-CHF,2y,0.18,-0.11,2026-12-15,one month earlier,"Trading Economics, Swiss 2-year yield (SNB daily file is not current)",OK,
-JPY,2y,1.791,-0.087,2026-12-14,2026-11-16,"Japan Ministry of Finance, 2-year JGB yield",OK,
-ZAR,proxy,7.1,0.25,2026-10-01,2026-09-01,"FRED IR3TIB01ZAM156N, South Africa 3-month interbank rate (monthly), proxy",OK,"Monthly 3-month rate, last month against the month before. Not a 2-year yield."
+CHF,2y,0.2,-0.09,2026-12-15,one month earlier,"Trading Economics, Swiss 2-year yield (SNB daily file is not current)",OK,
+JPY,2y,1.817,-0.061,2026-12-15,2026-11-17,"Japan Ministry of Finance, 2-year JGB yield",OK,
+ZAR,proxy,7.19,0.1,2026-11-01,2026-10-01,"FRED IR3TIB01ZAM156N, South Africa 3-month interbank rate (monthly), proxy",OK,"Monthly 3-month rate, last month against the month before. Not a 2-year yield."
