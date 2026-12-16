@@ -9,6 +9,7 @@ Federal Reserve,2026-11-25 12:00,Agencies announce dollar thresholds for applica
 Federal Reserve,2026-11-25 12:00,Agencies announce dollar thresholds for smaller loan exemption from appraisal requirements for higher-priced mortgage loans,https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125a.htm
 Federal Reserve,2026-11-24 11:00,"Minutes of the Board's discount rate meetings on October 19 and October 28, 2026",https://www.federalreserve.gov/newsevents/pressreleases/monetary20261124a.htm
 Federal Reserve,2026-11-20 13:15,Federal Reserve announces College Fed Challenge winners,https://www.federalreserve.gov/newsevents/pressreleases/other20261120b.htm
+Bank of England,2026-12-16 02:00,Announcement of the publication of the Governor's interview transcript,https://www.bankofengland.co.uk/news/2026/december/statement-announcing-governors-interview
 Bank of England,2026-12-11 02:00,New rules ensure safeguards for insurers’ use of funded reinsurance,https://www.bankofengland.co.uk/news/2026/december/new-rules-ensure-safeguards-for-insurers-use-of-funded-reinsurance
 Bank of England,2026-12-09 07:00,First meeting of the Systemic Resilience Council,https://www.bankofengland.co.uk/news/2026/december/first-meeting-of-the-systemic-resilience-council
 Bank of England,2026-12-07 00:30,FCA and Bank of England set out path to transform UK wholesale markets through tokenisation,https://www.bankofengland.co.uk/news/2026/december/fca-and-bank-of-england-set-out-path-to-tranform-uk-wholesale-markets-through-tokenisation
@@ -18,7 +19,6 @@ Bank of England,2026-11-30 01:30,Bank of England statement: Bank Sepah Internati
 Bank of England,2026-11-26 07:00,Payments systems Memorandum of Understanding,https://www.bankofengland.co.uk/news/2024/march/payment-systems-memorandum-of-understanding
 Bank of England,2026-11-26 04:49,Statistical Notice 2026/09 - Update to the classification of accounts guide,https://www.bankofengland.co.uk/statistics/notice/2026/statistical-notice-2026-09
 Bank of England,2026-11-26 02:30,Financial Policy Committee Record - November 2026,https://www.bankofengland.co.uk/financial-policy-committee-record/2026/november-2026
-Bank of England,2026-11-25 02:00,Regulators implement growth-friendly securitisation reforms,https://www.bankofengland.co.uk/news/2026/november/regulators-implement-growth-friendly-securitisation-reforms
 Bank of Canada,2026-12-09 01:47,Bank of Canada raises the policy rate by 25 basis points to 2¾%,https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/
 Bank of Canada,2026-12-01 02:00,Bank of Canada announces finalists for the twelfth annual Governor’s Challenge,https://www.bankofcanada.ca/2026/12/bank-canada-announces-finalists-twelfth-annual-governors-challenge/
 Bank of Canada,2026-11-16 02:00,Bank of Canada Governor Tiff Macklem to step down in June 2027,https://www.bankofcanada.ca/2026/11/bank-of-canada-governor-tiff-macklem-to-step-down-in-june-2027/
@@ -40,17 +40,19 @@ Reserve Bank of NZ,2026-11-16 03:00,Financial system remains resilient as global
 Reserve Bank of NZ,2026-11-11 03:00,RBNZ Reverse Stress Test demonstrates resilience of insurers and improves risk management,https://www.rbnz.govt.nz/news-and-events/news/2026/11/rbnz-reverse-stress-test-demonstrates-resilience-of-insurers-and-improves-risk-management
 Reserve Bank of NZ,2026-11-05 03:00,Reserve Bank files DCS disclosure charge against Westpac New Zealand Limited,https://www.rbnz.govt.nz/news-and-events/news/2026/11/reserve-bank-files-dcs-disclosure-charge-against-westpac-new-zealand-limited
 Reserve Bank of NZ,2026-11-02 03:00,RBNZ registers Revolut as a bank in New Zealand,https://www.rbnz.govt.nz/news-and-events/news/2026/11/rbnz-registers-revolut-as-a-bank-in-new-zealand
-Bank of Japan,2026-12-16 00:00,BOJ Current Account Balances by Sector (Nov.),https://www.boj.or.jp/en/statistics/boj/other/cabs/cabs.xlsx
-Bank of Japan,2026-12-14 15:50,Tankan (Dec.): Comprehensive Data Set,https://www.boj.or.jp/en/statistics/tk/tankan12b.htm
-Bank of Japan,2026-12-14 00:00,Japanese Government Bonds Held by the Bank of Japan,https://www.boj.or.jp/en/statistics/boj/other/mei/release/2026/mei261210.xlsx
-Bank of Japan,2026-12-13 17:00,Bank of Japan Accounts (December 10),https://www.boj.or.jp/en/statistics/boj/other/acmai/release/2026/ac261210.htm
-Bank of Japan,2026-12-13 15:50,Tankan (Dec.): Summary and Outline,https://www.boj.or.jp/en/statistics/tk/tankan12a.htm
-Bank of Japan,2026-12-10 21:00,Semiannual Report on Currency and Monetary Control (Summary),https://www.boj.or.jp/en/mopo/diet/d_report/hanki26b.htm
-Bank of Japan,2026-12-09 23:30,Basic Figures on Fails (Nov.),https://www.boj.or.jp/en/statistics/set/bffail/sjgb2611.pdf
-Bank of Japan,2026-12-09 18:00,(Research Paper) IMES DPS: Estimating the Effects of Bank Lending Attitude on Corporate Credit: A Machine Learning Approach,https://www.boj.or.jp/en/research/imes/dps/dpse261210b.htm
-Bank of Japan,2026-12-09 18:00,(Research Paper) IMES DPS: Nonlinearities in Passive Demand Shocks: An Explainable AI Approach to the Bank of Japan's ETF Purchases,https://www.boj.or.jp/en/research/imes/dps/dpse261210a.htm
-Bank of Japan,2026-12-09 15:50,Corporate Goods Price Index (Nov.),https://www.boj.or.jp/en/statistics/pi/cgpi_release/cgpi2611.pdf
-Investing.com Forex,2026-12-15 21:12,Dollar holds at 21-mth peak as rate hike bets persist; c.banks awaited,https://www.investing.com/news/forex-news/asia-fx-weakens-as-dollar-holds-at-21mth-peak-on-rate-hike-bets-5088908
+Bank of Japan,2026-12-16 00:00,BOJ Current Account Balances by Sector (Nov.),http://www.boj.or.jp/en/statistics/boj/other/cabs/cabs.xlsx
+Bank of Japan,2026-12-14 15:50,Tankan (Dec.): Comprehensive Data Set,http://www.boj.or.jp/en/statistics/tk/tankan12b.htm
+Bank of Japan,2026-12-14 00:00,Japanese Government Bonds Held by the Bank of Japan,http://www.boj.or.jp/en/statistics/boj/other/mei/release/2026/mei261210.xlsx
+Bank of Japan,2026-12-13 17:00,Bank of Japan Accounts (December 10),http://www.boj.or.jp/en/statistics/boj/other/acmai/release/2026/ac261210.htm
+Bank of Japan,2026-12-13 15:50,Tankan (Dec.): Summary and Outline,http://www.boj.or.jp/en/statistics/tk/tankan12a.htm
+Bank of Japan,2026-12-10 21:00,Semiannual Report on Currency and Monetary Control (Summary),http://www.boj.or.jp/en/mopo/diet/d_report/hanki26b.htm
+Bank of Japan,2026-12-09 23:30,Basic Figures on Fails (Nov.),http://www.boj.or.jp/en/statistics/set/bffail/sjgb2611.pdf
+Bank of Japan,2026-12-09 18:00,(Research Paper) IMES DPS: Estimating the Effects of Bank Lending Attitude on Corporate Credit: A Machine Learning Approach,http://www.boj.or.jp/en/research/imes/dps/dpse261210b.htm
+Bank of Japan,2026-12-09 18:00,(Research Paper) IMES DPS: Nonlinearities in Passive Demand Shocks: An Explainable AI Approach to the Bank of Japan's ETF Purchases,http://www.boj.or.jp/en/research/imes/dps/dpse261210a.htm
+Bank of Japan,2026-12-09 15:50,Corporate Goods Price Index (Nov.),http://www.boj.or.jp/en/statistics/pi/cgpi_release/cgpi2611.pdf
+Investing.com Forex,2026-12-16 02:55,Dollar holds 21-month peak on Fed hike bets; Sterling slips on soft UK CPI,https://www.investing.com/news/forex-news/asia-fx-weakens-as-dollar-holds-at-21mth-peak-on-rate-hike-bets-5088908
+Investing.com Forex,2026-12-16 02:35,Citi sees NZD/JPY falling below ¥80 in coming months,https://www.investing.com/news/forex-news/citi-sees-nzdjpy-falling-below-80-in-coming-months-93CH-5089423
+Investing.com Forex,2026-12-16 01:28,Euro yields steady before ECB hike as AI rout counters U.S. inflation sting,https://www.investing.com/news/forex-news/euro-yields-steady-before-ecb-hike-as-ai-rout-counters-us-inflation-sting-5089301
 Investing.com Forex,2026-12-15 12:45,Dollar halts relentless rally after mixed U.S. producer inflation report,https://www.investing.com/news/forex-news/asia-fx-weakens-as-yuan-falls-on-soft-data-dollar-hits-21mth-high-5086371
 Investing.com Forex,2026-12-15 10:53,Canadian dollar ticks up as greenback dips on mixed U.S. producer inflation data,https://www.investing.com/news/forex-news/canadian-dollar-ticks-up-as-greenback-dips-on-mixed-us-producer-inflation-data-5088074
 Investing.com Forex,2026-12-15 05:44,Treasury yields edge up as hot core producer prices offset softer annual inflation,https://www.investing.com/news/forex-news/german-bunds-pause-after-longest-rally-since-2015-ahead-of-ecb-5086825
@@ -58,8 +60,6 @@ Investing.com Forex,2026-12-15 02:44,"Goldman Sachs holds EUR/USD forecast at 1.
 Investing.com Forex,2026-12-15 02:19,Citi sees further yen strength against the Australian dollar,https://www.investing.com/news/forex-news/citi-sees-further-yen-strength-against-the-australian-dollar-93CH-5086896
 Investing.com Forex,2026-12-14 13:18,"Dollar climbs to kick off key week marked by Europe, UK, and Japan rate decisions",https://www.investing.com/news/forex-news/asia-fx-muted-as-dollar-holds-near-21mth-high-ahead-of-cbankpacked-week-5084273
 Investing.com Forex,2026-12-14 11:32,Loonie slips after Canadian headline CPI posts largest monthly fall since Dec 2022,https://www.investing.com/news/forex-news/loonie-slips-after-canadian-headline-cpi-posts-largest-monthly-fall-since-dec-2022-5085777
-Investing.com Forex,2026-12-14 05:20,Treasuries hold near two-week highs as traders brace for global rate-hike blitz,https://www.investing.com/news/forex-news/global-bonds-catch-breath-ahead-of-central-bank-gauntlet-5084684
-Investing.com Forex,2026-12-13 03:00,Goldman explains how to position in FX for more frequent growth shocks,https://www.investing.com/news/forex-news/goldman-explains-how-to-position-in-fx-for-more-frequent-growth-shocks-5083915
 CNBC Markets,2026-12-15 11:25,Prediction markets see a lower likelihood of the S&P 500 ending the year in positive territory,https://www.cnbc.com/2026/12/15/prediction-markets-sp-500-year-end-performance.html
 CNBC Markets,2026-12-15 12:34,"New York Fed President Williams points to more rate hikes, cites AI's impact",https://www.cnbc.com/2026/12/15/rate-hikes-ai-new-york-fed-williams.html
 CNBC Markets,2026-12-14 19:30,China's economy shows continued weakness in November as key economic indicators disappoint,https://www.cnbc.com/2026/12/15/china-economy-retail-sales-november.html
@@ -70,13 +70,13 @@ CNBC Markets,2026-12-12 10:00,"'Not crawl under your desk' situation, but Janus 
 CNBC Markets,2026-12-12 08:00,'Not a glass-half-empty market': Pimco sees fixed income ETFs as key tool for fighting volatility,https://www.cnbc.com/2026/12/12/pimcos-playbook-for-fighting-market-volatility-includes-bond-etfs.html
 CNBC Markets,2026-12-11 11:52,Fed's Goolsbee worries that inflation is 'getting worse'; Waller presses case for more hikes,https://www.cnbc.com/2026/12/11/chicago-fed-president-goolsbee-worries-that-inflation-is-getting-worse.html
 CNBC Markets,2026-12-10 13:12,Prediction markets whiff on Time ‘Person of the Year’ after Dario Amodei revealed as winner,https://www.cnbc.com/2026/12/10/time-person-year-dario-amodei-prediction-markets.html
-BBC Business,2026-12-15 23:59,Government to propose £150 fee on all households to fund BBC,https://www.bbc.co.uk/news/articles/cqgklvze1lp2o?at_medium=RSS&at_campaign=rss
+BBC Business,2026-12-16 01:11,UK inflation rate holds steady as cheaper fuel offsets higher food costs,https://www.bbc.co.uk/news/articles/ck1ewx698w3qo?at_medium=RSS&at_campaign=rss
+BBC Business,2026-12-16 04:28,What is happening to UK prices?,https://www.bbc.co.uk/news/articles/c17rgd8e9gjo?at_medium=RSS&at_campaign=rss
+BBC Business,2026-12-16 04:01,"The Range, Wilko and Homebase warn customer data accessed in latest cyber breach",https://www.bbc.co.uk/news/articles/c6gm30dg29rlo?at_medium=RSS&at_campaign=rss
+BBC Business,2026-12-16 01:09,Government to propose £150 fee on all households to fund BBC,https://www.bbc.co.uk/news/articles/cqgklvze1lp2o?at_medium=RSS&at_campaign=rss
 BBC Business,2026-12-15 21:55,The key questions US Commerce Secretary Lutnick could face over Nvidia scandal,https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&at_campaign=rss
+BBC Business,2026-12-14 16:03,Will the Nvidia scandal help rival chip makers?,https://www.bbc.co.uk/news/articles/cr8682j969d2o?at_medium=RSS&at_campaign=rss
+BBC Business,2026-12-16 04:39,Why cyber hacking is helping revive technology many thought obsolete,https://www.bbc.co.uk/news/articles/c8vg2xz9lwz0o?at_medium=RSS&at_campaign=rss
 BBC Business,2026-12-15 23:44,Tesco plans grocery deliveries by drone,https://www.bbc.co.uk/news/articles/cw143dyg47m4o?at_medium=RSS&at_campaign=rss
 BBC Business,2026-12-15 19:00,Kourtney Kardashian Barker's Lemme supplement brand sold in reported $1bn deal,https://www.bbc.co.uk/news/articles/c3ewve4eqdrdo?at_medium=RSS&at_campaign=rss
-BBC Business,2026-12-14 16:03,Will the Nvidia scandal help rival chip makers?,https://www.bbc.co.uk/news/articles/cr8682j969d2o?at_medium=RSS&at_campaign=rss
 BBC Business,2026-12-15 05:07,Sainsbury's hit by data breach as spate of cyber incidents continues,https://www.bbc.co.uk/news/articles/c6wy94d84533o?at_medium=RSS&at_campaign=rss
-BBC Business,2026-12-15 08:46,Millions of drivers face possible payment delays after car finance compensation scheme axed,https://www.bbc.co.uk/news/articles/crq5vn2nw4jyo?at_medium=RSS&at_campaign=rss
-BBC Business,2026-12-15 00:44,Pay growth fails to outstrip price rises for first time in more than three years,https://www.bbc.co.uk/news/articles/c65y150d1n3go?at_medium=RSS&at_campaign=rss
-BBC Business,2026-12-15 07:14,Meet the supermarket bargain hunters doing Christmas dinner for under £20,https://www.bbc.co.uk/news/articles/cm174zrx7dweo?at_medium=RSS&at_campaign=rss
-BBC Business,2026-12-15 06:06,Tesla's self-driving system approved for whole of EU,https://www.bbc.co.uk/news/articles/cmd61d5d6dvxo?at_medium=RSS&at_campaign=rss
