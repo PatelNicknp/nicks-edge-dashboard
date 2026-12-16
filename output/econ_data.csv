@@ -2,7 +2,7 @@ country,category,indicator,event,date,actual,forecast,previous,surprise,signal,g
 US,Growth,GDP,GDP,20261125,4.3%,3.4%,2.2%,0.9,1,higher,ok
 US,Growth,Manufacturing PMI,ISM Manufacturing PMI,20261201,55.4,55.0,55.5,0.4,1,higher,ok
 US,Growth,Services PMI,ISM Non-Manufacturing PMI,20261203,55.8,54.6,54.5,1.2,1,higher,ok
-US,Growth,Retail sales,Retail Sales,20261117,0.2%,0.1%,0.8%,0.1,1,higher,ok
+US,Growth,Retail sales,Retail Sales,20261216,0.0%,0.0%,0.3%,0.0,0,higher,ok
 US,Growth,Consumer confidence,CB Consumer Confidence,20261124,103.3,92.4,91.9,10.9,1,higher,ok
 US,Inflation,CPI y/y,CPI,20261210,3.7%,3.7%,3.7%,0.0,0,higher,ok
 US,Inflation,PPI y/y,PPI,20261215,5.7%,5.9%,6.3%,-0.2,-1,higher,ok
