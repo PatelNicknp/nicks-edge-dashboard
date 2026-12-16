@@ -1,5 +1,4 @@
 time_pt,time_pt_sort,currency,impact,event,forecast,previous
-Wed 2026-12-16 01:45 PM PT,202612161345,NZD,High,GDP q/q,0.5%,0.2%
 Wed 2026-12-16 04:00 PM PT,202612161600,AUD,Low,MI Inflation Expectations,,5.3%
 Wed 2026-12-16 04:30 PM PT,202612161630,AUD,High,Employment Change,21.5K,-43.5K
 Wed 2026-12-16 04:30 PM PT,202612161630,AUD,High,Unemployment Rate,4.9%,4.9%
@@ -8,8 +7,8 @@ Thu 2026-12-17 01:00 AM PT,202612170100,EUR,Low,German ifo Business Climate,90.9
 Thu 2026-12-17 02:00 AM PT,202612170200,EUR,Low,Final Core CPI y/y,2.4%,2.4%
 Thu 2026-12-17 02:00 AM PT,202612170200,EUR,Low,Final CPI y/y,3.7%,3.7%
 Thu 2026-12-17 03:15 AM PT,202612170315,EUR,Medium,EU Economic Summit,,
-Thu 2026-12-17 04:00 AM PT,202612170400,GBP,Low,BOE Inflation Letter,,
 Thu 2026-12-17 04:00 AM PT,202612170400,GBP,High,Official Bank Rate,4.25%,4.00%
+Thu 2026-12-17 04:00 AM PT,202612170400,GBP,Low,BOE Inflation Letter,,
 Thu 2026-12-17 04:00 AM PT,202612170400,GBP,High,Monetary Policy Summary,,
 Thu 2026-12-17 04:00 AM PT,202612170400,GBP,High,MPC Official Bank Rate Votes,5-0-4,9-0-0
 Thu 2026-12-17 05:15 AM PT,202612170515,EUR,High,Main Refinancing Rate,2.90%,2.65%

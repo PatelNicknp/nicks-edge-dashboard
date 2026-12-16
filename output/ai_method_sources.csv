@@ -3,7 +3,7 @@ EUR,2y,2.93,-0.19,2026-12-16,2026-11-18,"Bundesbank, German 2-year Bund yield",O
 GBP,2y,4.66,-0.34,2026-12-16,one month earlier,"Trading Economics, UK 2-year gilt (Bank of England has no free daily 2-year file)",OK,
 AUD,2y,4.545,-0.262,2026-12-09,2026-11-11,"Reserve Bank of Australia, 2-year government bond yield",OK,
 NZD,2y,3.86,-0.12,2026-12-16,one month earlier,"Trading Economics, NZ 2-year yield (RBNZ blocks automated downloads)",OK,
-USD,2y,4.67,-0.13,2026-12-15,2026-11-17,FRED DGS2,OK,
+USD,2y,4.71,-0.09,2026-12-16,2026-11-18,FRED DGS2,OK,
 CAD,2y,3.13,-0.17,2026-12-15,2026-11-17,"Bank of Canada, 2-year benchmark bond yield",OK,
 CHF,2y,0.15,-0.14,2026-12-16,one month earlier,"Trading Economics, Swiss 2-year yield (SNB daily file is not current)",OK,
 JPY,2y,1.817,-0.061,2026-12-15,2026-11-17,"Japan Ministry of Finance, 2-year JGB yield",OK,

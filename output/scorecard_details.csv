@@ -1,9 +1,9 @@
 symbol,section,item,value,signal
 EURGBP,Technicals,Trend score,above; up,2
 EURGBP,Technicals,Seasonality (10-year avg this month),"+0.44%, up 70% of years",1
-EURGBP,COT,Net positioning,"EUR -82,516 / GBP -10,735",0
-EURGBP,COT,Latest weekly change,EUR +0.36 / GBP +7.88,0
-EURGBP,Crowd,Sentiment,"retail long %: 74; crowd: mostly long; source: IG client sentiment, Wed Dec 16, 9:54 AM PT",-1
+EURGBP,COT,Net positioning,"EUR -75,755 / GBP -13,380",0
+EURGBP,COT,Latest weekly change,EUR +0.90 / GBP -0.45,2
+EURGBP,Crowd,Sentiment,"retail long %: 73; crowd: mostly long; source: IG client sentiment, Wed Dec 16, 1:54 PM PT",-1
 EURGBP,Growth,GDP,"EUR +0, GBP +0",0
 EURGBP,Growth,Manufacturing PMI,"EUR -1, GBP -1",0
 EURGBP,Growth,Services PMI,"EUR -1, GBP -1",0
@@ -22,9 +22,9 @@ EURGBP,News risk,High impact next 24h,GBP Monetary Policy Summary Thu 4:00 AM PT
 EURGBP,News risk,Medium impact next 24h,EUR EU Economic Summit Thu 3:15 AM PT,0
 EURAUD,Technicals,Trend score,above; up,2
 EURAUD,Technicals,Seasonality (10-year avg this month),"+0.27%, up 40% of years",1
-EURAUD,COT,Net positioning,"EUR -82,516 / AUD -95,822",0
-EURAUD,COT,Latest weekly change,EUR +0.36 / AUD +5.36,0
-EURAUD,Crowd,Sentiment,"retail long %: 53; crowd: mostly long; source: IG client sentiment, Wed Dec 16, 9:54 AM PT",0
+EURAUD,COT,Net positioning,"EUR -75,755 / AUD -78,962",0
+EURAUD,COT,Latest weekly change,EUR +0.90 / AUD +3.80,0
+EURAUD,Crowd,Sentiment,"retail long %: 50; crowd: mostly long; source: IG client sentiment, Wed Dec 16, 1:54 PM PT",0
 EURAUD,Growth,GDP,"EUR +0, AUD -1",1
 EURAUD,Growth,Manufacturing PMI,"EUR -1, AUD +0",-1
 EURAUD,Growth,Services PMI,"EUR -1, AUD +0",-1
@@ -43,9 +43,9 @@ EURAUD,News risk,High impact next 24h,AUD Employment Change Wed 4:30 PM PT | AUD
 EURAUD,News risk,Medium impact next 24h,EUR EU Economic Summit Thu 3:15 AM PT,0
 EURNZD,Technicals,Trend score,below; up,-1
 EURNZD,Technicals,Seasonality (10-year avg this month),"+0.17%, up 70% of years",1
-EURNZD,COT,Net positioning,"EUR -82,516 / NZD -52,069",0
-EURNZD,COT,Latest weekly change,EUR +0.36 / NZD +1.88,0
-EURNZD,Crowd,Sentiment,"retail long %: 30; crowd: mostly short; source: IG client sentiment, Wed Dec 16, 9:54 AM PT",1
+EURNZD,COT,Net positioning,"EUR -75,755 / NZD -46,273",0
+EURNZD,COT,Latest weekly change,EUR +0.90 / NZD +5.35,0
+EURNZD,Crowd,Sentiment,"retail long %: 28; crowd: mostly short; source: IG client sentiment, Wed Dec 16, 1:54 PM PT",1
 EURNZD,Growth,GDP,"EUR +0, NZD +1",-1
 EURNZD,Growth,Manufacturing PMI,"EUR -1, NZD +0",-1
 EURNZD,Growth,Services PMI,"EUR -1, NZD +0",-1
@@ -60,13 +60,13 @@ EURNZD,Jobs,Unemployment rate,"EUR -1, NZD -1",0
 EURNZD,Jobs,Jobless claims,"EUR +0, NZD +0",0
 EURNZD,Jobs,JOLTS,"EUR +0, NZD +0",0
 EURNZD,Jobs,ADP,"EUR +0, NZD +0",0
-EURNZD,News risk,High impact next 24h,NZD GDP q/q Wed 1:45 PM PT | EUR Main Refinancing Rate Thu 5:15 AM PT (+2 more),0
+EURNZD,News risk,High impact next 24h,EUR Main Refinancing Rate Thu 5:15 AM PT | EUR Monetary Policy Statement Thu 5:15 AM PT (+1 more),0
 EURNZD,News risk,Medium impact next 24h,EUR EU Economic Summit Thu 3:15 AM PT,0
 EURUSD,Technicals,Trend score,below; down or flat,-2
 EURUSD,Technicals,Seasonality (10-year avg this month),"+0.91%, up 80% of years",1
-EURUSD,COT,Net positioning,"EUR -82,516 / USD +11,746",-2
-EURUSD,COT,Latest weekly change,EUR +0.36 / USD +0.29,0
-EURUSD,Crowd,Sentiment,"retail long %: 65; crowd: mostly long; source: IG client sentiment, Wed Dec 16, 9:54 AM PT",-1
+EURUSD,COT,Net positioning,"EUR -75,755 / USD +17,502",-2
+EURUSD,COT,Latest weekly change,EUR +0.90 / USD +5.99,0
+EURUSD,Crowd,Sentiment,"retail long %: 66; crowd: mostly long; source: IG client sentiment, Wed Dec 16, 1:54 PM PT",-1
 EURUSD,Growth,GDP,"EUR +0, USD +1",-1
 EURUSD,Growth,Manufacturing PMI,"EUR -1, USD +1",-2
 EURUSD,Growth,Services PMI,"EUR -1, USD +1",-2
@@ -85,9 +85,9 @@ EURUSD,News risk,High impact next 24h,EUR Main Refinancing Rate Thu 5:15 AM PT |
 EURUSD,News risk,Medium impact next 24h,EUR EU Economic Summit Thu 3:15 AM PT | USD Philly Fed Manufacturing Index Thu 5:30 AM PT,0
 EURCAD,Technicals,Trend score,above; down or flat,1
 EURCAD,Technicals,Seasonality (10-year avg this month),"+0.34%, up 60% of years",1
-EURCAD,COT,Net positioning,"EUR -82,516 / CAD -105,031",0
-EURCAD,COT,Latest weekly change,EUR +0.36 / CAD -15.70,2
-EURCAD,Crowd,Sentiment,"retail long %: 51; crowd: mostly long; source: IG client sentiment, Wed Dec 16, 9:54 AM PT",0
+EURCAD,COT,Net positioning,"EUR -75,755 / CAD -122,048",0
+EURCAD,COT,Latest weekly change,EUR +0.90 / CAD -0.54,2
+EURCAD,Crowd,Sentiment,"retail long %: 51; crowd: mostly long; source: IG client sentiment, Wed Dec 16, 1:54 PM PT",0
 EURCAD,Growth,GDP,"EUR +0, CAD -1",1
 EURCAD,Growth,Manufacturing PMI,"EUR -1, CAD +0",-1
 EURCAD,Growth,Services PMI,"EUR -1, CAD +0",-1
@@ -106,9 +106,9 @@ EURCAD,News risk,High impact next 24h,EUR Main Refinancing Rate Thu 5:15 AM PT |
 EURCAD,News risk,Medium impact next 24h,EUR EU Economic Summit Thu 3:15 AM PT,0
 EURCHF,Technicals,Trend score,above; up,2
 EURCHF,Technicals,Seasonality (10-year avg this month),"-0.49%, up 30% of years",-1
-EURCHF,COT,Net positioning,"EUR -82,516 / CHF -20,487",0
-EURCHF,COT,Latest weekly change,EUR +0.36 / CHF -21.40,2
-EURCHF,Crowd,Sentiment,"retail long %: 71; crowd: mostly long; source: IG client sentiment, Wed Dec 16, 9:54 AM PT",-1
+EURCHF,COT,Net positioning,"EUR -75,755 / CHF -23,708",0
+EURCHF,COT,Latest weekly change,EUR +0.90 / CHF -3.17,2
+EURCHF,Crowd,Sentiment,"retail long %: 72; crowd: mostly long; source: IG client sentiment, Wed Dec 16, 1:54 PM PT",-1
 EURCHF,Growth,GDP,"EUR +0, CHF -1",1
 EURCHF,Growth,Manufacturing PMI,"EUR -1, CHF +1",-2
 EURCHF,Growth,Services PMI,"EUR -1, CHF +0",-1
@@ -127,9 +127,9 @@ EURCHF,News risk,High impact next 24h,EUR Main Refinancing Rate Thu 5:15 AM PT |
 EURCHF,News risk,Medium impact next 24h,EUR EU Economic Summit Thu 3:15 AM PT,0
 EURJPY,Technicals,Trend score,below; down or flat,-2
 EURJPY,Technicals,Seasonality (10-year avg this month),"+0.58%, up 70% of years",1
-EURJPY,COT,Net positioning,"EUR -82,516 / JPY +40,557",-2
-EURJPY,COT,Latest weekly change,EUR +0.36 / JPY -5.50,2
-EURJPY,Crowd,Sentiment,"retail long %: 46; crowd: mostly short; source: IG client sentiment, Wed Dec 16, 9:54 AM PT",0
+EURJPY,COT,Net positioning,"EUR -75,755 / JPY +14,778",-2
+EURJPY,COT,Latest weekly change,EUR +0.90 / JPY -4.35,2
+EURJPY,Crowd,Sentiment,"retail long %: 48; crowd: mostly short; source: IG client sentiment, Wed Dec 16, 1:54 PM PT",0
 EURJPY,Growth,GDP,"EUR +0, JPY -1",1
 EURJPY,Growth,Manufacturing PMI,"EUR -1, JPY +1",-2
 EURJPY,Growth,Services PMI,"EUR -1, JPY +0",-1
@@ -148,9 +148,9 @@ EURJPY,News risk,High impact next 24h,EUR Main Refinancing Rate Thu 5:15 AM PT |
 EURJPY,News risk,Medium impact next 24h,EUR EU Economic Summit Thu 3:15 AM PT,0
 GBPAUD,Technicals,Trend score,above; up,2
 GBPAUD,Technicals,Seasonality (10-year avg this month),"-0.17%, up 30% of years",-1
-GBPAUD,COT,Net positioning,"GBP -10,735 / AUD -95,822",0
-GBPAUD,COT,Latest weekly change,GBP +7.88 / AUD +5.36,0
-GBPAUD,Crowd,Sentiment,"retail long %: 49; crowd: mostly short; source: IG client sentiment, Wed Dec 16, 9:54 AM PT",0
+GBPAUD,COT,Net positioning,"GBP -13,380 / AUD -78,962",0
+GBPAUD,COT,Latest weekly change,GBP -0.45 / AUD +3.80,-2
+GBPAUD,Crowd,Sentiment,"retail long %: 50; crowd: mostly long; source: IG client sentiment, Wed Dec 16, 1:54 PM PT",0
 GBPAUD,Growth,GDP,"GBP +0, AUD -1",1
 GBPAUD,Growth,Manufacturing PMI,"GBP -1, AUD +0",-1
 GBPAUD,Growth,Services PMI,"GBP -1, AUD +0",-1
@@ -168,9 +168,9 @@ GBPAUD,Jobs,ADP,"GBP +0, AUD +0",0
 GBPAUD,News risk,High impact next 24h,AUD Employment Change Wed 4:30 PM PT | AUD Unemployment Rate Wed 4:30 PM PT (+3 more),0
 GBPNZD,Technicals,Trend score,below; down or flat,-2
 GBPNZD,Technicals,Seasonality (10-year avg this month),"-0.26%, up 50% of years",-1
-GBPNZD,COT,Net positioning,"GBP -10,735 / NZD -52,069",0
-GBPNZD,COT,Latest weekly change,GBP +7.88 / NZD +1.88,0
-GBPNZD,Crowd,Sentiment,"retail long %: 30; crowd: mostly short; source: IG client sentiment, Wed Dec 16, 9:54 AM PT",1
+GBPNZD,COT,Net positioning,"GBP -13,380 / NZD -46,273",0
+GBPNZD,COT,Latest weekly change,GBP -0.45 / NZD +5.35,-2
+GBPNZD,Crowd,Sentiment,"retail long %: 27; crowd: mostly short; source: IG client sentiment, Wed Dec 16, 1:54 PM PT",1
 GBPNZD,Growth,GDP,"GBP +0, NZD +1",-1
 GBPNZD,Growth,Manufacturing PMI,"GBP -1, NZD +0",-1
 GBPNZD,Growth,Services PMI,"GBP -1, NZD +0",-1
@@ -185,12 +185,12 @@ GBPNZD,Jobs,Unemployment rate,"GBP -1, NZD -1",0
 GBPNZD,Jobs,Jobless claims,"GBP +1, NZD +0",1
 GBPNZD,Jobs,JOLTS,"GBP +0, NZD +0",0
 GBPNZD,Jobs,ADP,"GBP +0, NZD +0",0
-GBPNZD,News risk,High impact next 24h,NZD GDP q/q Wed 1:45 PM PT | GBP Monetary Policy Summary Thu 4:00 AM PT (+2 more),0
+GBPNZD,News risk,High impact next 24h,GBP Monetary Policy Summary Thu 4:00 AM PT | GBP MPC Official Bank Rate Votes Thu 4:00 AM PT (+1 more),0
 GBPUSD,Technicals,Trend score,below; down or flat,-2
 GBPUSD,Technicals,Seasonality (10-year avg this month),"+0.48%, up 70% of years",1
-GBPUSD,COT,Net positioning,"GBP -10,735 / USD +11,746",-2
-GBPUSD,COT,Latest weekly change,GBP +7.88 / USD +0.29,0
-GBPUSD,Crowd,Sentiment,"retail long %: 68; crowd: mostly long; source: IG client sentiment, Wed Dec 16, 9:54 AM PT",-1
+GBPUSD,COT,Net positioning,"GBP -13,380 / USD +17,502",-2
+GBPUSD,COT,Latest weekly change,GBP -0.45 / USD +5.99,-2
+GBPUSD,Crowd,Sentiment,"retail long %: 68; crowd: mostly long; source: IG client sentiment, Wed Dec 16, 1:54 PM PT",-1
 GBPUSD,Growth,GDP,"GBP +0, USD +1",-1
 GBPUSD,Growth,Manufacturing PMI,"GBP -1, USD +1",-2
 GBPUSD,Growth,Services PMI,"GBP -1, USD +1",-2
@@ -209,9 +209,9 @@ GBPUSD,News risk,High impact next 24h,GBP Monetary Policy Summary Thu 4:00 AM PT
 GBPUSD,News risk,Medium impact next 24h,USD Philly Fed Manufacturing Index Thu 5:30 AM PT,0
 GBPCAD,Technicals,Trend score,below; down or flat,-2
 GBPCAD,Technicals,Seasonality (10-year avg this month),"-0.09%, up 50% of years",-1
-GBPCAD,COT,Net positioning,"GBP -10,735 / CAD -105,031",0
-GBPCAD,COT,Latest weekly change,GBP +7.88 / CAD -15.70,2
-GBPCAD,Crowd,Sentiment,"retail long %: 43; crowd: mostly short; source: IG client sentiment, Wed Dec 16, 9:54 AM PT",0
+GBPCAD,COT,Net positioning,"GBP -13,380 / CAD -122,048",0
+GBPCAD,COT,Latest weekly change,GBP -0.45 / CAD -0.54,0
+GBPCAD,Crowd,Sentiment,"retail long %: 43; crowd: mostly short; source: IG client sentiment, Wed Dec 16, 1:54 PM PT",0
 GBPCAD,Growth,GDP,"GBP +0, CAD -1",1
 GBPCAD,Growth,Manufacturing PMI,"GBP -1, CAD +0",-1
 GBPCAD,Growth,Services PMI,"GBP -1, CAD +0",-1
@@ -229,9 +229,9 @@ GBPCAD,Jobs,ADP,"GBP +0, CAD +0",0
 GBPCAD,News risk,High impact next 24h,GBP Monetary Policy Summary Thu 4:00 AM PT | GBP MPC Official Bank Rate Votes Thu 4:00 AM PT (+1 more),0
 GBPCHF,Technicals,Trend score,above; up,2
 GBPCHF,Technicals,Seasonality (10-year avg this month),"-0.92%, up 30% of years",-1
-GBPCHF,COT,Net positioning,"GBP -10,735 / CHF -20,487",0
-GBPCHF,COT,Latest weekly change,GBP +7.88 / CHF -21.40,2
-GBPCHF,Crowd,Sentiment,"retail long %: 66; crowd: mostly long; source: IG client sentiment, Wed Dec 16, 9:54 AM PT",-1
+GBPCHF,COT,Net positioning,"GBP -13,380 / CHF -23,708",0
+GBPCHF,COT,Latest weekly change,GBP -0.45 / CHF -3.17,0
+GBPCHF,Crowd,Sentiment,"retail long %: 66; crowd: mostly long; source: IG client sentiment, Wed Dec 16, 1:54 PM PT",-1
 GBPCHF,Growth,GDP,"GBP +0, CHF -1",1
 GBPCHF,Growth,Manufacturing PMI,"GBP -1, CHF +1",-2
 GBPCHF,Growth,Services PMI,"GBP -1, CHF +0",-1
@@ -249,9 +249,9 @@ GBPCHF,Jobs,ADP,"GBP +0, CHF +0",0
 GBPCHF,News risk,High impact next 24h,GBP Monetary Policy Summary Thu 4:00 AM PT | GBP MPC Official Bank Rate Votes Thu 4:00 AM PT (+1 more),0
 GBPJPY,Technicals,Trend score,below; down or flat,-2
 GBPJPY,Technicals,Seasonality (10-year avg this month),"+0.16%, up 70% of years",1
-GBPJPY,COT,Net positioning,"GBP -10,735 / JPY +40,557",-2
-GBPJPY,COT,Latest weekly change,GBP +7.88 / JPY -5.50,2
-GBPJPY,Crowd,Sentiment,"retail long %: 51; crowd: mostly long; source: IG client sentiment, Wed Dec 16, 9:54 AM PT",0
+GBPJPY,COT,Net positioning,"GBP -13,380 / JPY +14,778",-2
+GBPJPY,COT,Latest weekly change,GBP -0.45 / JPY -4.35,0
+GBPJPY,Crowd,Sentiment,"retail long %: 53; crowd: mostly long; source: IG client sentiment, Wed Dec 16, 1:54 PM PT",0
 GBPJPY,Growth,GDP,"GBP +0, JPY -1",1
 GBPJPY,Growth,Manufacturing PMI,"GBP -1, JPY +1",-2
 GBPJPY,Growth,Services PMI,"GBP -1, JPY +0",-1
@@ -269,9 +269,9 @@ GBPJPY,Jobs,ADP,"GBP +0, JPY +0",0
 GBPJPY,News risk,High impact next 24h,GBP Monetary Policy Summary Thu 4:00 AM PT | GBP MPC Official Bank Rate Votes Thu 4:00 AM PT (+1 more),0
 AUDNZD,Technicals,Trend score,below; down or flat,-2
 AUDNZD,Technicals,Seasonality (10-year avg this month),"-0.08%, up 40% of years",-1
-AUDNZD,COT,Net positioning,"AUD -95,822 / NZD -52,069",0
-AUDNZD,COT,Latest weekly change,AUD +5.36 / NZD +1.88,0
-AUDNZD,Crowd,Sentiment,"retail long %: 34; crowd: mostly short; source: IG client sentiment, Wed Dec 16, 9:54 AM PT",1
+AUDNZD,COT,Net positioning,"AUD -78,962 / NZD -46,273",0
+AUDNZD,COT,Latest weekly change,AUD +3.80 / NZD +5.35,0
+AUDNZD,Crowd,Sentiment,"retail long %: 34; crowd: mostly short; source: IG client sentiment, Wed Dec 16, 1:54 PM PT",1
 AUDNZD,Growth,GDP,"AUD -1, NZD +1",-2
 AUDNZD,Growth,Manufacturing PMI,"AUD +0, NZD +0",0
 AUDNZD,Growth,Services PMI,"AUD +0, NZD +0",0
@@ -286,12 +286,12 @@ AUDNZD,Jobs,Unemployment rate,"AUD -1, NZD -1",0
 AUDNZD,Jobs,Jobless claims,"AUD +0, NZD +0",0
 AUDNZD,Jobs,JOLTS,"AUD +0, NZD +0",0
 AUDNZD,Jobs,ADP,"AUD +0, NZD +0",0
-AUDNZD,News risk,High impact next 24h,NZD GDP q/q Wed 1:45 PM PT | AUD Employment Change Wed 4:30 PM PT (+1 more),0
+AUDNZD,News risk,High impact next 24h,AUD Employment Change Wed 4:30 PM PT | AUD Unemployment Rate Wed 4:30 PM PT,0
 AUDUSD,Technicals,Trend score,below; down or flat,-2
 AUDUSD,Technicals,Seasonality (10-year avg this month),"+0.71%, up 70% of years",1
-AUDUSD,COT,Net positioning,"AUD -95,822 / USD +11,746",-2
-AUDUSD,COT,Latest weekly change,AUD +5.36 / USD +0.29,0
-AUDUSD,Crowd,Sentiment,"retail long %: 72; crowd: mostly long; source: IG client sentiment, Wed Dec 16, 9:54 AM PT",-1
+AUDUSD,COT,Net positioning,"AUD -78,962 / USD +17,502",-2
+AUDUSD,COT,Latest weekly change,AUD +3.80 / USD +5.99,0
+AUDUSD,Crowd,Sentiment,"retail long %: 71; crowd: mostly long; source: IG client sentiment, Wed Dec 16, 1:54 PM PT",-1
 AUDUSD,Growth,GDP,"AUD -1, USD +1",-2
 AUDUSD,Growth,Manufacturing PMI,"AUD +0, USD +1",-1
 AUDUSD,Growth,Services PMI,"AUD +0, USD +1",-1
@@ -310,9 +310,9 @@ AUDUSD,News risk,High impact next 24h,AUD Employment Change Wed 4:30 PM PT | AUD
 AUDUSD,News risk,Medium impact next 24h,USD Philly Fed Manufacturing Index Thu 5:30 AM PT,0
 AUDCAD,Technicals,Trend score,below; down or flat,-2
 AUDCAD,Technicals,Seasonality (10-year avg this month),"+0.10%, up 70% of years",1
-AUDCAD,COT,Net positioning,"AUD -95,822 / CAD -105,031",0
-AUDCAD,COT,Latest weekly change,AUD +5.36 / CAD -15.70,2
-AUDCAD,Crowd,Sentiment,"retail long %: 63; crowd: mostly long; source: IG client sentiment, Wed Dec 16, 9:54 AM PT",-1
+AUDCAD,COT,Net positioning,"AUD -78,962 / CAD -122,048",0
+AUDCAD,COT,Latest weekly change,AUD +3.80 / CAD -0.54,2
+AUDCAD,Crowd,Sentiment,"retail long %: 61; crowd: mostly long; source: IG client sentiment, Wed Dec 16, 1:54 PM PT",-1
 AUDCAD,Growth,GDP,"AUD -1, CAD -1",0
 AUDCAD,Growth,Manufacturing PMI,"AUD +0, CAD +0",0
 AUDCAD,Growth,Services PMI,"AUD +0, CAD +0",0
@@ -330,9 +330,9 @@ AUDCAD,Jobs,ADP,"AUD +0, CAD +0",0
 AUDCAD,News risk,High impact next 24h,AUD Employment Change Wed 4:30 PM PT | AUD Unemployment Rate Wed 4:30 PM PT,0
 AUDCHF,Technicals,Trend score,below; down or flat,-2
 AUDCHF,Technicals,Seasonality (10-year avg this month),"-0.71%, up 50% of years",-1
-AUDCHF,COT,Net positioning,"AUD -95,822 / CHF -20,487",0
-AUDCHF,COT,Latest weekly change,AUD +5.36 / CHF -21.40,2
-AUDCHF,Crowd,Sentiment,"retail long %: 69; crowd: mostly long; source: IG client sentiment, Wed Dec 16, 9:54 AM PT",-1
+AUDCHF,COT,Net positioning,"AUD -78,962 / CHF -23,708",0
+AUDCHF,COT,Latest weekly change,AUD +3.80 / CHF -3.17,2
+AUDCHF,Crowd,Sentiment,"retail long %: 71; crowd: mostly long; source: IG client sentiment, Wed Dec 16, 1:54 PM PT",-1
 AUDCHF,Growth,GDP,"AUD -1, CHF -1",0
 AUDCHF,Growth,Manufacturing PMI,"AUD +0, CHF +1",-1
 AUDCHF,Growth,Services PMI,"AUD +0, CHF +0",0
@@ -350,9 +350,9 @@ AUDCHF,Jobs,ADP,"AUD +0, CHF +0",0
 AUDCHF,News risk,High impact next 24h,AUD Employment Change Wed 4:30 PM PT | AUD Unemployment Rate Wed 4:30 PM PT,0
 AUDJPY,Technicals,Trend score,below; down or flat,-2
 AUDJPY,Technicals,Seasonality (10-year avg this month),"+0.37%, up 50% of years",1
-AUDJPY,COT,Net positioning,"AUD -95,822 / JPY +40,557",-2
-AUDJPY,COT,Latest weekly change,AUD +5.36 / JPY -5.50,2
-AUDJPY,Crowd,Sentiment,"retail long %: 53; crowd: mostly long; source: IG client sentiment, Wed Dec 16, 9:54 AM PT",0
+AUDJPY,COT,Net positioning,"AUD -78,962 / JPY +14,778",-2
+AUDJPY,COT,Latest weekly change,AUD +3.80 / JPY -4.35,2
+AUDJPY,Crowd,Sentiment,"retail long %: 56; crowd: mostly long; source: IG client sentiment, Wed Dec 16, 1:54 PM PT",0
 AUDJPY,Growth,GDP,"AUD -1, JPY -1",0
 AUDJPY,Growth,Manufacturing PMI,"AUD +0, JPY +1",-1
 AUDJPY,Growth,Services PMI,"AUD +0, JPY +0",0
@@ -370,9 +370,9 @@ AUDJPY,Jobs,ADP,"AUD +0, JPY +0",0
 AUDJPY,News risk,High impact next 24h,AUD Employment Change Wed 4:30 PM PT | AUD Unemployment Rate Wed 4:30 PM PT,0
 NZDUSD,Technicals,Trend score,below; down or flat,-2
 NZDUSD,Technicals,Seasonality (10-year avg this month),"+0.79%, up 60% of years",1
-NZDUSD,COT,Net positioning,"NZD -52,069 / USD +11,746",-2
-NZDUSD,COT,Latest weekly change,NZD +1.88 / USD +0.29,0
-NZDUSD,Crowd,Sentiment,"retail long %: 71; crowd: mostly long; source: IG client sentiment, Wed Dec 16, 9:54 AM PT",-1
+NZDUSD,COT,Net positioning,"NZD -46,273 / USD +17,502",-2
+NZDUSD,COT,Latest weekly change,NZD +5.35 / USD +5.99,0
+NZDUSD,Crowd,Sentiment,"retail long %: 71; crowd: mostly long; source: IG client sentiment, Wed Dec 16, 1:54 PM PT",-1
 NZDUSD,Growth,GDP,"NZD +1, USD +1",0
 NZDUSD,Growth,Manufacturing PMI,"NZD +0, USD +1",-1
 NZDUSD,Growth,Services PMI,"NZD +0, USD +1",-1
@@ -387,13 +387,13 @@ NZDUSD,Jobs,Unemployment rate,"NZD -1, USD +1",-2
 NZDUSD,Jobs,Jobless claims,"NZD +0, USD -1",1
 NZDUSD,Jobs,JOLTS,"NZD +0, USD +1",-1
 NZDUSD,Jobs,ADP,"NZD +0, USD -1",1
-NZDUSD,News risk,High impact next 24h,NZD GDP q/q Wed 1:45 PM PT,0
+NZDUSD,News risk,High impact next 24h,none,0
 NZDUSD,News risk,Medium impact next 24h,USD Philly Fed Manufacturing Index Thu 5:30 AM PT,0
 NZDCAD,Technicals,Trend score,above; down or flat,1
 NZDCAD,Technicals,Seasonality (10-year avg this month),"+0.19%, up 70% of years",1
-NZDCAD,COT,Net positioning,"NZD -52,069 / CAD -105,031",0
-NZDCAD,COT,Latest weekly change,NZD +1.88 / CAD -15.70,2
-NZDCAD,Crowd,Sentiment,"retail long %: 75; crowd: mostly long; source: IG client sentiment, Wed Dec 16, 9:54 AM PT",-1
+NZDCAD,COT,Net positioning,"NZD -46,273 / CAD -122,048",0
+NZDCAD,COT,Latest weekly change,NZD +5.35 / CAD -0.54,2
+NZDCAD,Crowd,Sentiment,"retail long %: 75; crowd: mostly long; source: IG client sentiment, Wed Dec 16, 1:54 PM PT",-1
 NZDCAD,Growth,GDP,"NZD +1, CAD -1",2
 NZDCAD,Growth,Manufacturing PMI,"NZD +0, CAD +0",0
 NZDCAD,Growth,Services PMI,"NZD +0, CAD +0",0
@@ -408,12 +408,12 @@ NZDCAD,Jobs,Unemployment rate,"NZD -1, CAD +1",-2
 NZDCAD,Jobs,Jobless claims,"NZD +0, CAD +0",0
 NZDCAD,Jobs,JOLTS,"NZD +0, CAD +0",0
 NZDCAD,Jobs,ADP,"NZD +0, CAD +0",0
-NZDCAD,News risk,High impact next 24h,NZD GDP q/q Wed 1:45 PM PT,0
+NZDCAD,News risk,High impact next 24h,none,0
 NZDCHF,Technicals,Trend score,above; up,2
 NZDCHF,Technicals,Seasonality (10-year avg this month),"-0.63%, up 20% of years",-1
-NZDCHF,COT,Net positioning,"NZD -52,069 / CHF -20,487",0
-NZDCHF,COT,Latest weekly change,NZD +1.88 / CHF -21.40,2
-NZDCHF,Crowd,Sentiment,"retail long %: 76; crowd: mostly long; source: IG client sentiment, Wed Dec 16, 9:54 AM PT",-1
+NZDCHF,COT,Net positioning,"NZD -46,273 / CHF -23,708",0
+NZDCHF,COT,Latest weekly change,NZD +5.35 / CHF -3.17,2
+NZDCHF,Crowd,Sentiment,"retail long %: 76; crowd: mostly long; source: IG client sentiment, Wed Dec 16, 1:54 PM PT",-1
 NZDCHF,Growth,GDP,"NZD +1, CHF -1",2
 NZDCHF,Growth,Manufacturing PMI,"NZD +0, CHF +1",-1
 NZDCHF,Growth,Services PMI,"NZD +0, CHF +0",0
@@ -428,12 +428,12 @@ NZDCHF,Jobs,Unemployment rate,"NZD -1, CHF +0",-1
 NZDCHF,Jobs,Jobless claims,"NZD +0, CHF +0",0
 NZDCHF,Jobs,JOLTS,"NZD +0, CHF +0",0
 NZDCHF,Jobs,ADP,"NZD +0, CHF +0",0
-NZDCHF,News risk,High impact next 24h,NZD GDP q/q Wed 1:45 PM PT,0
+NZDCHF,News risk,High impact next 24h,none,0
 NZDJPY,Technicals,Trend score,below; down or flat,-2
 NZDJPY,Technicals,Seasonality (10-year avg this month),"+0.45%, up 60% of years",1
-NZDJPY,COT,Net positioning,"NZD -52,069 / JPY +40,557",-2
-NZDJPY,COT,Latest weekly change,NZD +1.88 / JPY -5.50,2
-NZDJPY,Crowd,Sentiment,"retail long %: 67; crowd: mostly long; source: IG client sentiment, Wed Dec 16, 9:54 AM PT",-1
+NZDJPY,COT,Net positioning,"NZD -46,273 / JPY +14,778",-2
+NZDJPY,COT,Latest weekly change,NZD +5.35 / JPY -4.35,2
+NZDJPY,Crowd,Sentiment,"retail long %: 68; crowd: mostly long; source: IG client sentiment, Wed Dec 16, 1:54 PM PT",-1
 NZDJPY,Growth,GDP,"NZD +1, JPY -1",2
 NZDJPY,Growth,Manufacturing PMI,"NZD +0, JPY +1",-1
 NZDJPY,Growth,Services PMI,"NZD +0, JPY +0",0
@@ -448,12 +448,12 @@ NZDJPY,Jobs,Unemployment rate,"NZD -1, JPY +0",-1
 NZDJPY,Jobs,Jobless claims,"NZD +0, JPY +0",0
 NZDJPY,Jobs,JOLTS,"NZD +0, JPY +0",0
 NZDJPY,Jobs,ADP,"NZD +0, JPY +0",0
-NZDJPY,News risk,High impact next 24h,NZD GDP q/q Wed 1:45 PM PT,0
+NZDJPY,News risk,High impact next 24h,none,0
 USDCAD,Technicals,Trend score,above; up,2
 USDCAD,Technicals,Seasonality (10-year avg this month),"-0.55%, up 40% of years",-1
-USDCAD,COT,Net positioning,"USD +11,746 / CAD -105,031",2
-USDCAD,COT,Latest weekly change,USD +0.29 / CAD -15.70,2
-USDCAD,Crowd,Sentiment,"retail long %: 48; crowd: mostly short; source: IG client sentiment, Wed Dec 16, 9:54 AM PT",0
+USDCAD,COT,Net positioning,"USD +17,502 / CAD -122,048",2
+USDCAD,COT,Latest weekly change,USD +5.99 / CAD -0.54,2
+USDCAD,Crowd,Sentiment,"retail long %: 47; crowd: mostly short; source: IG client sentiment, Wed Dec 16, 1:54 PM PT",0
 USDCAD,Growth,GDP,"USD +1, CAD -1",2
 USDCAD,Growth,Manufacturing PMI,"USD +1, CAD +0",1
 USDCAD,Growth,Services PMI,"USD +1, CAD +0",1
@@ -472,9 +472,9 @@ USDCAD,News risk,High impact next 24h,none,0
 USDCAD,News risk,Medium impact next 24h,USD Philly Fed Manufacturing Index Thu 5:30 AM PT,0
 USDCHF,Technicals,Trend score,above; up,2
 USDCHF,Technicals,Seasonality (10-year avg this month),"-1.37%, up 20% of years",-1
-USDCHF,COT,Net positioning,"USD +11,746 / CHF -20,487",2
-USDCHF,COT,Latest weekly change,USD +0.29 / CHF -21.40,2
-USDCHF,Crowd,Sentiment,"retail long %: 70; crowd: mostly long; source: IG client sentiment, Wed Dec 16, 9:54 AM PT",-1
+USDCHF,COT,Net positioning,"USD +17,502 / CHF -23,708",2
+USDCHF,COT,Latest weekly change,USD +5.99 / CHF -3.17,2
+USDCHF,Crowd,Sentiment,"retail long %: 70; crowd: mostly long; source: IG client sentiment, Wed Dec 16, 1:54 PM PT",-1
 USDCHF,Growth,GDP,"USD +1, CHF -1",2
 USDCHF,Growth,Manufacturing PMI,"USD +1, CHF +1",0
 USDCHF,Growth,Services PMI,"USD +1, CHF +0",1
@@ -493,9 +493,9 @@ USDCHF,News risk,High impact next 24h,none,0
 USDCHF,News risk,Medium impact next 24h,USD Philly Fed Manufacturing Index Thu 5:30 AM PT,0
 USDJPY,Technicals,Trend score,above; up,2
 USDJPY,Technicals,Seasonality (10-year avg this month),"-0.30%, up 50% of years",-1
-USDJPY,COT,Net positioning,"USD +11,746 / JPY +40,557",0
-USDJPY,COT,Latest weekly change,USD +0.29 / JPY -5.50,2
-USDJPY,Crowd,Sentiment,"retail long %: 31; crowd: mostly short; source: IG client sentiment, Wed Dec 16, 9:54 AM PT",1
+USDJPY,COT,Net positioning,"USD +17,502 / JPY +14,778",0
+USDJPY,COT,Latest weekly change,USD +5.99 / JPY -4.35,2
+USDJPY,Crowd,Sentiment,"retail long %: 31; crowd: mostly short; source: IG client sentiment, Wed Dec 16, 1:54 PM PT",1
 USDJPY,Growth,GDP,"USD +1, JPY -1",2
 USDJPY,Growth,Manufacturing PMI,"USD +1, JPY +1",0
 USDJPY,Growth,Services PMI,"USD +1, JPY +0",1
@@ -514,9 +514,9 @@ USDJPY,News risk,High impact next 24h,none,0
 USDJPY,News risk,Medium impact next 24h,USD Philly Fed Manufacturing Index Thu 5:30 AM PT,0
 CADCHF,Technicals,Trend score,above; up,2
 CADCHF,Technicals,Seasonality (10-year avg this month),"-0.81%, up 30% of years",-1
-CADCHF,COT,Net positioning,"CAD -105,031 / CHF -20,487",0
-CADCHF,COT,Latest weekly change,CAD -15.70 / CHF -21.40,0
-CADCHF,Crowd,Sentiment,"retail long %: 67; crowd: mostly long; source: IG client sentiment, Wed Dec 16, 9:54 AM PT",-1
+CADCHF,COT,Net positioning,"CAD -122,048 / CHF -23,708",0
+CADCHF,COT,Latest weekly change,CAD -0.54 / CHF -3.17,0
+CADCHF,Crowd,Sentiment,"retail long %: 68; crowd: mostly long; source: IG client sentiment, Wed Dec 16, 1:54 PM PT",-1
 CADCHF,Growth,GDP,"CAD -1, CHF -1",0
 CADCHF,Growth,Manufacturing PMI,"CAD +0, CHF +1",-1
 CADCHF,Growth,Services PMI,"CAD +0, CHF +0",0
@@ -534,9 +534,9 @@ CADCHF,Jobs,ADP,"CAD +0, CHF +0",0
 CADCHF,News risk,High impact next 24h,none,0
 CADJPY,Technicals,Trend score,below; down or flat,-2
 CADJPY,Technicals,Seasonality (10-year avg this month),"+0.27%, up 70% of years",1
-CADJPY,COT,Net positioning,"CAD -105,031 / JPY +40,557",-2
-CADJPY,COT,Latest weekly change,CAD -15.70 / JPY -5.50,0
-CADJPY,Crowd,Sentiment,"retail long %: 44; crowd: mostly short; source: IG client sentiment, Wed Dec 16, 9:54 AM PT",0
+CADJPY,COT,Net positioning,"CAD -122,048 / JPY +14,778",-2
+CADJPY,COT,Latest weekly change,CAD -0.54 / JPY -4.35,0
+CADJPY,Crowd,Sentiment,"retail long %: 44; crowd: mostly short; source: IG client sentiment, Wed Dec 16, 1:54 PM PT",0
 CADJPY,Growth,GDP,"CAD -1, JPY -1",0
 CADJPY,Growth,Manufacturing PMI,"CAD +0, JPY +1",-1
 CADJPY,Growth,Services PMI,"CAD +0, JPY +0",0
@@ -554,9 +554,9 @@ CADJPY,Jobs,ADP,"CAD +0, JPY +0",0
 CADJPY,News risk,High impact next 24h,none,0
 CHFJPY,Technicals,Trend score,below; down or flat,-2
 CHFJPY,Technicals,Seasonality (10-year avg this month),"+1.07%, up 70% of years",1
-CHFJPY,COT,Net positioning,"CHF -20,487 / JPY +40,557",-2
-CHFJPY,COT,Latest weekly change,CHF -21.40 / JPY -5.50,0
-CHFJPY,Crowd,Sentiment,"retail long %: 29; crowd: mostly short; source: IG client sentiment, Wed Dec 16, 9:54 AM PT",1
+CHFJPY,COT,Net positioning,"CHF -23,708 / JPY +14,778",-2
+CHFJPY,COT,Latest weekly change,CHF -3.17 / JPY -4.35,0
+CHFJPY,Crowd,Sentiment,"retail long %: 30; crowd: mostly short; source: IG client sentiment, Wed Dec 16, 1:54 PM PT",1
 CHFJPY,Growth,GDP,"CHF -1, JPY -1",0
 CHFJPY,Growth,Manufacturing PMI,"CHF +1, JPY +1",0
 CHFJPY,Growth,Services PMI,"CHF +0, JPY +0",0
@@ -574,9 +574,9 @@ CHFJPY,Jobs,ADP,"CHF +0, JPY +0",0
 CHFJPY,News risk,High impact next 24h,none,0
 USDZAR,Technicals,Trend score,above; up,2
 USDZAR,Technicals,Seasonality (10-year avg this month),"-1.57%, up 20% of years",-1
-USDZAR,COT,Net positioning,"USD +11,746 / ZAR +14,207",0
-USDZAR,COT,Latest weekly change,USD +0.29 / ZAR +8.69,0
-USDZAR,Crowd,Sentiment,"retail long %: 33; crowd: mostly short; source: IG client sentiment, Wed Dec 16, 9:54 AM PT",1
+USDZAR,COT,Net positioning,"USD +17,502 / ZAR +15,963",0
+USDZAR,COT,Latest weekly change,USD +5.99 / ZAR +0.55,0
+USDZAR,Crowd,Sentiment,"retail long %: 27; crowd: mostly short; source: IG client sentiment, Wed Dec 16, 1:54 PM PT",1
 USDZAR,Growth,GDP,"USD +1, ZAR +0",1
 USDZAR,Growth,Manufacturing PMI,"USD +1, ZAR +0",1
 USDZAR,Growth,Services PMI,"USD +1, ZAR +0",1
@@ -595,9 +595,9 @@ USDZAR,News risk,High impact next 24h,none,0
 USDZAR,News risk,Medium impact next 24h,USD Philly Fed Manufacturing Index Thu 5:30 AM PT,0
 EUR Index,Technicals,Trend score,below; down or flat,-2
 EUR Index,Technicals,Seasonality (10-year avg this month),"+0.91%, up 80% of years",1
-EUR Index,COT,Net positioning,42.01,-1
-EUR Index,COT,Latest weekly change,+0.36,1
-EUR Index,Crowd,Sentiment,"retail long % (vs US dollar): 65; source: IG client sentiment, Wed Dec 16, 9:54 AM PT",-1
+EUR Index,COT,Net positioning,42.91,-1
+EUR Index,COT,Latest weekly change,+0.90,1
+EUR Index,Crowd,Sentiment,"retail long % (vs US dollar): 66; source: IG client sentiment, Wed Dec 16, 1:54 PM PT",-1
 EUR Index,Growth,GDP,EZ +0,0
 EUR Index,Growth,Manufacturing PMI,EZ -1,-1
 EUR Index,Growth,Services PMI,EZ -1,-1
@@ -612,9 +612,9 @@ EUR Index,News risk,High impact next 24h,EUR Main Refinancing Rate Thu 5:15 AM P
 EUR Index,News risk,Medium impact next 24h,EUR EU Economic Summit Thu 3:15 AM PT,0
 GBP Index,Technicals,Trend score,below; down or flat,-2
 GBP Index,Technicals,Seasonality (10-year avg this month),"+0.48%, up 70% of years",1
-GBP Index,COT,Net positioning,47.15,-1
-GBP Index,COT,Latest weekly change,+7.88,1
-GBP Index,Crowd,Sentiment,"retail long % (vs US dollar): 68; source: IG client sentiment, Wed Dec 16, 9:54 AM PT",-1
+GBP Index,COT,Net positioning,46.70,-1
+GBP Index,COT,Latest weekly change,-0.45,-1
+GBP Index,Crowd,Sentiment,"retail long % (vs US dollar): 68; source: IG client sentiment, Wed Dec 16, 1:54 PM PT",-1
 GBP Index,Growth,GDP,UK +0,0
 GBP Index,Growth,Manufacturing PMI,UK -1,-1
 GBP Index,Growth,Services PMI,UK -1,-1
@@ -629,9 +629,9 @@ GBP Index,Jobs,Jobless claims,UK +1,1
 GBP Index,News risk,High impact next 24h,GBP Monetary Policy Summary Thu 4:00 AM PT | GBP MPC Official Bank Rate Votes Thu 4:00 AM PT (+1 more),0
 AUD Index,Technicals,Trend score,below; down or flat,-2
 AUD Index,Technicals,Seasonality (10-year avg this month),"+0.71%, up 70% of years",1
-AUD Index,COT,Net positioning,26.53,-1
-AUD Index,COT,Latest weekly change,+5.36,1
-AUD Index,Crowd,Sentiment,"retail long % (vs US dollar): 72; source: IG client sentiment, Wed Dec 16, 9:54 AM PT",-1
+AUD Index,COT,Net positioning,30.33,-1
+AUD Index,COT,Latest weekly change,+3.80,1
+AUD Index,Crowd,Sentiment,"retail long % (vs US dollar): 71; source: IG client sentiment, Wed Dec 16, 1:54 PM PT",-1
 AUD Index,Growth,GDP,AU -1,-1
 AUD Index,Growth,Manufacturing PMI,AU +0,0
 AUD Index,Growth,Services PMI,AU +0,0
@@ -644,9 +644,9 @@ AUD Index,Jobs,Unemployment rate,AU -1,-1
 AUD Index,News risk,High impact next 24h,AUD Employment Change Wed 4:30 PM PT | AUD Unemployment Rate Wed 4:30 PM PT,0
 NZD Index,Technicals,Trend score,below; down or flat,-2
 NZD Index,Technicals,Seasonality (10-year avg this month),"+0.79%, up 60% of years",1
-NZD Index,COT,Net positioning,20.82,-1
-NZD Index,COT,Latest weekly change,+1.88,1
-NZD Index,Crowd,Sentiment,"retail long % (vs US dollar): 71; source: IG client sentiment, Wed Dec 16, 9:54 AM PT",-1
+NZD Index,COT,Net positioning,26.17,-1
+NZD Index,COT,Latest weekly change,+5.35,1
+NZD Index,Crowd,Sentiment,"retail long % (vs US dollar): 71; source: IG client sentiment, Wed Dec 16, 1:54 PM PT",-1
 NZD Index,Growth,GDP,NZ +1,1
 NZD Index,Growth,Manufacturing PMI,NZ +0,0
 NZD Index,Growth,Services PMI,NZ +0,0
@@ -657,12 +657,12 @@ NZD Index,Inflation,PPI y/y,NZ -1,-1
 NZD Index,Inflation,Interest rate,"NZ +0 (3.00% now, Q4/26 forecast 3.00%)",0
 NZD Index,Jobs,Employment change,NZ -1,-1
 NZD Index,Jobs,Unemployment rate,NZ -1,-1
-NZD Index,News risk,High impact next 24h,NZD GDP q/q Wed 1:45 PM PT,0
+NZD Index,News risk,High impact next 24h,none,0
 USD Index,Technicals,Trend score,above; up,2
 USD Index,Technicals,Seasonality (10-year avg this month),"-0.85%, up 20% of years",-1
-USD Index,COT,Net positioning,61.79,1
-USD Index,COT,Latest weekly change,+0.29,1
-USD Index,Crowd,Sentiment,"retail long % (vs US dollar): 39; source: IG client sentiment, Wed Dec 16, 9:54 AM PT",1
+USD Index,COT,Net positioning,67.79,1
+USD Index,COT,Latest weekly change,+5.99,1
+USD Index,Crowd,Sentiment,"retail long % (vs US dollar): 39; source: IG client sentiment, Wed Dec 16, 1:54 PM PT",1
 USD Index,Growth,GDP,US +1,1
 USD Index,Growth,Manufacturing PMI,US +1,1
 USD Index,Growth,Services PMI,US +1,1
@@ -671,7 +671,7 @@ USD Index,Growth,Consumer confidence,US +1,1
 USD Index,Inflation,CPI y/y,US +0,0
 USD Index,Inflation,PPI y/y,US -1,-1
 USD Index,Inflation,PCE y/y,US +0,0
-USD Index,Inflation,2-year yield vs 7-day avg,4.67% on 2026-12-15 vs 4.76% 7-day avg; falling; a rising yield is good for the dollar,-1
+USD Index,Inflation,2-year yield vs 7-day avg,4.71% on 2026-12-16 vs 4.75% 7-day avg; falling; a rising yield is good for the dollar,-1
 USD Index,Jobs,Employment change,US -1,-1
 USD Index,Jobs,Unemployment rate,US +1,1
 USD Index,Jobs,Jobless claims,US -1,-1
@@ -681,9 +681,9 @@ USD Index,News risk,High impact next 24h,none,0
 USD Index,News risk,Medium impact next 24h,USD Philly Fed Manufacturing Index Thu 5:30 AM PT,0
 CAD Index,Technicals,Trend score,below; down or flat,-2
 CAD Index,Technicals,Seasonality (10-year avg this month),"+0.59%, up 60% of years",1
-CAD Index,COT,Net positioning,18.53,-1
-CAD Index,COT,Latest weekly change,-15.70,-1
-CAD Index,Crowd,Sentiment,"retail long % (vs US dollar): 52; source: IG client sentiment, Wed Dec 16, 9:54 AM PT",0
+CAD Index,COT,Net positioning,17.99,-1
+CAD Index,COT,Latest weekly change,-0.54,-1
+CAD Index,Crowd,Sentiment,"retail long % (vs US dollar): 53; source: IG client sentiment, Wed Dec 16, 1:54 PM PT",0
 CAD Index,Growth,GDP,CA -1,-1
 CAD Index,Growth,Manufacturing PMI,CA +0,0
 CAD Index,Growth,Services PMI,CA +0,0
@@ -696,9 +696,9 @@ CAD Index,Jobs,Unemployment rate,CA +1,1
 CAD Index,News risk,High impact next 24h,none,0
 CHF Index,Technicals,Trend score,below; down or flat,-2
 CHF Index,Technicals,Seasonality (10-year avg this month),"+1.42%, up 80% of years",1
-CHF Index,COT,Net positioning,21.56,-1
-CHF Index,COT,Latest weekly change,-21.40,-1
-CHF Index,Crowd,Sentiment,"retail long % (vs US dollar): 30; source: IG client sentiment, Wed Dec 16, 9:54 AM PT",1
+CHF Index,COT,Net positioning,18.39,-1
+CHF Index,COT,Latest weekly change,-3.17,-1
+CHF Index,Crowd,Sentiment,"retail long % (vs US dollar): 30; source: IG client sentiment, Wed Dec 16, 1:54 PM PT",1
 CHF Index,Growth,GDP,CH -1,-1
 CHF Index,Growth,Manufacturing PMI,CH +1,1
 CHF Index,Growth,Retail sales,CH +1,1
@@ -711,9 +711,9 @@ CHF Index,Jobs,Unemployment rate,CH +0,0
 CHF Index,News risk,High impact next 24h,none,0
 JPY Index,Technicals,Trend score,below; down or flat,-2
 JPY Index,Technicals,Seasonality (10-year avg this month),"+0.37%, up 50% of years",1
-JPY Index,COT,Net positioning,56.73,1
-JPY Index,COT,Latest weekly change,-5.50,-1
-JPY Index,Crowd,Sentiment,"retail long % (vs US dollar): 69; source: IG client sentiment, Wed Dec 16, 9:54 AM PT",-1
+JPY Index,COT,Net positioning,52.38,1
+JPY Index,COT,Latest weekly change,-4.35,-1
+JPY Index,Crowd,Sentiment,"retail long % (vs US dollar): 69; source: IG client sentiment, Wed Dec 16, 1:54 PM PT",-1
 JPY Index,Growth,GDP,JP -1,-1
 JPY Index,Growth,Manufacturing PMI,JP +1,1
 JPY Index,Growth,Services PMI,JP +0,0
@@ -727,9 +727,9 @@ JPY Index,Jobs,Unemployment rate,JP +0,0
 JPY Index,News risk,High impact next 24h,none,0
 SPX500,Technicals,Trend score,below; down or flat,-2
 SPX500,Technicals,Seasonality (10-year avg this month),"+0.05%, up 60% of years",1
-SPX500,COT,Net positioning,44.65,-1
-SPX500,COT,Latest weekly change,-1.95,-1
-SPX500,Crowd,Sentiment,"retail long %: 63; crowd: mostly long; source: IG client sentiment, Wed Dec 16, 9:54 AM PT",-1
+SPX500,COT,Net positioning,47.24,-1
+SPX500,COT,Latest weekly change,+2.58,1
+SPX500,Crowd,Sentiment,"retail long %: 62; crowd: mostly long; source: IG client sentiment, Wed Dec 16, 1:54 PM PT",-1
 SPX500,Growth,GDP,US +1,1
 SPX500,Growth,Manufacturing PMI,US +1,1
 SPX500,Growth,Services PMI,US +1,1
@@ -738,7 +738,7 @@ SPX500,Growth,Consumer confidence,US +1,1
 SPX500,Inflation,CPI y/y,US +0,0
 SPX500,Inflation,PPI y/y,US -1,1
 SPX500,Inflation,PCE y/y,US +0,0
-SPX500,Inflation,2-year yield vs 7-day avg,4.67% on 2026-12-15 vs 4.76% 7-day avg; falling,1
+SPX500,Inflation,2-year yield vs 7-day avg,4.71% on 2026-12-16 vs 4.75% 7-day avg; falling,1
 SPX500,Jobs,Employment change,US -1,-1
 SPX500,Jobs,Unemployment rate,US +1,1
 SPX500,Jobs,Jobless claims,US -1,-1
@@ -748,9 +748,9 @@ SPX500,News risk,High impact next 24h,none,0
 SPX500,News risk,Medium impact next 24h,USD Philly Fed Manufacturing Index Thu 5:30 AM PT,0
 NAS100,Technicals,Trend score,below; down or flat,-2
 NAS100,Technicals,Seasonality (10-year avg this month),"-0.11%, up 70% of years",-1
-NAS100,COT,Net positioning,61.88,1
-NAS100,COT,Latest weekly change,+6.08,1
-NAS100,Crowd,Sentiment,"retail long %: 66; crowd: mostly long; source: IG client sentiment, Wed Dec 16, 9:54 AM PT",-1
+NAS100,COT,Net positioning,56.82,1
+NAS100,COT,Latest weekly change,-5.06,-1
+NAS100,Crowd,Sentiment,"retail long %: 65; crowd: mostly long; source: IG client sentiment, Wed Dec 16, 1:54 PM PT",-1
 NAS100,Growth,GDP,US +1,1
 NAS100,Growth,Manufacturing PMI,US +1,1
 NAS100,Growth,Services PMI,US +1,1
@@ -759,7 +759,7 @@ NAS100,Growth,Consumer confidence,US +1,1
 NAS100,Inflation,CPI y/y,US +0,0
 NAS100,Inflation,PPI y/y,US -1,1
 NAS100,Inflation,PCE y/y,US +0,0
-NAS100,Inflation,2-year yield vs 7-day avg,4.67% on 2026-12-15 vs 4.76% 7-day avg; falling,1
+NAS100,Inflation,2-year yield vs 7-day avg,4.71% on 2026-12-16 vs 4.75% 7-day avg; falling,1
 NAS100,Jobs,Employment change,US -1,-1
 NAS100,Jobs,Unemployment rate,US +1,1
 NAS100,Jobs,Jobless claims,US -1,-1
@@ -769,9 +769,9 @@ NAS100,News risk,High impact next 24h,none,0
 NAS100,News risk,Medium impact next 24h,USD Philly Fed Manufacturing Index Thu 5:30 AM PT,0
 DOW,Technicals,Trend score,below; down or flat,-2
 DOW,Technicals,Seasonality (10-year avg this month),"+0.30%, up 70% of years",1
-DOW,COT,Net positioning,62.22,1
-DOW,COT,Latest weekly change,+3.89,1
-DOW,Crowd,Sentiment,"retail long %: 70; crowd: mostly long; source: IG client sentiment, Wed Dec 16, 9:54 AM PT",-1
+DOW,COT,Net positioning,54.43,1
+DOW,COT,Latest weekly change,-7.79,-1
+DOW,Crowd,Sentiment,"retail long %: 70; crowd: mostly long; source: IG client sentiment, Wed Dec 16, 1:54 PM PT",-1
 DOW,Growth,GDP,US +1,1
 DOW,Growth,Manufacturing PMI,US +1,1
 DOW,Growth,Services PMI,US +1,1
@@ -780,7 +780,7 @@ DOW,Growth,Consumer confidence,US +1,1
 DOW,Inflation,CPI y/y,US +0,0
 DOW,Inflation,PPI y/y,US -1,1
 DOW,Inflation,PCE y/y,US +0,0
-DOW,Inflation,2-year yield vs 7-day avg,4.67% on 2026-12-15 vs 4.76% 7-day avg; falling,1
+DOW,Inflation,2-year yield vs 7-day avg,4.71% on 2026-12-16 vs 4.75% 7-day avg; falling,1
 DOW,Jobs,Employment change,US -1,-1
 DOW,Jobs,Unemployment rate,US +1,1
 DOW,Jobs,Jobless claims,US -1,-1
@@ -807,7 +807,7 @@ GER40,Technicals,Trend score,below; down or flat,-2
 GER40,Technicals,Seasonality (10-year avg this month),"+1.36%, up 70% of years",1
 GER40,COT,Net positioning,,0
 GER40,COT,Latest weekly change,,0
-GER40,Crowd,Sentiment,"retail long %: 62; crowd: mostly long; source: IG client sentiment, Wed Dec 16, 9:54 AM PT",-1
+GER40,Crowd,Sentiment,"retail long %: 62; crowd: mostly long; source: IG client sentiment, Wed Dec 16, 1:54 PM PT",-1
 GER40,Growth,GDP,EZ +0,0
 GER40,Growth,Manufacturing PMI,EZ -1,-1
 GER40,Growth,Services PMI,EZ -1,-1
@@ -824,7 +824,7 @@ UK100,Technicals,Trend score,below; down or flat,-2
 UK100,Technicals,Seasonality (10-year avg this month),"+1.99%, up 70% of years",1
 UK100,COT,Net positioning,,0
 UK100,COT,Latest weekly change,,0
-UK100,Crowd,Sentiment,"retail long %: 57; crowd: mostly long; source: IG client sentiment, Wed Dec 16, 9:54 AM PT",0
+UK100,Crowd,Sentiment,"retail long %: 57; crowd: mostly long; source: IG client sentiment, Wed Dec 16, 1:54 PM PT",0
 UK100,Growth,GDP,UK +0,0
 UK100,Growth,Manufacturing PMI,UK -1,-1
 UK100,Growth,Services PMI,UK -1,-1
@@ -842,7 +842,7 @@ JPN225,Technicals,Trend score,below; down or flat,-2
 JPN225,Technicals,Seasonality (10-year avg this month),"+0.08%, up 70% of years",1
 JPN225,COT,Net positioning,,0
 JPN225,COT,Latest weekly change,,0
-JPN225,Crowd,Sentiment,"retail long %: 72; crowd: mostly long; source: IG client sentiment, Wed Dec 16, 9:54 AM PT",-1
+JPN225,Crowd,Sentiment,"retail long %: 72; crowd: mostly long; source: IG client sentiment, Wed Dec 16, 1:54 PM PT",-1
 JPN225,Growth,GDP,JP -1,-1
 JPN225,Growth,Manufacturing PMI,JP +1,1
 JPN225,Growth,Services PMI,JP +0,0
@@ -857,9 +857,9 @@ JPN225,News risk,High impact next 24h,none,0
 JPN225,News risk,Medium impact next 24h,USD Philly Fed Manufacturing Index Thu 5:30 AM PT,0
 GOLD,Technicals,Trend score,below; down or flat,-2
 GOLD,Technicals,Seasonality (10-year avg this month),"+2.68%, up 80% of years",1
-GOLD,COT,Net positioning,80.84,1
-GOLD,COT,Latest weekly change,+1.61,1
-GOLD,Crowd,Sentiment,"retail long %: 76; crowd: mostly long; source: IG client sentiment, Wed Dec 16, 9:54 AM PT",-1
+GOLD,COT,Net positioning,81.54,1
+GOLD,COT,Latest weekly change,+0.70,1
+GOLD,Crowd,Sentiment,"retail long %: 75; crowd: mostly long; source: IG client sentiment, Wed Dec 16, 1:54 PM PT",-1
 GOLD,Growth,GDP,US +1,-1
 GOLD,Growth,Manufacturing PMI,US +1,-1
 GOLD,Growth,Services PMI,US +1,-1
@@ -868,7 +868,7 @@ GOLD,Growth,Consumer confidence,US +1,-1
 GOLD,Inflation,CPI y/y,US +0,0
 GOLD,Inflation,PPI y/y,US -1,1
 GOLD,Inflation,PCE y/y,US +0,0
-GOLD,Inflation,2-year yield vs 7-day avg,4.67% on 2026-12-15 vs 4.76% 7-day avg; falling,1
+GOLD,Inflation,2-year yield vs 7-day avg,4.71% on 2026-12-16 vs 4.75% 7-day avg; falling,1
 GOLD,Jobs,Employment change,US -1,1
 GOLD,Jobs,Unemployment rate,US +1,-1
 GOLD,Jobs,Jobless claims,US -1,1
@@ -878,9 +878,9 @@ GOLD,News risk,High impact next 24h,none,0
 GOLD,News risk,Medium impact next 24h,USD Philly Fed Manufacturing Index Thu 5:30 AM PT,0
 SILVER,Technicals,Trend score,below; down or flat,-2
 SILVER,Technicals,Seasonality (10-year avg this month),"+5.88%, up 70% of years",1
-SILVER,COT,Net positioning,61.12,1
-SILVER,COT,Latest weekly change,-1.88,-1
-SILVER,Crowd,Sentiment,"retail long %: 87; crowd: mostly long; source: IG client sentiment, Wed Dec 16, 9:54 AM PT",-1
+SILVER,COT,Net positioning,62.55,1
+SILVER,COT,Latest weekly change,+1.44,1
+SILVER,Crowd,Sentiment,"retail long %: 87; crowd: mostly long; source: IG client sentiment, Wed Dec 16, 1:54 PM PT",-1
 SILVER,Growth,GDP,US +1,1
 SILVER,Growth,Manufacturing PMI,US +1,1
 SILVER,Growth,Services PMI,US +1,1
@@ -889,7 +889,7 @@ SILVER,Growth,Consumer confidence,US +1,1
 SILVER,Inflation,CPI y/y,US +0,0
 SILVER,Inflation,PPI y/y,US -1,1
 SILVER,Inflation,PCE y/y,US +0,0
-SILVER,Inflation,2-year yield vs 7-day avg,4.67% on 2026-12-15 vs 4.76% 7-day avg; falling,1
+SILVER,Inflation,2-year yield vs 7-day avg,4.71% on 2026-12-16 vs 4.75% 7-day avg; falling,1
 SILVER,Jobs,Employment change,US -1,-1
 SILVER,Jobs,Unemployment rate,US +1,1
 SILVER,Jobs,Jobless claims,US -1,-1
@@ -899,9 +899,9 @@ SILVER,News risk,High impact next 24h,none,0
 SILVER,News risk,Medium impact next 24h,USD Philly Fed Manufacturing Index Thu 5:30 AM PT,0
 USOIL,Technicals,Trend score,below; down or flat,-2
 USOIL,Technicals,Seasonality (10-year avg this month),"+3.19%, up 60% of years",1
-USOIL,COT,Net positioning,53.93,1
-USOIL,COT,Latest weekly change,+0.03,1
-USOIL,Crowd,Sentiment,"retail long %: 67; crowd: mostly long; source: IG client sentiment, Wed Dec 16, 9:54 AM PT",-1
+USOIL,COT,Net positioning,52.95,1
+USOIL,COT,Latest weekly change,-0.98,-1
+USOIL,Crowd,Sentiment,"retail long %: 67; crowd: mostly long; source: IG client sentiment, Wed Dec 16, 1:54 PM PT",-1
 USOIL,Growth,GDP,US +1,1
 USOIL,Growth,Manufacturing PMI,US +1,1
 USOIL,Growth,Services PMI,US +1,1
@@ -910,7 +910,7 @@ USOIL,Growth,Consumer confidence,US +1,1
 USOIL,Inflation,CPI y/y,US +0,0
 USOIL,Inflation,PPI y/y,US -1,1
 USOIL,Inflation,PCE y/y,US +0,0
-USOIL,Inflation,2-year yield vs 7-day avg,4.67% on 2026-12-15 vs 4.76% 7-day avg; falling,1
+USOIL,Inflation,2-year yield vs 7-day avg,4.71% on 2026-12-16 vs 4.75% 7-day avg; falling,1
 USOIL,Jobs,Employment change,US -1,-1
 USOIL,Jobs,Unemployment rate,US +1,1
 USOIL,Jobs,Jobless claims,US -1,-1
@@ -920,9 +920,9 @@ USOIL,News risk,High impact next 24h,none,0
 USOIL,News risk,Medium impact next 24h,USD Philly Fed Manufacturing Index Thu 5:30 AM PT,0
 BTCUSD,Technicals,Trend score,below; down or flat,-2
 BTCUSD,Technicals,Seasonality (10-year avg this month),"+8.69%, up 40% of years",1
-BTCUSD,COT,Net positioning,49.55,-1
-BTCUSD,COT,Latest weekly change,-6.48,-1
-BTCUSD,Crowd,Sentiment,"retail long %: 80; crowd: mostly long; source: IG client sentiment, Wed Dec 16, 9:54 AM PT",-1
+BTCUSD,COT,Net positioning,50.45,1
+BTCUSD,COT,Latest weekly change,+0.90,1
+BTCUSD,Crowd,Sentiment,"retail long %: 80; crowd: mostly long; source: IG client sentiment, Wed Dec 16, 1:54 PM PT",-1
 BTCUSD,Growth,GDP,US +1,1
 BTCUSD,Growth,Manufacturing PMI,US +1,1
 BTCUSD,Growth,Services PMI,US +1,1
@@ -931,7 +931,7 @@ BTCUSD,Growth,Consumer confidence,US +1,1
 BTCUSD,Inflation,CPI y/y,US +0,0
 BTCUSD,Inflation,PPI y/y,US -1,1
 BTCUSD,Inflation,PCE y/y,US +0,0
-BTCUSD,Inflation,2-year yield vs 7-day avg,4.67% on 2026-12-15 vs 4.76% 7-day avg; falling,1
+BTCUSD,Inflation,2-year yield vs 7-day avg,4.71% on 2026-12-16 vs 4.75% 7-day avg; falling,1
 BTCUSD,Jobs,Employment change,US -1,-1
 BTCUSD,Jobs,Unemployment rate,US +1,1
 BTCUSD,Jobs,Jobless claims,US -1,-1
@@ -941,9 +941,9 @@ BTCUSD,News risk,High impact next 24h,none,0
 BTCUSD,News risk,Medium impact next 24h,USD Philly Fed Manufacturing Index Thu 5:30 AM PT,0
 US10T,Technicals,Trend score,above; up,2
 US10T,Technicals,Seasonality (10-year avg this month),"-0.13%, up 20% of years",-1
-US10T,COT,Net positioning,34.19,-1
-US10T,COT,Latest weekly change,+2.07,1
-US10T,Crowd,Sentiment,"retail long %: 77; crowd: mostly long; source: IG client sentiment, Wed Dec 16, 9:54 AM PT",-1
+US10T,COT,Net positioning,36.61,-1
+US10T,COT,Latest weekly change,+2.43,1
+US10T,Crowd,Sentiment,"retail long %: 76; crowd: mostly long; source: IG client sentiment, Wed Dec 16, 1:54 PM PT",-1
 US10T,Growth,GDP,US +1,1
 US10T,Growth,Manufacturing PMI,US +1,1
 US10T,Growth,Services PMI,US +1,1
@@ -952,7 +952,7 @@ US10T,Growth,Consumer confidence,US +1,1
 US10T,Inflation,CPI y/y,US +0,0
 US10T,Inflation,PPI y/y,US -1,1
 US10T,Inflation,PCE y/y,US +0,0
-US10T,Inflation,2-year yield vs 7-day avg,4.67% on 2026-12-15 vs 4.76% 7-day avg; falling,1
+US10T,Inflation,2-year yield vs 7-day avg,4.71% on 2026-12-16 vs 4.75% 7-day avg; falling,1
 US10T,Jobs,Employment change,US -1,-1
 US10T,Jobs,Unemployment rate,US +1,1
 US10T,Jobs,Jobless claims,US -1,-1
@@ -962,9 +962,9 @@ US10T,News risk,High impact next 24h,none,0
 US10T,News risk,Medium impact next 24h,USD Philly Fed Manufacturing Index Thu 5:30 AM PT,0
 RUSSELL,Technicals,Trend score,below; down or flat,-2
 RUSSELL,Technicals,Seasonality (10-year avg this month),"-0.04%, up 50% of years",-1
-RUSSELL,COT,Net positioning,48.03,-1
-RUSSELL,COT,Latest weekly change,+1.82,1
-RUSSELL,Crowd,Sentiment,"retail long %: 67; crowd: mostly long; source: IG client sentiment, Wed Dec 16, 9:54 AM PT",-1
+RUSSELL,COT,Net positioning,44.01,-1
+RUSSELL,COT,Latest weekly change,-4.02,-1
+RUSSELL,Crowd,Sentiment,"retail long %: 68; crowd: mostly long; source: IG client sentiment, Wed Dec 16, 1:54 PM PT",-1
 RUSSELL,Growth,GDP,US +1,1
 RUSSELL,Growth,Manufacturing PMI,US +1,1
 RUSSELL,Growth,Services PMI,US +1,1
@@ -973,7 +973,7 @@ RUSSELL,Growth,Consumer confidence,US +1,1
 RUSSELL,Inflation,CPI y/y,US +0,0
 RUSSELL,Inflation,PPI y/y,US -1,1
 RUSSELL,Inflation,PCE y/y,US +0,0
-RUSSELL,Inflation,2-year yield vs 7-day avg,4.67% on 2026-12-15 vs 4.76% 7-day avg; falling,1
+RUSSELL,Inflation,2-year yield vs 7-day avg,4.71% on 2026-12-16 vs 4.75% 7-day avg; falling,1
 RUSSELL,Jobs,Employment change,US -1,-1
 RUSSELL,Jobs,Unemployment rate,US +1,1
 RUSSELL,Jobs,Jobless claims,US -1,-1
@@ -983,9 +983,9 @@ RUSSELL,News risk,High impact next 24h,none,0
 RUSSELL,News risk,Medium impact next 24h,USD Philly Fed Manufacturing Index Thu 5:30 AM PT,0
 PLATINUM,Technicals,Trend score,below; down or flat,-2
 PLATINUM,Technicals,Seasonality (10-year avg this month),"+4.64%, up 60% of years",1
-PLATINUM,COT,Net positioning,52.91,1
-PLATINUM,COT,Latest weekly change,-0.90,-1
-PLATINUM,Crowd,Sentiment,"retail long %: 86; crowd: mostly long; source: IG client sentiment, Wed Dec 16, 9:54 AM PT",-1
+PLATINUM,COT,Net positioning,51.82,1
+PLATINUM,COT,Latest weekly change,-1.09,-1
+PLATINUM,Crowd,Sentiment,"retail long %: 89; crowd: mostly long; source: IG client sentiment, Wed Dec 16, 1:54 PM PT",-1
 PLATINUM,Growth,GDP,US +1,1
 PLATINUM,Growth,Manufacturing PMI,US +1,1
 PLATINUM,Growth,Services PMI,US +1,1
@@ -994,7 +994,7 @@ PLATINUM,Growth,Consumer confidence,US +1,1
 PLATINUM,Inflation,CPI y/y,US +0,0
 PLATINUM,Inflation,PPI y/y,US -1,1
 PLATINUM,Inflation,PCE y/y,US +0,0
-PLATINUM,Inflation,2-year yield vs 7-day avg,4.67% on 2026-12-15 vs 4.76% 7-day avg; falling,1
+PLATINUM,Inflation,2-year yield vs 7-day avg,4.71% on 2026-12-16 vs 4.75% 7-day avg; falling,1
 PLATINUM,Jobs,Employment change,US -1,-1
 PLATINUM,Jobs,Unemployment rate,US +1,1
 PLATINUM,Jobs,Jobless claims,US -1,-1
@@ -1004,9 +1004,9 @@ PLATINUM,News risk,High impact next 24h,none,0
 PLATINUM,News risk,Medium impact next 24h,USD Philly Fed Manufacturing Index Thu 5:30 AM PT,0
 COPPER,Technicals,Trend score,below; down or flat,-2
 COPPER,Technicals,Seasonality (10-year avg this month),"+2.01%, up 70% of years",1
-COPPER,COT,Net positioning,54.95,1
-COPPER,COT,Latest weekly change,+1.51,1
-COPPER,Crowd,Sentiment,"retail long %: 80; crowd: mostly long; source: IG client sentiment, Wed Dec 16, 9:54 AM PT",-1
+COPPER,COT,Net positioning,55.41,1
+COPPER,COT,Latest weekly change,+0.46,1
+COPPER,Crowd,Sentiment,"retail long %: 80; crowd: mostly long; source: IG client sentiment, Wed Dec 16, 1:54 PM PT",-1
 COPPER,Growth,GDP,US +1,1
 COPPER,Growth,Manufacturing PMI,US +1,1
 COPPER,Growth,Services PMI,US +1,1
@@ -1015,7 +1015,7 @@ COPPER,Growth,Consumer confidence,US +1,1
 COPPER,Inflation,CPI y/y,US +0,0
 COPPER,Inflation,PPI y/y,US -1,1
 COPPER,Inflation,PCE y/y,US +0,0
-COPPER,Inflation,2-year yield vs 7-day avg,4.67% on 2026-12-15 vs 4.76% 7-day avg; falling,1
+COPPER,Inflation,2-year yield vs 7-day avg,4.71% on 2026-12-16 vs 4.75% 7-day avg; falling,1
 COPPER,Jobs,Employment change,US -1,-1
 COPPER,Jobs,Unemployment rate,US +1,1
 COPPER,Jobs,Jobless claims,US -1,-1
@@ -1025,9 +1025,9 @@ COPPER,News risk,High impact next 24h,none,0
 COPPER,News risk,Medium impact next 24h,USD Philly Fed Manufacturing Index Thu 5:30 AM PT,0
 NATGAS,Technicals,Trend score,above; up,2
 NATGAS,Technicals,Seasonality (10-year avg this month),"-12.35%, up 20% of years",-1
-NATGAS,COT,Net positioning,33.59,-1
-NATGAS,COT,Latest weekly change,+0.21,1
-NATGAS,Crowd,Sentiment,"retail long %: 65; crowd: mostly long; source: IG client sentiment, Wed Dec 16, 9:54 AM PT",-1
+NATGAS,COT,Net positioning,33.40,-1
+NATGAS,COT,Latest weekly change,-0.19,-1
+NATGAS,Crowd,Sentiment,"retail long %: 66; crowd: mostly long; source: IG client sentiment, Wed Dec 16, 1:54 PM PT",-1
 NATGAS,Growth,GDP,US +1,1
 NATGAS,Growth,Manufacturing PMI,US +1,1
 NATGAS,Growth,Services PMI,US +1,1
@@ -1036,7 +1036,7 @@ NATGAS,Growth,Consumer confidence,US +1,1
 NATGAS,Inflation,CPI y/y,US +0,0
 NATGAS,Inflation,PPI y/y,US -1,1
 NATGAS,Inflation,PCE y/y,US +0,0
-NATGAS,Inflation,2-year yield vs 7-day avg,4.67% on 2026-12-15 vs 4.76% 7-day avg; falling,1
+NATGAS,Inflation,2-year yield vs 7-day avg,4.71% on 2026-12-16 vs 4.75% 7-day avg; falling,1
 NATGAS,Jobs,Employment change,US -1,-1
 NATGAS,Jobs,Unemployment rate,US +1,1
 NATGAS,Jobs,Jobless claims,US -1,-1
@@ -1046,9 +1046,9 @@ NATGAS,News risk,High impact next 24h,none,0
 NATGAS,News risk,Medium impact next 24h,USD Philly Fed Manufacturing Index Thu 5:30 AM PT,0
 ETHUSD,Technicals,Trend score,below; down or flat,-2
 ETHUSD,Technicals,Seasonality (10-year avg this month),"+7.13%, up 44% of years",1
-ETHUSD,COT,Net positioning,52.65,1
-ETHUSD,COT,Latest weekly change,+1.01,1
-ETHUSD,Crowd,Sentiment,"retail long %: 87; crowd: mostly long; source: IG client sentiment, Wed Dec 16, 9:54 AM PT",-1
+ETHUSD,COT,Net positioning,52.70,1
+ETHUSD,COT,Latest weekly change,+0.04,1
+ETHUSD,Crowd,Sentiment,"retail long %: 87; crowd: mostly long; source: IG client sentiment, Wed Dec 16, 1:54 PM PT",-1
 ETHUSD,Growth,GDP,US +1,1
 ETHUSD,Growth,Manufacturing PMI,US +1,1
 ETHUSD,Growth,Services PMI,US +1,1
@@ -1057,7 +1057,7 @@ ETHUSD,Growth,Consumer confidence,US +1,1
 ETHUSD,Inflation,CPI y/y,US +0,0
 ETHUSD,Inflation,PPI y/y,US -1,1
 ETHUSD,Inflation,PCE y/y,US +0,0
-ETHUSD,Inflation,2-year yield vs 7-day avg,4.67% on 2026-12-15 vs 4.76% 7-day avg; falling,1
+ETHUSD,Inflation,2-year yield vs 7-day avg,4.71% on 2026-12-16 vs 4.75% 7-day avg; falling,1
 ETHUSD,Jobs,Employment change,US -1,-1
 ETHUSD,Jobs,Unemployment rate,US +1,1
 ETHUSD,Jobs,Jobless claims,US -1,-1
