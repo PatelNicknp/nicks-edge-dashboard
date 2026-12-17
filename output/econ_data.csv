@@ -69,7 +69,7 @@ AU,Growth,Consumer confidence,Westpac Consumer Sentiment,20261214,6.7%,,-2.7%,,0
 AU,Inflation,CPI y/y,Monthly CPI Indicator,20261124,4.90%,4.70%,4.30%,0.2,1,higher,ok
 AU,Inflation,PPI y/y,PPI,20261029,1.1%,1.0%,1.3%,0.1,1,higher,ok
 AU,Inflation,Interest rate,RBA Interest Rate Decision,20261207,4.85%,4.85%,4.85%,0.0,0,higher,ok
-AU,Jobs,Employment change,Employment Change,20261216,17.9K,23.0K,-43.9K,-5100.0,-1,higher,ok
+AU,Jobs,Employment change,Employment Change,20261216,17.9K,21.5K,-43.9K,-3600.0,-1,higher,ok
 AU,Jobs,Unemployment rate,Unemployment Rate,20261216,4.8%,4.9%,4.9%,-0.1,1,lower,ok
 NZ,Growth,GDP,GDP,20261216,0.3%,0.5%,0.0%,-0.2,-1,higher,ok
 NZ,Growth,Manufacturing PMI,Business NZ PMI,20261210,54.1,,54.9,,0,higher,no forecast
