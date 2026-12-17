@@ -1,5 +1,4 @@
 time_pt,time_pt_sort,currency,impact,event,forecast,previous
-Thu 2026-12-17 11:00 AM PT,202612171100,GBP,Low,MPC Member Mann Speaks,,
 Thu 2026-12-17 01:45 PM PT,202612171345,NZD,Low,FPI m/m,,-0.4%
 Thu 2026-12-17 01:45 PM PT,202612171345,NZD,Low,Trade Balance,-1630M,-2772M
 Thu 2026-12-17 03:30 PM PT,202612171530,JPY,Low,National Core CPI y/y,2.6%,2.2%
@@ -8,8 +7,8 @@ Thu 2026-12-17 04:01 PM PT,202612171601,GBP,Low,GfK Consumer Confidence,-21,-22
 Thu 2026-12-17 07:30 PM PT,202612171930,JPY,High,BOJ Policy Rate,<1.50%,<1.25%
 Thu 2026-12-17 07:30 PM PT,202612171930,JPY,High,Monetary Policy Statement,,
 Thu 2026-12-17 10:30 PM PT,202612172230,JPY,High,BOJ Press Conference,,
-Thu 2026-12-17 11:00 PM PT,202612172300,GBP,Medium,Retail Sales m/m,-0.3%,0.7%
 Thu 2026-12-17 11:00 PM PT,202612172300,EUR,Low,German PPI m/m,-0.1%,1.4%
+Thu 2026-12-17 11:00 PM PT,202612172300,GBP,Medium,Retail Sales m/m,-0.3%,0.7%
 Thu 2026-12-17 11:00 PM PT,202612172300,EUR,Low,German GfK Consumer Climate,-29.7,-30.2
 Fri 2026-12-18 01:00 AM PT,202612180100,EUR,Low,Current Account,10.2B,12.5B
 Fri 2026-12-18 03:00 AM PT,202612180300,GBP,Low,CBI Industrial Order Expectations,-13,-12
@@ -18,6 +17,6 @@ Fri 2026-12-18 05:30 AM PT,202612180530,CAD,Low,Core Retail Sales m/m,-1.1%,1.0%
 Fri 2026-12-18 05:30 AM PT,202612180530,CAD,Low,Retail Sales m/m,-1.4%,0.8%
 Fri 2026-12-18 05:30 AM PT,202612180530,USD,Low,Current Account,-328B,-246B
 Fri 2026-12-18 06:00 AM PT,202612180600,EUR,Low,Belgian NBB Business Climate,-14.1,-14.7
-Fri 2026-12-18 07:00 AM PT,202612180700,USD,Medium,Revised UoM Consumer Sentiment,55.8,55.7
 Fri 2026-12-18 07:00 AM PT,202612180700,USD,Medium,Revised UoM Inflation Expectations,,3.5%
+Fri 2026-12-18 07:00 AM PT,202612180700,USD,Medium,Revised UoM Consumer Sentiment,55.8,55.7
 Fri 2026-12-18 07:00 AM PT,202612180700,USD,Low,CB Leading Index m/m,-0.1%,-0.3%

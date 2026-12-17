@@ -1,4 +1,5 @@
 source,published_pt,headline,link
+Federal Reserve,2026-12-17 12:30,Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the economy,https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261217a.htm
 Federal Reserve,2026-12-17 08:00,Federal Reserve Board issues enforcement action with former employee of Heritage State Bank,https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217a.htm
 Federal Reserve,2026-12-17 08:00,"Federal Reserve Board announces termination of enforcement action with Peoples-Marion Bancorp, Inc. and The Peoples Bank",https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217b.htm
 Federal Reserve,2026-12-11 08:00,"Federal Reserve Board issues enforcement actions with former employee of BancFirst, former employee of Bank of Hawaii, and former employee of Frost Bank",https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261211a.htm
@@ -8,11 +9,10 @@ Federal Reserve,2026-12-09 11:00,Federal Reserve Board and Federal Open Market C
 Federal Reserve,2026-12-04 13:30,Federal Reserve Board announces approval of application by First Bancorp,https://www.federalreserve.gov/newsevents/pressreleases/orders20261204a.htm
 Federal Reserve,2026-12-01 13:00,"Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow® Service, the Federal Reserve’s instant payments infrastructure",https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm
 Federal Reserve,2026-11-25 12:00,Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions,https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125b.htm
-Federal Reserve,2026-11-25 12:00,Agencies announce dollar thresholds for smaller loan exemption from appraisal requirements for higher-priced mortgage loans,https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125a.htm
 Bank of England,2026-12-17 07:00,Transcript of the Governor's pooled broadcast interview given on 17 December 2026,https://www.bankofengland.co.uk/news/2026/december/the-governor-interview-transcript-17-december-2026
-Bank of England,2026-12-17 04:00,Bank Rate maintained at 4% - December 2026 Monetary Policy Summary and Minutes,https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026
 Bank of England,2026-12-17 04:00,Exchange of letters between the Governor and the Chancellor regarding CPI Inflation - December 2026,https://www.bankofengland.co.uk/letter/2026/cpi-inflation-december-2026
 Bank of England,2026-12-17 04:00,Monetary Policy Committee dates for 2028,https://www.bankofengland.co.uk/news/2026/december/mpc-dates-for-2028
+Bank of England,2026-12-17 04:00,Bank Rate maintained at 4% - December 2026 Monetary Policy Summary and Minutes,https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026
 Bank of England,2026-12-16 06:30,Index-linked Treasury Stock,https://www.bankofengland.co.uk/news/2026/december/index-linked-treasury-stock-dec-2026
 Bank of England,2026-12-16 02:00,Announcement of the publication of the Governor's interview transcript,https://www.bankofengland.co.uk/news/2026/december/statement-announcing-governors-interview
 Bank of England,2026-12-11 02:00,New rules ensure safeguards for insurers’ use of funded reinsurance,https://www.bankofengland.co.uk/news/2026/december/new-rules-ensure-safeguards-for-insurers-use-of-funded-reinsurance
@@ -50,6 +50,7 @@ Bank of Japan,2026-12-13 15:50,Tankan (Dec.): Summary and Outline,http://www.boj
 Bank of Japan,2026-12-10 21:00,Semiannual Report on Currency and Monetary Control (Summary),http://www.boj.or.jp/en/mopo/diet/d_report/hanki26b.htm
 Bank of Japan,2026-12-09 23:30,Basic Figures on Fails (Nov.),http://www.boj.or.jp/en/statistics/set/bffail/sjgb2611.pdf
 Bank of Japan,2026-12-09 18:00,(Research Paper) IMES DPS: Estimating the Effects of Bank Lending Attitude on Corporate Credit: A Machine Learning Approach,http://www.boj.or.jp/en/research/imes/dps/dpse261210b.htm
+Investing.com Forex,2026-12-17 11:49,Canadian dollar set for best day in over two weeks as greenback halts rally,https://www.investing.com/news/forex-news/canadian-dollar-set-for-best-day-in-over-two-weeks-as-greenback-halts-rally-5093359
 Investing.com Forex,2026-12-17 06:26,"U.S. yields hit 1-week highs as Fed hawks, ECB hike fuel prolonged inflation fear",https://www.investing.com/news/forex-news/euro-yields-hold-steady-ahead-of-expected-ecb-boe-rate-hikes-5091906
 Investing.com Forex,2026-12-17 06:26,"Crypto thefts double to $10 billion in 2026 after record Binance heist, researchers say",https://www.investing.com/news/forex-news/crypto-thefts-double-to-10-billion-in-2026-after-record-binance-heist-researchers-say-5092916
 Investing.com Forex,2026-12-17 02:25,"Dollar holds near 21-month high; Euro, pound at 18-month lows before rate calls",https://www.investing.com/news/forex-news/dollar-steadies-near-21mth-high-asia-fx-flat-as-cbank-meetings-loom-5091601
@@ -59,9 +60,8 @@ Investing.com Forex,2026-12-16 11:53,Deutsche Bank sees near-term dollar pullbac
 Investing.com Forex,2026-12-16 11:22,"Loonie slips, hovers near March 2025 lows amid surge in U.S. dollar",https://www.investing.com/news/forex-news/loonie-slips-hovers-near-march-2025-lows-amid-surge-in-us-dollar-5090780
 Investing.com Forex,2026-12-16 05:21,U.S. yields bounce off 3-week lows as 10-year snaps 5-day rally,https://www.investing.com/news/forex-news/euro-yields-steady-before-ecb-hike-as-ai-rout-counters-us-inflation-sting-5089301
 Investing.com Forex,2026-12-16 02:35,Citi sees NZD/JPY falling below ¥80 in coming months,https://www.investing.com/news/forex-news/citi-sees-nzdjpy-falling-below-80-in-coming-months-93CH-5089423
-Investing.com Forex,2026-12-15 12:45,Dollar halts relentless rally after mixed U.S. producer inflation report,https://www.investing.com/news/forex-news/asia-fx-weakens-as-yuan-falls-on-soft-data-dollar-hits-21mth-high-5086371
 CNBC Markets,2026-12-17 06:30,JPMorgan's bankers for the ultra rich are getting a small army of AI agents,https://www.cnbc.com/2026/12/17/jpmorgan-wealth-management-ai-agents.html
-CNBC Markets,2026-12-17 08:27,Chicago Fed's Goolsbee warns AI is posing 'dangerous' inflation threat,https://www.cnbc.com/2026/12/17/ai-inflation-goolsbee-fed.html
+CNBC Markets,2026-12-17 11:40,Chicago Fed's Goolsbee warns AI is posing 'dangerous' inflation threat,https://www.cnbc.com/2026/12/17/ai-inflation-goolsbee-fed.html
 CNBC Markets,2026-12-17 05:51,Up-and-coming cybersecurity companies may get edge in battle against AI-driven cyberattacks. Here's why,https://www.cnbc.com/2026/12/17/ai-cyberattacks-up-and-coming-cybersecurity-firms-may-help-win-fight.html
 CNBC Markets,2026-12-16 21:07,Small businesses are betting against their own losses. Here’s how it could pay off,https://www.cnbc.com/2026/12/17/prediction-market-small-business-hedges-risk-loss.html
 CNBC Markets,2026-12-16 14:11,Charles Schwab's Thinkorswim trading platform experiencing outage,https://www.cnbc.com/2026/12/16/charles-schwab-thinkorswim-trading-platform-issue.html
@@ -72,6 +72,7 @@ CNBC Markets,2026-12-15 12:34,"New York Fed President Williams points to more ra
 CNBC Markets,2026-12-14 19:30,China's economy shows continued weakness in November as key economic indicators disappoint,https://www.cnbc.com/2026/12/15/china-economy-retail-sales-november.html
 BBC Business,2026-12-17 07:34,Interest rates held at 4% in knife-edge vote but February rise possible,https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o?at_medium=RSS&at_campaign=rss
 BBC Business,2026-12-17 06:04,"Poundland rescued in last-minute deal that will save more than 10,000 jobs",https://www.bbc.co.uk/news/articles/cwkgrxjz08gmo?at_medium=RSS&at_campaign=rss
+BBC Business,2026-12-17 13:20,Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing,https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss
 BBC Business,2026-12-17 04:02,My £83 a year pension forecast was a shock - it's never too late to start saving,https://www.bbc.co.uk/news/articles/c63rg228pjrpo?at_medium=RSS&at_campaign=rss
 BBC Business,2026-12-17 06:03,TikTok fined €1.9bn and told to stop 'addictive features',https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss
 BBC Business,2026-12-17 05:43,What's happening to UK interest rates and what does it mean for mortgages?,https://www.bbc.co.uk/news/articles/c3dky111m40o?at_medium=RSS&at_campaign=rss
@@ -79,4 +80,3 @@ BBC Business,2026-12-17 08:30,US lawmakers vote to ban Chinese vehicle sales unt
 BBC Business,2026-12-16 16:18,Nvidia boss Huang admitted more sexual encounters with foreigners to members of US Congress,https://www.bbc.co.uk/news/articles/crly5ke0gx7eo?at_medium=RSS&at_campaign=rss
 BBC Business,2026-12-17 02:07,A company has been hacked and my data has been stolen - what should I do?,https://www.bbc.co.uk/news/articles/cmwy599l73edo?at_medium=RSS&at_campaign=rss
 BBC Business,2026-12-16 16:01,How Trump's tariffs are reshaping Irish whiskey sales,https://www.bbc.co.uk/news/articles/ckvg2y59w9npo?at_medium=RSS&at_campaign=rss
-BBC Business,2026-12-16 22:22,India and EU sign 'mother of all deals' as Trump reshapes global trade,https://www.bbc.co.uk/news/articles/c61wrrqwve1do?at_medium=RSS&at_campaign=rss
