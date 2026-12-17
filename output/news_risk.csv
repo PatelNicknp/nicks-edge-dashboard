@@ -1,55 +1,55 @@
 symbol,flag,high_impact,medium_impact,banner,checked_pt,checked_pt_sort
-EURGBP,HIGH,EUR Main Refinancing Rate Thu 5:15 AM PT | EUR Monetary Policy Statement Thu 5:15 AM PT (+1 more),GBP Retail Sales m/m Thu 11:00 PM PT | EUR EU Economic Summit Fri 3:15 AM PT,News risk: EUR Main Refinancing Rate Thu 5:15 AM PT | EUR Monetary Policy Statement Thu 5:15 AM PT (+1 more),Thu 2026-12-17 04:52 AM PT,202612170452
-EURAUD,HIGH,EUR Main Refinancing Rate Thu 5:15 AM PT | EUR Monetary Policy Statement Thu 5:15 AM PT (+1 more),EUR EU Economic Summit Fri 3:15 AM PT,News risk: EUR Main Refinancing Rate Thu 5:15 AM PT | EUR Monetary Policy Statement Thu 5:15 AM PT (+1 more),Thu 2026-12-17 04:52 AM PT,202612170452
-EURNZD,HIGH,EUR Main Refinancing Rate Thu 5:15 AM PT | EUR Monetary Policy Statement Thu 5:15 AM PT (+1 more),EUR EU Economic Summit Fri 3:15 AM PT,News risk: EUR Main Refinancing Rate Thu 5:15 AM PT | EUR Monetary Policy Statement Thu 5:15 AM PT (+1 more),Thu 2026-12-17 04:52 AM PT,202612170452
-EURUSD,HIGH,EUR Main Refinancing Rate Thu 5:15 AM PT | EUR Monetary Policy Statement Thu 5:15 AM PT (+1 more),USD Philly Fed Manufacturing Index Thu 5:30 AM PT | EUR EU Economic Summit Fri 3:15 AM PT,News risk: EUR Main Refinancing Rate Thu 5:15 AM PT | EUR Monetary Policy Statement Thu 5:15 AM PT (+1 more),Thu 2026-12-17 04:52 AM PT,202612170452
-EURCAD,HIGH,EUR Main Refinancing Rate Thu 5:15 AM PT | EUR Monetary Policy Statement Thu 5:15 AM PT (+1 more),EUR EU Economic Summit Fri 3:15 AM PT,News risk: EUR Main Refinancing Rate Thu 5:15 AM PT | EUR Monetary Policy Statement Thu 5:15 AM PT (+1 more),Thu 2026-12-17 04:52 AM PT,202612170452
-EURCHF,HIGH,EUR Main Refinancing Rate Thu 5:15 AM PT | EUR Monetary Policy Statement Thu 5:15 AM PT (+1 more),EUR EU Economic Summit Fri 3:15 AM PT,News risk: EUR Main Refinancing Rate Thu 5:15 AM PT | EUR Monetary Policy Statement Thu 5:15 AM PT (+1 more),Thu 2026-12-17 04:52 AM PT,202612170452
-EURJPY,HIGH,EUR Main Refinancing Rate Thu 5:15 AM PT | EUR Monetary Policy Statement Thu 5:15 AM PT (+4 more),EUR EU Economic Summit Fri 3:15 AM PT,News risk: EUR Main Refinancing Rate Thu 5:15 AM PT | EUR Monetary Policy Statement Thu 5:15 AM PT (+4 more),Thu 2026-12-17 04:52 AM PT,202612170452
-GBPAUD,medium,None in the next 24 hours,GBP Retail Sales m/m Thu 11:00 PM PT,Lighter news risk: GBP Retail Sales m/m Thu 11:00 PM PT,Thu 2026-12-17 04:52 AM PT,202612170452
-GBPNZD,medium,None in the next 24 hours,GBP Retail Sales m/m Thu 11:00 PM PT,Lighter news risk: GBP Retail Sales m/m Thu 11:00 PM PT,Thu 2026-12-17 04:52 AM PT,202612170452
-GBPUSD,medium,None in the next 24 hours,USD Philly Fed Manufacturing Index Thu 5:30 AM PT | GBP Retail Sales m/m Thu 11:00 PM PT,Lighter news risk: USD Philly Fed Manufacturing Index Thu 5:30 AM PT | GBP Retail Sales m/m Thu 11:00 PM PT,Thu 2026-12-17 04:52 AM PT,202612170452
-GBPCAD,medium,None in the next 24 hours,GBP Retail Sales m/m Thu 11:00 PM PT,Lighter news risk: GBP Retail Sales m/m Thu 11:00 PM PT,Thu 2026-12-17 04:52 AM PT,202612170452
-GBPCHF,medium,None in the next 24 hours,GBP Retail Sales m/m Thu 11:00 PM PT,Lighter news risk: GBP Retail Sales m/m Thu 11:00 PM PT,Thu 2026-12-17 04:52 AM PT,202612170452
-GBPJPY,HIGH,JPY BOJ Policy Rate Thu 7:30 PM PT | JPY Monetary Policy Statement Thu 7:30 PM PT (+1 more),GBP Retail Sales m/m Thu 11:00 PM PT,News risk: JPY BOJ Policy Rate Thu 7:30 PM PT | JPY Monetary Policy Statement Thu 7:30 PM PT (+1 more),Thu 2026-12-17 04:52 AM PT,202612170452
-AUDNZD,none,None in the next 24 hours,,No high-impact news in the next 24 hours,Thu 2026-12-17 04:52 AM PT,202612170452
-AUDUSD,medium,None in the next 24 hours,USD Philly Fed Manufacturing Index Thu 5:30 AM PT,Lighter news risk: USD Philly Fed Manufacturing Index Thu 5:30 AM PT,Thu 2026-12-17 04:52 AM PT,202612170452
-AUDCAD,none,None in the next 24 hours,,No high-impact news in the next 24 hours,Thu 2026-12-17 04:52 AM PT,202612170452
-AUDCHF,none,None in the next 24 hours,,No high-impact news in the next 24 hours,Thu 2026-12-17 04:52 AM PT,202612170452
-AUDJPY,HIGH,JPY BOJ Policy Rate Thu 7:30 PM PT | JPY Monetary Policy Statement Thu 7:30 PM PT (+1 more),,News risk: JPY BOJ Policy Rate Thu 7:30 PM PT | JPY Monetary Policy Statement Thu 7:30 PM PT (+1 more),Thu 2026-12-17 04:52 AM PT,202612170452
-NZDUSD,medium,None in the next 24 hours,USD Philly Fed Manufacturing Index Thu 5:30 AM PT,Lighter news risk: USD Philly Fed Manufacturing Index Thu 5:30 AM PT,Thu 2026-12-17 04:52 AM PT,202612170452
-NZDCAD,none,None in the next 24 hours,,No high-impact news in the next 24 hours,Thu 2026-12-17 04:52 AM PT,202612170452
-NZDCHF,none,None in the next 24 hours,,No high-impact news in the next 24 hours,Thu 2026-12-17 04:52 AM PT,202612170452
-NZDJPY,HIGH,JPY BOJ Policy Rate Thu 7:30 PM PT | JPY Monetary Policy Statement Thu 7:30 PM PT (+1 more),,News risk: JPY BOJ Policy Rate Thu 7:30 PM PT | JPY Monetary Policy Statement Thu 7:30 PM PT (+1 more),Thu 2026-12-17 04:52 AM PT,202612170452
-USDCAD,medium,None in the next 24 hours,USD Philly Fed Manufacturing Index Thu 5:30 AM PT,Lighter news risk: USD Philly Fed Manufacturing Index Thu 5:30 AM PT,Thu 2026-12-17 04:52 AM PT,202612170452
-USDCHF,medium,None in the next 24 hours,USD Philly Fed Manufacturing Index Thu 5:30 AM PT,Lighter news risk: USD Philly Fed Manufacturing Index Thu 5:30 AM PT,Thu 2026-12-17 04:52 AM PT,202612170452
-USDJPY,HIGH,JPY BOJ Policy Rate Thu 7:30 PM PT | JPY Monetary Policy Statement Thu 7:30 PM PT (+1 more),USD Philly Fed Manufacturing Index Thu 5:30 AM PT,News risk: JPY BOJ Policy Rate Thu 7:30 PM PT | JPY Monetary Policy Statement Thu 7:30 PM PT (+1 more),Thu 2026-12-17 04:52 AM PT,202612170452
-CADCHF,none,None in the next 24 hours,,No high-impact news in the next 24 hours,Thu 2026-12-17 04:52 AM PT,202612170452
-CADJPY,HIGH,JPY BOJ Policy Rate Thu 7:30 PM PT | JPY Monetary Policy Statement Thu 7:30 PM PT (+1 more),,News risk: JPY BOJ Policy Rate Thu 7:30 PM PT | JPY Monetary Policy Statement Thu 7:30 PM PT (+1 more),Thu 2026-12-17 04:52 AM PT,202612170452
-CHFJPY,HIGH,JPY BOJ Policy Rate Thu 7:30 PM PT | JPY Monetary Policy Statement Thu 7:30 PM PT (+1 more),,News risk: JPY BOJ Policy Rate Thu 7:30 PM PT | JPY Monetary Policy Statement Thu 7:30 PM PT (+1 more),Thu 2026-12-17 04:52 AM PT,202612170452
-USDZAR,medium,None in the next 24 hours,USD Philly Fed Manufacturing Index Thu 5:30 AM PT,Lighter news risk: USD Philly Fed Manufacturing Index Thu 5:30 AM PT,Thu 2026-12-17 04:52 AM PT,202612170452
-EUR Index,HIGH,EUR Main Refinancing Rate Thu 5:15 AM PT | EUR Monetary Policy Statement Thu 5:15 AM PT (+1 more),EUR EU Economic Summit Fri 3:15 AM PT,News risk: EUR Main Refinancing Rate Thu 5:15 AM PT | EUR Monetary Policy Statement Thu 5:15 AM PT (+1 more),Thu 2026-12-17 04:52 AM PT,202612170452
-GBP Index,medium,None in the next 24 hours,GBP Retail Sales m/m Thu 11:00 PM PT,Lighter news risk: GBP Retail Sales m/m Thu 11:00 PM PT,Thu 2026-12-17 04:52 AM PT,202612170452
-AUD Index,none,None in the next 24 hours,,No high-impact news in the next 24 hours,Thu 2026-12-17 04:52 AM PT,202612170452
-NZD Index,none,None in the next 24 hours,,No high-impact news in the next 24 hours,Thu 2026-12-17 04:52 AM PT,202612170452
-USD Index,medium,None in the next 24 hours,USD Philly Fed Manufacturing Index Thu 5:30 AM PT,Lighter news risk: USD Philly Fed Manufacturing Index Thu 5:30 AM PT,Thu 2026-12-17 04:52 AM PT,202612170452
-CAD Index,none,None in the next 24 hours,,No high-impact news in the next 24 hours,Thu 2026-12-17 04:52 AM PT,202612170452
-CHF Index,none,None in the next 24 hours,,No high-impact news in the next 24 hours,Thu 2026-12-17 04:52 AM PT,202612170452
-JPY Index,HIGH,JPY BOJ Policy Rate Thu 7:30 PM PT | JPY Monetary Policy Statement Thu 7:30 PM PT (+1 more),,News risk: JPY BOJ Policy Rate Thu 7:30 PM PT | JPY Monetary Policy Statement Thu 7:30 PM PT (+1 more),Thu 2026-12-17 04:52 AM PT,202612170452
-SPX500,medium,None in the next 24 hours,USD Philly Fed Manufacturing Index Thu 5:30 AM PT,Lighter news risk: USD Philly Fed Manufacturing Index Thu 5:30 AM PT,Thu 2026-12-17 04:52 AM PT,202612170452
-NAS100,medium,None in the next 24 hours,USD Philly Fed Manufacturing Index Thu 5:30 AM PT,Lighter news risk: USD Philly Fed Manufacturing Index Thu 5:30 AM PT,Thu 2026-12-17 04:52 AM PT,202612170452
-DOW,medium,None in the next 24 hours,USD Philly Fed Manufacturing Index Thu 5:30 AM PT,Lighter news risk: USD Philly Fed Manufacturing Index Thu 5:30 AM PT,Thu 2026-12-17 04:52 AM PT,202612170452
-CHINA50,medium,None in the next 24 hours,USD Philly Fed Manufacturing Index Thu 5:30 AM PT,Lighter news risk: USD Philly Fed Manufacturing Index Thu 5:30 AM PT,Thu 2026-12-17 04:52 AM PT,202612170452
-GER40,HIGH,EUR Main Refinancing Rate Thu 5:15 AM PT | EUR Monetary Policy Statement Thu 5:15 AM PT (+1 more),USD Philly Fed Manufacturing Index Thu 5:30 AM PT | EUR EU Economic Summit Fri 3:15 AM PT,News risk: EUR Main Refinancing Rate Thu 5:15 AM PT | EUR Monetary Policy Statement Thu 5:15 AM PT (+1 more),Thu 2026-12-17 04:52 AM PT,202612170452
-UK100,medium,None in the next 24 hours,USD Philly Fed Manufacturing Index Thu 5:30 AM PT | GBP Retail Sales m/m Thu 11:00 PM PT,Lighter news risk: USD Philly Fed Manufacturing Index Thu 5:30 AM PT | GBP Retail Sales m/m Thu 11:00 PM PT,Thu 2026-12-17 04:52 AM PT,202612170452
-JPN225,HIGH,JPY BOJ Policy Rate Thu 7:30 PM PT | JPY Monetary Policy Statement Thu 7:30 PM PT (+1 more),USD Philly Fed Manufacturing Index Thu 5:30 AM PT,News risk: JPY BOJ Policy Rate Thu 7:30 PM PT | JPY Monetary Policy Statement Thu 7:30 PM PT (+1 more),Thu 2026-12-17 04:52 AM PT,202612170452
-GOLD,medium,None in the next 24 hours,USD Philly Fed Manufacturing Index Thu 5:30 AM PT,Lighter news risk: USD Philly Fed Manufacturing Index Thu 5:30 AM PT,Thu 2026-12-17 04:52 AM PT,202612170452
-SILVER,medium,None in the next 24 hours,USD Philly Fed Manufacturing Index Thu 5:30 AM PT,Lighter news risk: USD Philly Fed Manufacturing Index Thu 5:30 AM PT,Thu 2026-12-17 04:52 AM PT,202612170452
-USOIL,medium,None in the next 24 hours,USD Philly Fed Manufacturing Index Thu 5:30 AM PT,Lighter news risk: USD Philly Fed Manufacturing Index Thu 5:30 AM PT,Thu 2026-12-17 04:52 AM PT,202612170452
-BTCUSD,medium,None in the next 24 hours,USD Philly Fed Manufacturing Index Thu 5:30 AM PT,Lighter news risk: USD Philly Fed Manufacturing Index Thu 5:30 AM PT,Thu 2026-12-17 04:52 AM PT,202612170452
-US10T,medium,None in the next 24 hours,USD Philly Fed Manufacturing Index Thu 5:30 AM PT,Lighter news risk: USD Philly Fed Manufacturing Index Thu 5:30 AM PT,Thu 2026-12-17 04:52 AM PT,202612170452
-RUSSELL,medium,None in the next 24 hours,USD Philly Fed Manufacturing Index Thu 5:30 AM PT,Lighter news risk: USD Philly Fed Manufacturing Index Thu 5:30 AM PT,Thu 2026-12-17 04:52 AM PT,202612170452
-PLATINUM,medium,None in the next 24 hours,USD Philly Fed Manufacturing Index Thu 5:30 AM PT,Lighter news risk: USD Philly Fed Manufacturing Index Thu 5:30 AM PT,Thu 2026-12-17 04:52 AM PT,202612170452
-COPPER,medium,None in the next 24 hours,USD Philly Fed Manufacturing Index Thu 5:30 AM PT,Lighter news risk: USD Philly Fed Manufacturing Index Thu 5:30 AM PT,Thu 2026-12-17 04:52 AM PT,202612170452
-NATGAS,medium,None in the next 24 hours,USD Philly Fed Manufacturing Index Thu 5:30 AM PT,Lighter news risk: USD Philly Fed Manufacturing Index Thu 5:30 AM PT,Thu 2026-12-17 04:52 AM PT,202612170452
-ETHUSD,medium,None in the next 24 hours,USD Philly Fed Manufacturing Index Thu 5:30 AM PT,Lighter news risk: USD Philly Fed Manufacturing Index Thu 5:30 AM PT,Thu 2026-12-17 04:52 AM PT,202612170452
+EURGBP,medium,None in the next 24 hours,GBP Retail Sales m/m Thu 11:00 PM PT | EUR EU Economic Summit Fri 3:15 AM PT,Lighter news risk: GBP Retail Sales m/m Thu 11:00 PM PT | EUR EU Economic Summit Fri 3:15 AM PT,Thu 2026-12-17 06:17 AM PT,202612170617
+EURAUD,medium,None in the next 24 hours,EUR EU Economic Summit Fri 3:15 AM PT,Lighter news risk: EUR EU Economic Summit Fri 3:15 AM PT,Thu 2026-12-17 06:17 AM PT,202612170617
+EURNZD,medium,None in the next 24 hours,EUR EU Economic Summit Fri 3:15 AM PT,Lighter news risk: EUR EU Economic Summit Fri 3:15 AM PT,Thu 2026-12-17 06:17 AM PT,202612170617
+EURUSD,medium,None in the next 24 hours,EUR EU Economic Summit Fri 3:15 AM PT,Lighter news risk: EUR EU Economic Summit Fri 3:15 AM PT,Thu 2026-12-17 06:17 AM PT,202612170617
+EURCAD,medium,None in the next 24 hours,EUR EU Economic Summit Fri 3:15 AM PT,Lighter news risk: EUR EU Economic Summit Fri 3:15 AM PT,Thu 2026-12-17 06:17 AM PT,202612170617
+EURCHF,medium,None in the next 24 hours,EUR EU Economic Summit Fri 3:15 AM PT,Lighter news risk: EUR EU Economic Summit Fri 3:15 AM PT,Thu 2026-12-17 06:17 AM PT,202612170617
+EURJPY,HIGH,JPY BOJ Policy Rate Thu 7:30 PM PT | JPY Monetary Policy Statement Thu 7:30 PM PT (+1 more),EUR EU Economic Summit Fri 3:15 AM PT,News risk: JPY BOJ Policy Rate Thu 7:30 PM PT | JPY Monetary Policy Statement Thu 7:30 PM PT (+1 more),Thu 2026-12-17 06:17 AM PT,202612170617
+GBPAUD,medium,None in the next 24 hours,GBP Retail Sales m/m Thu 11:00 PM PT,Lighter news risk: GBP Retail Sales m/m Thu 11:00 PM PT,Thu 2026-12-17 06:17 AM PT,202612170617
+GBPNZD,medium,None in the next 24 hours,GBP Retail Sales m/m Thu 11:00 PM PT,Lighter news risk: GBP Retail Sales m/m Thu 11:00 PM PT,Thu 2026-12-17 06:17 AM PT,202612170617
+GBPUSD,medium,None in the next 24 hours,GBP Retail Sales m/m Thu 11:00 PM PT,Lighter news risk: GBP Retail Sales m/m Thu 11:00 PM PT,Thu 2026-12-17 06:17 AM PT,202612170617
+GBPCAD,medium,None in the next 24 hours,GBP Retail Sales m/m Thu 11:00 PM PT,Lighter news risk: GBP Retail Sales m/m Thu 11:00 PM PT,Thu 2026-12-17 06:17 AM PT,202612170617
+GBPCHF,medium,None in the next 24 hours,GBP Retail Sales m/m Thu 11:00 PM PT,Lighter news risk: GBP Retail Sales m/m Thu 11:00 PM PT,Thu 2026-12-17 06:17 AM PT,202612170617
+GBPJPY,HIGH,JPY BOJ Policy Rate Thu 7:30 PM PT | JPY Monetary Policy Statement Thu 7:30 PM PT (+1 more),GBP Retail Sales m/m Thu 11:00 PM PT,News risk: JPY BOJ Policy Rate Thu 7:30 PM PT | JPY Monetary Policy Statement Thu 7:30 PM PT (+1 more),Thu 2026-12-17 06:17 AM PT,202612170617
+AUDNZD,none,None in the next 24 hours,,No high-impact news in the next 24 hours,Thu 2026-12-17 06:17 AM PT,202612170617
+AUDUSD,none,None in the next 24 hours,,No high-impact news in the next 24 hours,Thu 2026-12-17 06:17 AM PT,202612170617
+AUDCAD,none,None in the next 24 hours,,No high-impact news in the next 24 hours,Thu 2026-12-17 06:17 AM PT,202612170617
+AUDCHF,none,None in the next 24 hours,,No high-impact news in the next 24 hours,Thu 2026-12-17 06:17 AM PT,202612170617
+AUDJPY,HIGH,JPY BOJ Policy Rate Thu 7:30 PM PT | JPY Monetary Policy Statement Thu 7:30 PM PT (+1 more),,News risk: JPY BOJ Policy Rate Thu 7:30 PM PT | JPY Monetary Policy Statement Thu 7:30 PM PT (+1 more),Thu 2026-12-17 06:17 AM PT,202612170617
+NZDUSD,none,None in the next 24 hours,,No high-impact news in the next 24 hours,Thu 2026-12-17 06:17 AM PT,202612170617
+NZDCAD,none,None in the next 24 hours,,No high-impact news in the next 24 hours,Thu 2026-12-17 06:17 AM PT,202612170617
+NZDCHF,none,None in the next 24 hours,,No high-impact news in the next 24 hours,Thu 2026-12-17 06:17 AM PT,202612170617
+NZDJPY,HIGH,JPY BOJ Policy Rate Thu 7:30 PM PT | JPY Monetary Policy Statement Thu 7:30 PM PT (+1 more),,News risk: JPY BOJ Policy Rate Thu 7:30 PM PT | JPY Monetary Policy Statement Thu 7:30 PM PT (+1 more),Thu 2026-12-17 06:17 AM PT,202612170617
+USDCAD,none,None in the next 24 hours,,No high-impact news in the next 24 hours,Thu 2026-12-17 06:17 AM PT,202612170617
+USDCHF,none,None in the next 24 hours,,No high-impact news in the next 24 hours,Thu 2026-12-17 06:17 AM PT,202612170617
+USDJPY,HIGH,JPY BOJ Policy Rate Thu 7:30 PM PT | JPY Monetary Policy Statement Thu 7:30 PM PT (+1 more),,News risk: JPY BOJ Policy Rate Thu 7:30 PM PT | JPY Monetary Policy Statement Thu 7:30 PM PT (+1 more),Thu 2026-12-17 06:17 AM PT,202612170617
+CADCHF,none,None in the next 24 hours,,No high-impact news in the next 24 hours,Thu 2026-12-17 06:17 AM PT,202612170617
+CADJPY,HIGH,JPY BOJ Policy Rate Thu 7:30 PM PT | JPY Monetary Policy Statement Thu 7:30 PM PT (+1 more),,News risk: JPY BOJ Policy Rate Thu 7:30 PM PT | JPY Monetary Policy Statement Thu 7:30 PM PT (+1 more),Thu 2026-12-17 06:17 AM PT,202612170617
+CHFJPY,HIGH,JPY BOJ Policy Rate Thu 7:30 PM PT | JPY Monetary Policy Statement Thu 7:30 PM PT (+1 more),,News risk: JPY BOJ Policy Rate Thu 7:30 PM PT | JPY Monetary Policy Statement Thu 7:30 PM PT (+1 more),Thu 2026-12-17 06:17 AM PT,202612170617
+USDZAR,none,None in the next 24 hours,,No high-impact news in the next 24 hours,Thu 2026-12-17 06:17 AM PT,202612170617
+EUR Index,medium,None in the next 24 hours,EUR EU Economic Summit Fri 3:15 AM PT,Lighter news risk: EUR EU Economic Summit Fri 3:15 AM PT,Thu 2026-12-17 06:17 AM PT,202612170617
+GBP Index,medium,None in the next 24 hours,GBP Retail Sales m/m Thu 11:00 PM PT,Lighter news risk: GBP Retail Sales m/m Thu 11:00 PM PT,Thu 2026-12-17 06:17 AM PT,202612170617
+AUD Index,none,None in the next 24 hours,,No high-impact news in the next 24 hours,Thu 2026-12-17 06:17 AM PT,202612170617
+NZD Index,none,None in the next 24 hours,,No high-impact news in the next 24 hours,Thu 2026-12-17 06:17 AM PT,202612170617
+USD Index,none,None in the next 24 hours,,No high-impact news in the next 24 hours,Thu 2026-12-17 06:17 AM PT,202612170617
+CAD Index,none,None in the next 24 hours,,No high-impact news in the next 24 hours,Thu 2026-12-17 06:17 AM PT,202612170617
+CHF Index,none,None in the next 24 hours,,No high-impact news in the next 24 hours,Thu 2026-12-17 06:17 AM PT,202612170617
+JPY Index,HIGH,JPY BOJ Policy Rate Thu 7:30 PM PT | JPY Monetary Policy Statement Thu 7:30 PM PT (+1 more),,News risk: JPY BOJ Policy Rate Thu 7:30 PM PT | JPY Monetary Policy Statement Thu 7:30 PM PT (+1 more),Thu 2026-12-17 06:17 AM PT,202612170617
+SPX500,none,None in the next 24 hours,,No high-impact news in the next 24 hours,Thu 2026-12-17 06:17 AM PT,202612170617
+NAS100,none,None in the next 24 hours,,No high-impact news in the next 24 hours,Thu 2026-12-17 06:17 AM PT,202612170617
+DOW,none,None in the next 24 hours,,No high-impact news in the next 24 hours,Thu 2026-12-17 06:17 AM PT,202612170617
+CHINA50,none,None in the next 24 hours,,No high-impact news in the next 24 hours,Thu 2026-12-17 06:17 AM PT,202612170617
+GER40,medium,None in the next 24 hours,EUR EU Economic Summit Fri 3:15 AM PT,Lighter news risk: EUR EU Economic Summit Fri 3:15 AM PT,Thu 2026-12-17 06:17 AM PT,202612170617
+UK100,medium,None in the next 24 hours,GBP Retail Sales m/m Thu 11:00 PM PT,Lighter news risk: GBP Retail Sales m/m Thu 11:00 PM PT,Thu 2026-12-17 06:17 AM PT,202612170617
+JPN225,HIGH,JPY BOJ Policy Rate Thu 7:30 PM PT | JPY Monetary Policy Statement Thu 7:30 PM PT (+1 more),,News risk: JPY BOJ Policy Rate Thu 7:30 PM PT | JPY Monetary Policy Statement Thu 7:30 PM PT (+1 more),Thu 2026-12-17 06:17 AM PT,202612170617
+GOLD,none,None in the next 24 hours,,No high-impact news in the next 24 hours,Thu 2026-12-17 06:17 AM PT,202612170617
+SILVER,none,None in the next 24 hours,,No high-impact news in the next 24 hours,Thu 2026-12-17 06:17 AM PT,202612170617
+USOIL,none,None in the next 24 hours,,No high-impact news in the next 24 hours,Thu 2026-12-17 06:17 AM PT,202612170617
+BTCUSD,none,None in the next 24 hours,,No high-impact news in the next 24 hours,Thu 2026-12-17 06:17 AM PT,202612170617
+US10T,none,None in the next 24 hours,,No high-impact news in the next 24 hours,Thu 2026-12-17 06:17 AM PT,202612170617
+RUSSELL,none,None in the next 24 hours,,No high-impact news in the next 24 hours,Thu 2026-12-17 06:17 AM PT,202612170617
+PLATINUM,none,None in the next 24 hours,,No high-impact news in the next 24 hours,Thu 2026-12-17 06:17 AM PT,202612170617
+COPPER,none,None in the next 24 hours,,No high-impact news in the next 24 hours,Thu 2026-12-17 06:17 AM PT,202612170617
+NATGAS,none,None in the next 24 hours,,No high-impact news in the next 24 hours,Thu 2026-12-17 06:17 AM PT,202612170617
+ETHUSD,none,None in the next 24 hours,,No high-impact news in the next 24 hours,Thu 2026-12-17 06:17 AM PT,202612170617
