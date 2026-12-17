@@ -1,6 +1,6 @@
 bucket,weeks,avg_next_week,median,pct_up,pct_right,note
--4 to -5,959,0.0793,0.0859,54.6403,45.3597,"Technicals + COT only (the parts with 10 years of free history). No costs. Research screen, not a trade signal."
--2 to -3,2879,0.0547,0.045,53.074,46.926,"Technicals + COT only (the parts with 10 years of free history). No costs. Research screen, not a trade signal."
--1 to +1,7167,0.0358,0.0322,51.9743,,"Technicals + COT only (the parts with 10 years of free history). No costs. Research screen, not a trade signal."
-+2 to +3,2979,-0.0047,0.0072,50.386,50.386,"Technicals + COT only (the parts with 10 years of free history). No costs. Research screen, not a trade signal."
-+4 to +5,1024,-0.0197,-0.0054,49.6094,49.6094,"Technicals + COT only (the parts with 10 years of free history). No costs. Research screen, not a trade signal."
+-4 to -5,964,0.0818,0.0877,54.7718,45.2282,"Technicals + COT only (the parts with 10 years of free history). No costs. Research screen, not a trade signal."
+-2 to -3,2907,0.0562,0.0478,53.1132,46.8868,"Technicals + COT only (the parts with 10 years of free history). No costs. Research screen, not a trade signal."
+-1 to +1,7238,0.0342,0.031,51.879,,"Technicals + COT only (the parts with 10 years of free history). No costs. Research screen, not a trade signal."
++2 to +3,3008,-0.006,0.005,50.2992,50.2992,"Technicals + COT only (the parts with 10 years of free history). No costs. Research screen, not a trade signal."
++4 to +5,1031,-0.0191,-0.0051,49.6605,49.6605,"Technicals + COT only (the parts with 10 years of free history). No costs. Research screen, not a trade signal."
