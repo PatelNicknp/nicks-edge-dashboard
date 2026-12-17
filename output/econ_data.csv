@@ -18,7 +18,7 @@ EZ,Growth,Manufacturing PMI,HCOB Eurozone Manufacturing PMI,20261216,52.1,52.9,5
 EZ,Growth,Services PMI,HCOB Eurozone Services PMI,20261216,50.9,51.6,51.4,-0.7,-1,higher,ok
 EZ,Growth,Retail sales,Retail Sales,20261204,0.4%,0.3%,-0.7%,0.1,1,higher,ok
 EZ,Growth,Consumer confidence,Consumer Confidence,20261127,-16.9,-16.9,-17.9,0.0,0,higher,ok
-EZ,Inflation,CPI y/y,CPI,20261201,3.7%,3.8%,4.0%,-0.1,-1,higher,ok
+EZ,Inflation,CPI y/y,CPI,20261217,3.7%,3.7%,4.0%,0.0,0,higher,ok
 EZ,Inflation,PPI y/y,PPI,20261203,13.1%,12.6%,11.2%,0.5,1,higher,ok
 EZ,Inflation,Interest rate,Deposit Facility Rate,20261029,2.50%,2.50%,2.50%,0.0,0,higher,ok
 EZ,Jobs,Employment change,Employment Change,20261207,0.0%,0.1%,0.1%,-0.1,-1,higher,ok
@@ -93,6 +93,6 @@ ZA,Growth,GDP,GDP,20261201,1.1%,,1.0%,,0,higher,no forecast
 ZA,Growth,Manufacturing PMI,S&P Global Manufacturing PMI,20261203,48.8,,49.0,,0,higher,no forecast
 ZA,Growth,Retail sales,Retail Sales,20261209,2.1%,,2.5%,,0,higher,no forecast
 ZA,Inflation,CPI y/y,CPI,20261215,5.4%,,5.2%,,0,higher,no forecast
-ZA,Inflation,PPI y/y,PPI,20261126,8.1%,,6.2%,,0,higher,no forecast
+ZA,Inflation,PPI y/y,PPI,20261217,7.9%,8.2%,8.1%,-0.3,-1,higher,ok
 ZA,Inflation,Interest rate,Interest Rate Decision,20261119,7.25%,7.25%,7.25%,0.0,0,higher,ok
 ZA,Jobs,Unemployment rate,Unemployment Rate,20261110,33.70%,,33.60%,,0,lower,no forecast
