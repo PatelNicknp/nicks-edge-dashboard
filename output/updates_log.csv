@@ -1,25 +1,25 @@
 source,status,latest,note,checked_pt,checked_pt_sort
-Prices (Yahoo Finance),OK,Fri 2026-12-18,,Fri 2026-12-18 04:54 AM PT,202612180454
-COT (CFTC legacy futures),OK,Mon 2026-12-14,,Fri 2026-12-18 04:54 AM PT,202612180454
-Retail sentiment (IG client sentiment),OK,Fri 2026-12-18 04:54 AM PT,45 markets,Fri 2026-12-18 04:54 AM PT,202612180454
-Retail sentiment (Myfxbook community outlook),OK,Fri 2026-12-18 04:54 AM PT,Backup source. Filled 0 of the 1 markets still missing,Fri 2026-12-18 04:54 AM PT,202612180454
-Retail sentiment,OK,Fri 2026-12-18 04:54 AM PT,45 of 46 markets live,Fri 2026-12-18 04:54 AM PT,202612180454
-Options put/call (CBOE),OK,Thu 2026-12-17,,Fri 2026-12-18 04:54 AM PT,202612180454
-Economic calendar actual vs forecast (Nasdaq),CACHED,Thu 2026-12-17,0 days refreshed,Fri 2026-12-18 04:54 AM PT,202612180454
-US 2-year yield,OK,Thu 2026-12-17,FRED DGS2 plus US Treasury yield curve; rule: latest vs 7-day avg,Fri 2026-12-18 04:54 AM PT,202612180454
-Central bank rate forecasts (Trading Economics),OK,Fri 2026-12-18 04:54 AM PT,,Fri 2026-12-18 04:54 AM PT,202612180454
-Calendar this week (Forex Factory feed),OK,Fri 2026-12-18,,Fri 2026-12-18 04:54 AM PT,202612180454
-"Rates, yields and spreads (FRED)",OK,Wed 2026-12-16,"14 of 14 series refreshed from FRED; backup sources added newer days to 4 series (ECB data portal, US Treasury real yield curve, US Treasury yield curve)",Fri 2026-12-18 04:54 AM PT,202612180454
-AI method: EUR 2-year yield,OK,Fri 2026-12-18,"Bundesbank, German 2-year Bund yield",Fri 2026-12-18 04:54 AM PT,202612180454
-AI method: GBP 2-year yield,OK,Fri 2026-12-18,"Trading Economics, UK 2-year gilt (Bank of England has no free daily 2-year file)",Fri 2026-12-18 04:54 AM PT,202612180454
-AI method: AUD 2-year yield,OK,Wed 2026-12-16,"Reserve Bank of Australia, 2-year government bond yield",Fri 2026-12-18 04:54 AM PT,202612180454
-AI method: NZD 2-year yield,CACHED,Thu 2026-12-17,"Trading Economics, NZ 2-year yield (RBNZ blocks automated downloads); Trading Economics: Trading Economics page had no readable yield",Fri 2026-12-18 04:54 AM PT,202612180454
-AI method: USD 2-year yield,OK,Thu 2026-12-17,FRED DGS2,Fri 2026-12-18 04:54 AM PT,202612180454
-AI method: CAD 2-year yield,OK,Wed 2026-12-16,"Bank of Canada, 2-year benchmark bond yield",Fri 2026-12-18 04:54 AM PT,202612180454
-AI method: CHF 2-year yield,OK,Fri 2026-12-18,"Trading Economics, Swiss 2-year yield (SNB daily file is not current)",Fri 2026-12-18 04:54 AM PT,202612180454
-AI method: JPY 2-year yield,OK,Thu 2026-12-17,"Japan Ministry of Finance, 2-year JGB yield",Fri 2026-12-18 04:54 AM PT,202612180454
-AI method: ZAR short-rate proxy,OK,Sun 2026-11-01,"FRED IR3TIB01ZAM156N, South Africa 3-month interbank rate (monthly), proxy; Monthly 3-month rate, last month against the month before. Not a 2-year yield.",Fri 2026-12-18 04:54 AM PT,202612180454
-AI method: VIX,OK,Fri 2026-12-18,Yahoo Finance ^VIX,Fri 2026-12-18 04:54 AM PT,202612180454
-AI method page,OK,Fri 2026-12-18 04:54 AM PT,29 pairs; mood off; 19 neutral (no trade),Fri 2026-12-18 04:54 AM PT,202612180454
-News feed (public RSS),OK,Fri 2026-12-18 04:54 AM PT,81 headlines,Fri 2026-12-18 04:54 AM PT,202612180454
-Score history,OK,Fri 2026-12-18,"422 days, 2025-10-23 to 2026-12-18",Fri 2026-12-18 04:54 AM PT,202612180454
+Prices (Yahoo Finance),OK,Fri 2026-12-18,,Fri 2026-12-18 06:18 AM PT,202612180618
+COT (CFTC legacy futures),OK,Mon 2026-12-14,,Fri 2026-12-18 06:18 AM PT,202612180618
+Retail sentiment (IG client sentiment),OK,Fri 2026-12-18 06:18 AM PT,45 markets,Fri 2026-12-18 06:18 AM PT,202612180618
+Retail sentiment (Myfxbook community outlook),OK,Fri 2026-12-18 06:18 AM PT,Backup source. Filled 0 of the 1 markets still missing,Fri 2026-12-18 06:18 AM PT,202612180618
+Retail sentiment,OK,Fri 2026-12-18 06:18 AM PT,45 of 46 markets live,Fri 2026-12-18 06:18 AM PT,202612180618
+Options put/call (CBOE),OK,Thu 2026-12-17,,Fri 2026-12-18 06:18 AM PT,202612180618
+Economic calendar actual vs forecast (Nasdaq),CACHED,Thu 2026-12-17,0 days refreshed,Fri 2026-12-18 06:18 AM PT,202612180618
+US 2-year yield,OK,Thu 2026-12-17,FRED DGS2 plus US Treasury yield curve; rule: latest vs 7-day avg,Fri 2026-12-18 06:18 AM PT,202612180618
+Central bank rate forecasts (Trading Economics),OK,Fri 2026-12-18 06:18 AM PT,,Fri 2026-12-18 06:18 AM PT,202612180618
+Calendar this week (Forex Factory feed),OK,Fri 2026-12-18,,Fri 2026-12-18 06:18 AM PT,202612180618
+"Rates, yields and spreads (FRED)",OK,Thu 2026-12-17,"14 of 14 series refreshed from FRED; backup sources added newer days to 4 series (New York Fed, US Treasury real yield curve, US Treasury yield curve)",Fri 2026-12-18 06:18 AM PT,202612180618
+AI method: EUR 2-year yield,OK,Fri 2026-12-18,"Bundesbank, German 2-year Bund yield",Fri 2026-12-18 06:18 AM PT,202612180618
+AI method: GBP 2-year yield,OK,Fri 2026-12-18,"Trading Economics, UK 2-year gilt (Bank of England has no free daily 2-year file)",Fri 2026-12-18 06:18 AM PT,202612180618
+AI method: AUD 2-year yield,OK,Wed 2026-12-16,"Reserve Bank of Australia, 2-year government bond yield",Fri 2026-12-18 06:18 AM PT,202612180618
+AI method: NZD 2-year yield,CACHED,Thu 2026-12-17,"Trading Economics, NZ 2-year yield (RBNZ blocks automated downloads); Trading Economics: Trading Economics page had no readable yield",Fri 2026-12-18 06:18 AM PT,202612180618
+AI method: USD 2-year yield,OK,Thu 2026-12-17,FRED DGS2,Fri 2026-12-18 06:18 AM PT,202612180618
+AI method: CAD 2-year yield,OK,Wed 2026-12-16,"Bank of Canada, 2-year benchmark bond yield",Fri 2026-12-18 06:18 AM PT,202612180618
+AI method: CHF 2-year yield,OK,Fri 2026-12-18,"Trading Economics, Swiss 2-year yield (SNB daily file is not current)",Fri 2026-12-18 06:18 AM PT,202612180618
+AI method: JPY 2-year yield,OK,Thu 2026-12-17,"Japan Ministry of Finance, 2-year JGB yield",Fri 2026-12-18 06:18 AM PT,202612180618
+AI method: ZAR short-rate proxy,OK,Sun 2026-11-01,"FRED IR3TIB01ZAM156N, South Africa 3-month interbank rate (monthly), proxy; Monthly 3-month rate, last month against the month before. Not a 2-year yield.",Fri 2026-12-18 06:18 AM PT,202612180618
+AI method: VIX,OK,Fri 2026-12-18,Yahoo Finance ^VIX,Fri 2026-12-18 06:18 AM PT,202612180618
+AI method page,OK,Fri 2026-12-18 06:18 AM PT,29 pairs; mood off; 19 neutral (no trade),Fri 2026-12-18 06:18 AM PT,202612180618
+News feed (public RSS),OK,Fri 2026-12-18 06:18 AM PT,81 headlines,Fri 2026-12-18 06:18 AM PT,202612180618
+Score history,OK,Fri 2026-12-18,"422 days, 2025-10-23 to 2026-12-18",Fri 2026-12-18 06:18 AM PT,202612180618
