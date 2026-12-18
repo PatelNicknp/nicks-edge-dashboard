@@ -1823,7 +1823,7 @@ Bitcoin / Gold ratio,20261214,12.3853
 Bitcoin / Gold ratio,20261215,11.8334
 Bitcoin / Gold ratio,20261216,12.0887
 Bitcoin / Gold ratio,20261217,11.9886
-Bitcoin / Gold ratio,20261218,12.3469
+Bitcoin / Gold ratio,20261218,12.4319
 High yield spread,20231220,3.43
 High yield spread,20231221,3.41
 High yield spread,20231222,3.39
@@ -2608,6 +2608,7 @@ High yield spread,20261211,3.8
 High yield spread,20261214,3.85
 High yield spread,20261215,3.91
 High yield spread,20261216,3.89
+High yield spread,20261217,3.71
 Investment grade spread,20231220,1.06
 Investment grade spread,20231221,1.07
 Investment grade spread,20231222,1.07
@@ -3391,6 +3392,7 @@ Investment grade spread,20261211,0.99
 Investment grade spread,20261214,1.01
 Investment grade spread,20261215,1.03
 Investment grade spread,20261216,1.03
+Investment grade spread,20261217,0.99
 US 10y real yield (TIPS),20231220,1.67
 US 10y real yield (TIPS),20231221,1.7
 US 10y real yield (TIPS),20231222,1.71
