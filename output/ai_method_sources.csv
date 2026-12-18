@@ -5,6 +5,6 @@ AUD,2y,4.465,-0.348,2026-12-16,2026-11-18,"Reserve Bank of Australia, 2-year gov
 NZD,2y,3.86,-0.11,2026-12-17,one month earlier,"Trading Economics, NZ 2-year yield (RBNZ blocks automated downloads)",CACHED,Trading Economics: Trading Economics page had no readable yield
 USD,2y,4.81,0.05,2026-12-17,2026-11-19,FRED DGS2,OK,
 CAD,2y,3.13,-0.17,2026-12-16,2026-11-18,"Bank of Canada, 2-year benchmark bond yield",OK,
-CHF,2y,0.23,-0.08,2026-12-17,one month earlier,"Trading Economics, Swiss 2-year yield (SNB daily file is not current)",OK,
+CHF,2y,0.25,-0.06,2026-12-18,one month earlier,"Trading Economics, Swiss 2-year yield (SNB daily file is not current)",OK,
 JPY,2y,1.865,0.012,2026-12-17,2026-11-19,"Japan Ministry of Finance, 2-year JGB yield",OK,
 ZAR,proxy,7.19,0.1,2026-11-01,2026-10-01,"FRED IR3TIB01ZAM156N, South Africa 3-month interbank rate (monthly), proxy",OK,"Monthly 3-month rate, last month against the month before. Not a 2-year yield."
