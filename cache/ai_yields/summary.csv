@@ -1,10 +1,10 @@
 currency,kind,level,change_4w,as_of,compared_with,source,status,note,fetched
 NZD,2y,3.86,-0.11,2026-12-17,one month earlier,"Trading Economics, NZ 2-year yield (RBNZ blocks automated downloads)",OK,,2026-12-17 16:41
 ZAR,proxy,7.19,0.1,2026-11-01,2026-10-01,"FRED IR3TIB01ZAM156N, South Africa 3-month interbank rate (monthly), proxy",OK,"Monthly 3-month rate, last month against the month before. Not a 2-year yield.",2026-12-18 13:05
-EUR,2y,3.03,-0.05,2026-12-18,2026-11-20,"Bundesbank, German 2-year Bund yield",OK,,2026-12-19 10:43
-GBP,2y,4.67,-0.3,2026-12-18,one month earlier,"Trading Economics, UK 2-year gilt (Bank of England has no free daily 2-year file)",OK,,2026-12-19 10:43
-AUD,2y,4.465,-0.348,2026-12-16,2026-11-18,"Reserve Bank of Australia, 2-year government bond yield",OK,,2026-12-19 10:43
-USD,2y,4.81,0.18,2026-12-18,2026-11-20,FRED DGS2 (cached),OK,,2026-12-19 10:43
-CAD,2y,3.13,-0.17,2026-12-16,2026-11-18,"Bank of Canada, 2-year benchmark bond yield",OK,,2026-12-19 10:43
-CHF,2y,0.23,-0.07,2026-12-18,one month earlier,"Trading Economics, Swiss 2-year yield (SNB daily file is not current)",OK,,2026-12-19 10:43
-JPY,2y,1.865,0.012,2026-12-17,2026-11-19,"Japan Ministry of Finance, 2-year JGB yield",OK,,2026-12-19 10:43
+EUR,2y,3.03,-0.05,2026-12-18,2026-11-20,"Bundesbank, German 2-year Bund yield",OK,,2026-12-19 12:13
+GBP,2y,4.67,-0.3,2026-12-18,one month earlier,"Trading Economics, UK 2-year gilt (Bank of England has no free daily 2-year file)",OK,,2026-12-19 12:13
+AUD,2y,4.465,-0.348,2026-12-16,2026-11-18,"Reserve Bank of Australia, 2-year government bond yield",OK,,2026-12-19 12:13
+USD,2y,4.81,0.18,2026-12-18,2026-11-20,FRED DGS2 (cached),OK,,2026-12-19 12:13
+CAD,2y,3.13,-0.17,2026-12-16,2026-11-18,"Bank of Canada, 2-year benchmark bond yield",OK,,2026-12-19 12:13
+CHF,2y,0.23,-0.07,2026-12-18,one month earlier,"Trading Economics, Swiss 2-year yield (SNB daily file is not current)",OK,,2026-12-19 12:13
+JPY,2y,1.865,0.012,2026-12-17,2026-11-19,"Japan Ministry of Finance, 2-year JGB yield",OK,,2026-12-19 12:13
