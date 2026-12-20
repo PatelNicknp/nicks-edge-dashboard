@@ -1,5 +1,4 @@
 series,date,value
-Bitcoin / Gold ratio,20211221,27.3588
 Bitcoin / Gold ratio,20211222,26.9829
 Bitcoin / Gold ratio,20211223,28.0314
 Bitcoin / Gold ratio,20211224,28.0522
@@ -1823,7 +1822,6 @@ Bitcoin / Gold ratio,20261215,11.8334
 Bitcoin / Gold ratio,20261216,12.0887
 Bitcoin / Gold ratio,20261217,11.9886
 Bitcoin / Gold ratio,20261218,12.4263
-High yield spread,20231221,3.41
 High yield spread,20231222,3.39
 High yield spread,20231226,3.37
 High yield spread,20231227,3.34
@@ -2607,7 +2605,6 @@ High yield spread,20261214,3.85
 High yield spread,20261215,3.91
 High yield spread,20261216,3.89
 High yield spread,20261217,3.71
-Investment grade spread,20231221,1.07
 Investment grade spread,20231222,1.07
 Investment grade spread,20231226,1.06
 Investment grade spread,20231227,1.05
@@ -3390,7 +3387,6 @@ Investment grade spread,20261214,1.01
 Investment grade spread,20261215,1.03
 Investment grade spread,20261216,1.03
 Investment grade spread,20261217,0.99
-US 10y real yield (TIPS),20231221,1.7
 US 10y real yield (TIPS),20231222,1.71
 US 10y real yield (TIPS),20231226,1.71
 US 10y real yield (TIPS),20231227,1.64
@@ -4137,7 +4133,6 @@ US 10y real yield (TIPS),20261215,2.77
 US 10y real yield (TIPS),20261216,2.81
 US 10y real yield (TIPS),20261217,2.86
 US 10y real yield (TIPS),20261218,2.84
-US 10y breakeven inflation,20231221,2.19
 US 10y breakeven inflation,20231222,2.19
 US 10y breakeven inflation,20231226,2.18
 US 10y breakeven inflation,20231227,2.15
