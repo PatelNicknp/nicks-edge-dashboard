@@ -1,8 +1,7 @@
 time_pt,time_pt_sort,currency,impact,event,forecast,previous
-Mon 2026-12-21 03:00 AM PT,202612210300,EUR,Low,German Buba Monthly Report,,
-Mon 2026-12-21 03:00 AM PT,202612210300,GBP,Low,CBI Realized Sales,8,9
 Mon 2026-12-21 07:00 AM PT,202612210700,EUR,Low,Consumer Confidence,-17,-17
 Mon 2026-12-21 04:30 PM PT,202612211630,AUD,Low,Monetary Policy Meeting Minutes,,
+Mon 2026-12-21 09:00 PM PT,202612212100,JPY,Low,BOJ Core CPI y/y,,2.3%
 Mon 2026-12-21 11:00 PM PT,202612212300,GBP,Low,Current Account,-20.1B,-19.9B
 Mon 2026-12-21 11:00 PM PT,202612212300,GBP,Low,Final GDP q/q,0.7%,0.7%
 Mon 2026-12-21 11:00 PM PT,202612212300,GBP,Low,Public Sector Net Borrowing,10.9B,17.0B
