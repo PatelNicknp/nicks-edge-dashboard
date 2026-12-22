@@ -1,10 +1,4 @@
 time_pt,time_pt_sort,currency,impact,event,forecast,previous
-Mon 2026-12-21 09:00 PM PT,202612212100,JPY,Low,BOJ Core CPI y/y,,2.3%
-Mon 2026-12-21 11:00 PM PT,202612212300,GBP,Low,Current Account,-20.1B,-19.9B
-Mon 2026-12-21 11:00 PM PT,202612212300,GBP,Low,Final GDP q/q,0.7%,0.7%
-Mon 2026-12-21 11:00 PM PT,202612212300,GBP,Low,Public Sector Net Borrowing,10.9B,17.0B
-Mon 2026-12-21 11:00 PM PT,202612212300,GBP,Low,Revised Business Investment q/q,0.4%,0.4%
-Mon 2026-12-21 11:02 PM PT,202612212302,CNY,Low,Foreign Direct Investment ytd/y,,-2.4%
 Tue 2026-12-22 05:15 AM PT,202612220515,USD,Low,ADP Weekly Employment Change,,1.3K
 Tue 2026-12-22 05:30 AM PT,202612220530,CAD,Low,NHPI m/m,-0.1%,-0.2%
 Tue 2026-12-22 06:00 AM PT,202612220600,CNY,Low,CB Leading Index m/m,,-0.3%
@@ -13,14 +7,14 @@ Tue 2026-12-22 07:00 AM PT,202612220700,USD,Low,Richmond Manufacturing Index,4,3
 Tue 2026-12-22 01:30 PM PT,202612221330,USD,Low,API Weekly Statistical Bulletin,,
 Tue 2026-12-22 03:50 PM PT,202612221550,JPY,Low,Monetary Policy Meeting Minutes,,
 Wed 2026-12-23 01:00 AM PT,202612230100,CHF,Low,UBS Economic Expectations,,2.3
-Wed 2026-12-23 05:30 AM PT,202612230530,USD,Low,Personal Spending m/m,0.3%,0.3%
+Wed 2026-12-23 05:30 AM PT,202612230530,USD,Low,Personal Income m/m,0.3%,0.7%
 Wed 2026-12-23 05:30 AM PT,202612230530,USD,Low,Durable Goods Orders m/m,-0.5%,0.2%
 Wed 2026-12-23 05:30 AM PT,202612230530,USD,Low,Core Durable Goods Orders m/m,0.4%,0.5%
-Wed 2026-12-23 05:30 AM PT,202612230530,USD,Low,Personal Income m/m,0.3%,0.7%
+Wed 2026-12-23 05:30 AM PT,202612230530,CAD,High,GDP m/m,0.2%,-0.3%
 Wed 2026-12-23 05:30 AM PT,202612230530,USD,High,Final GDP q/q,4.3%,4.3%
 Wed 2026-12-23 05:30 AM PT,202612230530,USD,High,Core PCE Price Index m/m,0.2%,0.3%
+Wed 2026-12-23 05:30 AM PT,202612230530,USD,Low,Personal Spending m/m,0.3%,0.3%
 Wed 2026-12-23 05:30 AM PT,202612230530,USD,Medium,Final GDP Price Index q/q,1.9%,1.9%
-Wed 2026-12-23 05:30 AM PT,202612230530,CAD,High,GDP m/m,0.2%,-0.3%
 Wed 2026-12-23 07:00 AM PT,202612230700,USD,Low,New Home Sales,655K,701K
 Wed 2026-12-23 07:30 AM PT,202612230730,USD,Low,Crude Oil Inventories,,-2.1M
 Wed 2026-12-23 09:00 AM PT,202612230900,USD,Low,Natural Gas Storage,,-55B
@@ -31,8 +25,8 @@ Wed 2026-12-23 11:02 PM PT,202612232302,EUR,Holiday,German Bank Holiday,,
 Thu 2026-12-24 05:30 AM PT,202612240530,USD,Low,Unemployment Claims,190K,181K
 Thu 2026-12-24 12:00 PM PT,202612241200,NZD,Holiday,Bank Holiday,,
 Thu 2026-12-24 01:00 PM PT,202612241300,AUD,Holiday,Bank Holiday,,
-Thu 2026-12-24 03:30 PM PT,202612241530,JPY,Medium,Tokyo Core CPI y/y,3.2%,2.9%
 Thu 2026-12-24 03:30 PM PT,202612241530,JPY,Low,Unemployment Rate,2.4%,2.4%
+Thu 2026-12-24 03:30 PM PT,202612241530,JPY,Medium,Tokyo Core CPI y/y,3.2%,2.9%
 Thu 2026-12-24 09:00 PM PT,202612242100,JPY,Low,Housing Starts y/y,0.5%,-10.0%
 Thu 2026-12-24 11:00 PM PT,202612242300,CHF,Holiday,Bank Holiday,,
 Thu 2026-12-24 11:01 PM PT,202612242301,EUR,Holiday,French Bank Holiday,,
