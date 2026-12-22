@@ -1,6 +1,7 @@
 time_pt,time_pt_sort,currency,impact,event,forecast,previous
 Tue 2026-12-22 01:30 PM PT,202612221330,USD,Low,API Weekly Statistical Bulletin,,
 Tue 2026-12-22 03:50 PM PT,202612221550,JPY,Low,Monetary Policy Meeting Minutes,,
+Tue 2026-12-22 11:00 PM PT,202612222300,EUR,Low,German Import Prices m/m,-0.4%,1.8%
 Tue 2026-12-22 11:02 PM PT,202612222302,CNY,Low,Foreign Direct Investment ytd/y,,-2.4%
 Wed 2026-12-23 01:00 AM PT,202612230100,CHF,Low,UBS Economic Expectations,,2.3
 Wed 2026-12-23 05:30 AM PT,202612230530,CAD,High,GDP m/m,0.2%,-0.3%
@@ -8,12 +9,12 @@ Wed 2026-12-23 05:30 AM PT,202612230530,USD,High,Core PCE Price Index m/m,0.2%,0
 Wed 2026-12-23 05:30 AM PT,202612230530,USD,High,Final GDP q/q,4.3%,4.3%
 Wed 2026-12-23 05:30 AM PT,202612230530,USD,Medium,Final GDP Price Index q/q,1.9%,1.9%
 Wed 2026-12-23 05:30 AM PT,202612230530,USD,Low,Core Durable Goods Orders m/m,0.4%,0.5%
-Wed 2026-12-23 05:30 AM PT,202612230530,USD,Low,Durable Goods Orders m/m,-0.5%,0.2%
+Wed 2026-12-23 05:30 AM PT,202612230530,USD,Low,Durable Goods Orders m/m,-0.7%,0.2%
 Wed 2026-12-23 05:30 AM PT,202612230530,USD,Low,Personal Income m/m,0.3%,0.7%
 Wed 2026-12-23 05:30 AM PT,202612230530,USD,Low,Personal Spending m/m,0.3%,0.3%
 Wed 2026-12-23 07:00 AM PT,202612230700,USD,Low,New Home Sales,655K,701K
-Wed 2026-12-23 07:30 AM PT,202612230730,USD,Low,Crude Oil Inventories,,-2.1M
-Wed 2026-12-23 09:00 AM PT,202612230900,USD,Low,Natural Gas Storage,,-55B
+Wed 2026-12-23 07:30 AM PT,202612230730,USD,Low,Crude Oil Inventories,-0.9M,-2.1M
+Wed 2026-12-23 09:00 AM PT,202612230900,USD,Low,Natural Gas Storage,-100B,-55B
 Wed 2026-12-23 10:30 AM PT,202612231030,CAD,Low,BOC Summary of Deliberations,,
 Wed 2026-12-23 03:50 PM PT,202612231550,JPY,Low,SPPI y/y,4.0%,4.2%
 Wed 2026-12-23 05:05 PM PT,202612231705,JPY,High,BOJ Gov Ueda Speaks,,
