@@ -1,9 +1,4 @@
 time_pt,time_pt_sort,currency,impact,event,forecast,previous
-Tue 2026-12-22 05:15 AM PT,202612220515,USD,Low,ADP Weekly Employment Change,,1.3K
-Tue 2026-12-22 05:30 AM PT,202612220530,CAD,Low,NHPI m/m,-0.1%,-0.2%
-Tue 2026-12-22 06:00 AM PT,202612220600,CNY,Low,CB Leading Index m/m,,-0.3%
-Tue 2026-12-22 07:00 AM PT,202612220700,USD,Medium,CB Consumer Confidence,101.6,103.3
-Tue 2026-12-22 07:00 AM PT,202612220700,USD,Low,Richmond Manufacturing Index,4,3
 Tue 2026-12-22 01:30 PM PT,202612221330,USD,Low,API Weekly Statistical Bulletin,,
 Tue 2026-12-22 03:50 PM PT,202612221550,JPY,Low,Monetary Policy Meeting Minutes,,
 Tue 2026-12-22 11:02 PM PT,202612222302,CNY,Low,Foreign Direct Investment ytd/y,,-2.4%
@@ -26,8 +21,8 @@ Wed 2026-12-23 11:02 PM PT,202612232302,EUR,Holiday,German Bank Holiday,,
 Thu 2026-12-24 05:30 AM PT,202612240530,USD,Low,Unemployment Claims,190K,181K
 Thu 2026-12-24 12:00 PM PT,202612241200,NZD,Holiday,Bank Holiday,,
 Thu 2026-12-24 01:00 PM PT,202612241300,AUD,Holiday,Bank Holiday,,
-Thu 2026-12-24 03:30 PM PT,202612241530,JPY,Low,Unemployment Rate,2.4%,2.4%
 Thu 2026-12-24 03:30 PM PT,202612241530,JPY,Medium,Tokyo Core CPI y/y,3.2%,2.9%
+Thu 2026-12-24 03:30 PM PT,202612241530,JPY,Low,Unemployment Rate,2.4%,2.4%
 Thu 2026-12-24 09:00 PM PT,202612242100,JPY,Low,Housing Starts y/y,0.5%,-10.0%
 Thu 2026-12-24 11:00 PM PT,202612242300,CHF,Holiday,Bank Holiday,,
 Thu 2026-12-24 11:01 PM PT,202612242301,EUR,Holiday,French Bank Holiday,,
