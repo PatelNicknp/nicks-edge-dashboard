@@ -1,10 +1,10 @@
 key,value
 risk_mood,Risk-on
-risk_detail,VIX 15.7 (-34% in 5 days); S&P 500 above its 50-day average (7378 vs 7285); high-yield credit spread 3.58% (-0.14 in about 4 weeks)
+risk_detail,VIX 15.6 (-24% in 5 days); S&P 500 above its 50-day average (7378 vs 7285); high-yield credit spread 3.58% (-0.14 in about 4 weeks)
 risk_votes,"vix +1, spx +1, credit +0"
 yield_band_pct,0.05
 cot_report,2026-12-21
-rate_forecast_checked,2026-12-23 23:55
+rate_forecast_checked,2026-12-24 02:09
 prices_as_of,2026-12-24
 switch_policy,true
 switch_yield_gap,true
