@@ -1,0 +1,476 @@
+{
+  "ratios": [
+    {
+      "name": "TOTAL PUT/CALL RATIO",
+      "value": "0.61"
+    },
+    {
+      "name": "INDEX PUT/CALL RATIO",
+      "value": "0.74"
+    },
+    {
+      "name": "EXCHANGE TRADED PRODUCTS PUT/CALL RATIO",
+      "value": "0.58"
+    },
+    {
+      "name": "EQUITY PUT/CALL RATIO",
+      "value": "0.44"
+    },
+    {
+      "name": "CBOE VOLATILITY INDEX (VIX) PUT/CALL RATIO",
+      "value": "0.38"
+    },
+    {
+      "name": "SPX + SPXW + SPXO PUT/CALL RATIO",
+      "value": "0.82"
+    },
+    {
+      "name": "XSP PUT/CALL RATIO",
+      "value": "0.73"
+    },
+    {
+      "name": "KPI BINARY OPTIONS PUT/CALL RATIO",
+      "value": "1.06"
+    },
+    {
+      "name": "OEX PUT/CALL RATIO",
+      "value": "0.80"
+    },
+    {
+      "name": "MRUT PUT/CALL RATIO",
+      "value": "9.67"
+    },
+    {
+      "name": "MXEA PUT/CALL RATIO",
+      "value": "0.00"
+    },
+    {
+      "name": "MXEF PUT/CALL RATIO",
+      "value": "0.00"
+    },
+    {
+      "name": "MXACW PUT/CALL RATIO",
+      "value": "0.00"
+    },
+    {
+      "name": "MXWLD PUT/CALL RATIO",
+      "value": "0.00"
+    },
+    {
+      "name": "MXUSA PUT/CALL RATIO",
+      "value": "0.00"
+    },
+    {
+      "name": "CBTX PUT/CALL RATIO",
+      "value": "6.00"
+    },
+    {
+      "name": "MBTX PUT/CALL RATIO",
+      "value": "28.50"
+    },
+    {
+      "name": "SPEQX PUT/CALL RATIO",
+      "value": "0.00"
+    },
+    {
+      "name": "SPEQW PUT/CALL RATIO",
+      "value": "0.00"
+    },
+    {
+      "name": "MGTN PUT/CALL RATIO",
+      "value": "1.50"
+    },
+    {
+      "name": "MGTNW PUT/CALL RATIO",
+      "value": "0.03"
+    },
+    {
+      "name": "DJX PUT/CALL RATIO",
+      "value": "11.00"
+    },
+    {
+      "name": "DJXW PUT/CALL RATIO",
+      "value": "0.50"
+    },
+    {
+      "name": "XSPBX PUT/CALL RATIO",
+      "value": "0.00"
+    },
+    {
+      "name": "XSPBW PUT/CALL RATIO",
+      "value": "0.43"
+    },
+    {
+      "name": "MRTBX PUT/CALL RATIO",
+      "value": "0.00"
+    },
+    {
+      "name": "MRTBW PUT/CALL RATIO",
+      "value": "0.00"
+    }
+  ],
+  "SUM OF ALL PRODUCTS": [
+    {
+      "name": "VOLUME",
+      "call": 5585591,
+      "put": 3412085,
+      "total": 8997676
+    },
+    {
+      "name": "OPEN INTEREST",
+      "call": 372595522,
+      "put": 271918257,
+      "total": 644513779
+    }
+  ],
+  "INDEX OPTIONS": [
+    {
+      "name": "VOLUME",
+      "call": 2446691,
+      "put": 1822211,
+      "total": 4268902
+    },
+    {
+      "name": "OPEN INTEREST",
+      "call": 19066223,
+      "put": 19014743,
+      "total": 38080966
+    }
+  ],
+  "EXCHANGE TRADED PRODUCTS": [
+    {
+      "name": "VOLUME",
+      "call": 1388836,
+      "put": 806594,
+      "total": 2195430
+    },
+    {
+      "name": "OPEN INTEREST",
+      "call": 88011604,
+      "put": 88767712,
+      "total": 176779316
+    }
+  ],
+  "EQUITY OPTIONS": [
+    {
+      "name": "VOLUME",
+      "call": 1741844,
+      "put": 774601,
+      "total": 2516445
+    },
+    {
+      "name": "OPEN INTEREST",
+      "call": 265346010,
+      "put": 164021664,
+      "total": 429367674
+    }
+  ],
+  "CBOE VOLATILITY INDEX (VIX)": [
+    {
+      "name": "VOLUME",
+      "call": 402110,
+      "put": 151187,
+      "total": 553297
+    },
+    {
+      "name": "OPEN INTEREST",
+      "call": 6695929,
+      "put": 2719233,
+      "total": 9415162
+    }
+  ],
+  "SPX + SPXW + SPXO": [
+    {
+      "name": "VOLUME",
+      "call": 1872598,
+      "put": 1531629,
+      "total": 3404227
+    },
+    {
+      "name": "OPEN INTEREST",
+      "call": 9408253,
+      "put": 12900502,
+      "total": 22308755
+    }
+  ],
+  "OEX": [
+    {
+      "name": "VOLUME",
+      "call": 5,
+      "put": 4,
+      "total": 9
+    },
+    {
+      "name": "OPEN INTEREST",
+      "call": 12,
+      "put": 10,
+      "total": 22
+    }
+  ],
+  "MRUT": [
+    {
+      "name": "VOLUME",
+      "call": 3,
+      "put": 29,
+      "total": 32
+    },
+    {
+      "name": "OPEN INTEREST",
+      "call": 222,
+      "put": 521,
+      "total": 743
+    }
+  ],
+  "MXEA": [
+    {
+      "name": "VOLUME",
+      "call": 0,
+      "put": 0,
+      "total": 0
+    },
+    {
+      "name": "OPEN INTEREST",
+      "call": 0,
+      "put": 0,
+      "total": 0
+    }
+  ],
+  "MXEF": [
+    {
+      "name": "VOLUME",
+      "call": 0,
+      "put": 0,
+      "total": 0
+    },
+    {
+      "name": "OPEN INTEREST",
+      "call": 4444,
+      "put": 7871,
+      "total": 12315
+    }
+  ],
+  "MXACW": [
+    {
+      "name": "VOLUME",
+      "call": 0,
+      "put": 0,
+      "total": 0
+    },
+    {
+      "name": "OPEN INTEREST",
+      "call": 0,
+      "put": 0,
+      "total": 0
+    }
+  ],
+  "MXWLD": [
+    {
+      "name": "VOLUME",
+      "call": 0,
+      "put": 0,
+      "total": 0
+    },
+    {
+      "name": "OPEN INTEREST",
+      "call": 0,
+      "put": 0,
+      "total": 0
+    }
+  ],
+  "MXUSA": [
+    {
+      "name": "VOLUME",
+      "call": 0,
+      "put": 0,
+      "total": 0
+    },
+    {
+      "name": "OPEN INTEREST",
+      "call": 0,
+      "put": 0,
+      "total": 0
+    }
+  ],
+  "CBTX": [
+    {
+      "name": "VOLUME",
+      "call": 3,
+      "put": 18,
+      "total": 21
+    },
+    {
+      "name": "OPEN INTEREST",
+      "call": 11102,
+      "put": 7211,
+      "total": 18313
+    }
+  ],
+  "MBTX": [
+    {
+      "name": "VOLUME",
+      "call": 2,
+      "put": 57,
+      "total": 59
+    },
+    {
+      "name": "OPEN INTEREST",
+      "call": 14,
+      "put": 95,
+      "total": 109
+    }
+  ],
+  "SPEQX": [
+    {
+      "name": "VOLUME",
+      "call": 0,
+      "put": 0,
+      "total": 0
+    },
+    {
+      "name": "OPEN INTEREST",
+      "call": 0,
+      "put": 0,
+      "total": 0
+    }
+  ],
+  "SPEQW": [
+    {
+      "name": "VOLUME",
+      "call": 3,
+      "put": 0,
+      "total": 3
+    },
+    {
+      "name": "OPEN INTEREST",
+      "call": 0,
+      "put": 3,
+      "total": 3
+    }
+  ],
+  "MGTN": [
+    {
+      "name": "VOLUME",
+      "call": 4,
+      "put": 6,
+      "total": 10
+    },
+    {
+      "name": "OPEN INTEREST",
+      "call": 192,
+      "put": 121,
+      "total": 313
+    }
+  ],
+  "MGTNW": [
+    {
+      "name": "VOLUME",
+      "call": 1137,
+      "put": 32,
+      "total": 1169
+    },
+    {
+      "name": "OPEN INTEREST",
+      "call": 1481,
+      "put": 511,
+      "total": 1992
+    }
+  ],
+  "DJX": [
+    {
+      "name": "VOLUME",
+      "call": 6,
+      "put": 66,
+      "total": 72
+    },
+    {
+      "name": "OPEN INTEREST",
+      "call": 18318,
+      "put": 18877,
+      "total": 37195
+    }
+  ],
+  "DJXW": [
+    {
+      "name": "VOLUME",
+      "call": 30,
+      "put": 15,
+      "total": 45
+    },
+    {
+      "name": "OPEN INTEREST",
+      "call": 1633,
+      "put": 457,
+      "total": 2090
+    }
+  ],
+  "XSPBX": [
+    {
+      "name": "VOLUME",
+      "call": 0,
+      "put": 0,
+      "total": 0
+    },
+    {
+      "name": "OPEN INTEREST",
+      "call": 0,
+      "put": 0,
+      "total": 0
+    }
+  ],
+  "XSPBW": [
+    {
+      "name": "VOLUME",
+      "call": 115,
+      "put": 50,
+      "total": 165
+    },
+    {
+      "name": "OPEN INTEREST",
+      "call": 21,
+      "put": 37,
+      "total": 58
+    }
+  ],
+  "MRTBX": [
+    {
+      "name": "VOLUME",
+      "call": 0,
+      "put": 0,
+      "total": 0
+    },
+    {
+      "name": "OPEN INTEREST",
+      "call": 0,
+      "put": 0,
+      "total": 0
+    }
+  ],
+  "MRTBW": [
+    {
+      "name": "VOLUME",
+      "call": 0,
+      "put": 0,
+      "total": 0
+    },
+    {
+      "name": "OPEN INTEREST",
+      "call": 0,
+      "put": 0,
+      "total": 0
+    }
+  ],
+  "KPI BINARY OPTIONS": [
+    {
+      "name": "VOLUME",
+      "call": 8220,
+      "put": 8679,
+      "total": 16899
+    },
+    {
+      "name": "OPEN INTEREST",
+      "call": 171685,
+      "put": 114138,
+      "total": 285823
+    }
+  ]
+}
