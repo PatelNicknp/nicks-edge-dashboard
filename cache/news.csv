@@ -9,6 +9,7 @@ Federal Reserve,2026-12-09 11:00,Federal Reserve issues FOMC statement,https://w
 Federal Reserve,2026-12-09 11:00,Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting,https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm
 Federal Reserve,2026-12-04 13:30,Federal Reserve Board announces approval of application by First Bancorp,https://www.federalreserve.gov/newsevents/pressreleases/orders20261204a.htm
 Federal Reserve,2026-12-01 13:00,"Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow® Service, the Federal Reserve’s instant payments infrastructure",https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm
+Bank of England,2026-12-29 01:52,Minutes of the Standards Advisory Panel - November 2026,https://www.bankofengland.co.uk/minutes/2026/november/standards-advisory-panel-november-2026
 Bank of England,2026-12-23 06:00,Minutes of the Meeting of the Court of Directors held on 22 October 2026,https://www.bankofengland.co.uk/minutes/2026/december/court-minutes-22-october-2026
 Bank of England,2026-12-22 01:10,Bank of England statement: Persia International Bank Plc,https://www.bankofengland.co.uk/news/2026/december/bank-of-england-statement-persia-international-bank-plc
 Bank of England,2026-12-21 04:38,Minutes of the Money Market Committee meeting - December 2026,https://www.bankofengland.co.uk/minutes/2026/money-markets-committee-minutes-december-2026
@@ -18,7 +19,6 @@ Bank of England,2026-12-17 04:00,Bank Rate maintained at 4% - December 2026 Mone
 Bank of England,2026-12-17 04:00,Exchange of letters between the Governor and the Chancellor regarding CPI Inflation - December 2026,https://www.bankofengland.co.uk/letter/2026/cpi-inflation-december-2026
 Bank of England,2026-12-17 04:00,Monetary Policy Committee dates for 2028,https://www.bankofengland.co.uk/news/2026/december/mpc-dates-for-2028
 Bank of England,2026-12-16 06:30,Index-linked Treasury Stock,https://www.bankofengland.co.uk/news/2026/december/index-linked-treasury-stock-dec-2026
-Bank of England,2026-12-16 02:00,Announcement of the publication of the Governor's interview transcript,https://www.bankofengland.co.uk/news/2026/december/statement-announcing-governors-interview
 Bank of Canada,2026-12-09 01:47,Bank of Canada raises the policy rate by 25 basis points to 2¾%,https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/
 Bank of Canada,2026-12-01 02:00,Bank of Canada announces finalists for the twelfth annual Governor’s Challenge,https://www.bankofcanada.ca/2026/12/bank-canada-announces-finalists-twelfth-annual-governors-challenge/
 Bank of Canada,2026-11-16 02:00,Bank of Canada Governor Tiff Macklem to step down in June 2027,https://www.bankofcanada.ca/2026/11/bank-of-canada-governor-tiff-macklem-to-step-down-in-june-2027/
@@ -50,16 +50,16 @@ Bank of Japan,2026-12-23 15:50,Services Producer Price Index (Nov.),http://www.b
 Bank of Japan,2026-12-22 15:50,"Minutes of the Monetary Policy Meeting on October 29 and 30, 2026",http://www.boj.or.jp/en/mopo/mpmsche_minu/minu_2026/g261030.pdf
 Bank of Japan,2026-12-22 15:50,Results of BIS International Locational Banking Statistics and International Consolidated Banking Statistics in Japan,http://www.boj.or.jp/en/statistics/bis/ibs/index.htm
 Bank of Japan,2026-12-22 00:00,Japanese Government Bonds Held by the Bank of Japan,http://www.boj.or.jp/en/statistics/boj/other/mei/release/2026/mei261218.xlsx
-Investing.com Forex,2026-12-28 23:45,Asia FX: Yen holds near five-month low as dollar firms amid geopolitical tensions,https://www.investing.com/news/forex-news/asia-fx-yen-nears-intervention-threshold-as-cuba-strikes-bolster-dollar-demand-5105733
-Investing.com Forex,2026-12-28 22:30,"Dollar holds firm after US strikes on Cuba, yen near 5-month low",https://www.investing.com/news/forex-news/dollar-stands-strong-as-strikes-on-cuba-lift-safehaven-demand-yen-lingers-5105642
+Investing.com Forex,2026-12-29 05:08,"Treasury yields jump to multi-week highs as haven demand fades, inflation worries",https://www.investing.com/news/forex-news/euro-yields-edge-higher-toward-1month-peaks-as-cuba-risks-fades-5105816
+Investing.com Forex,2026-12-29 04:36,Dollar pauses after rally as investors take Cuba strike in stride,https://www.investing.com/news/forex-news/dollar-stands-strong-as-strikes-on-cuba-lift-safehaven-demand-yen-lingers-5105642
+Investing.com Forex,2026-12-29 02:34,Sterling today: Pound inches up as Fed outlook and global tensions cap gains,https://www.investing.com/news/forex-news/sterling-today-pound-inches-up-as-fed-outlook-and-global-tensions-cap-gains-5105836
+Investing.com Forex,2026-12-29 02:20,Dollar holds firm as Cuba strike and chip dispute rattle markets,https://www.investing.com/news/forex-news/asia-fx-yen-nears-intervention-threshold-as-cuba-strikes-bolster-dollar-demand-5105733
 Investing.com Forex,2026-12-28 14:17,Dollar rises as chip curbs and US strike on Cuba hit risk appetite,https://www.investing.com/news/forex-news/asia-fx-yen-hits-5month-low-as-boj-flags-inflation-risks-from-currency-weakness-5104237
 Investing.com Forex,2026-12-27 18:21,Yen briefly hits 5-month low after BOJ policy signals,https://www.investing.com/news/forex-news/yen-briefly-hits-5month-low-after-boj-policy-signals-5104233
 Investing.com Forex,2026-12-25 23:33,Citi’s 2027 USD/JPY forecast: Key rate drivers and currency targets,https://www.investing.com/news/forex-news/citis-2027-usdjpy-forecast-key-rate-drivers-and-currency-targets-5104134
 Investing.com Forex,2026-12-25 00:07,Chinese yuan weakens as U.S. chip restrictions spur trade war fears,https://www.investing.com/news/forex-news/chinese-yuan-weakens-as-us-chip-restrictions-spur-trade-war-fears-5104072
 Investing.com Forex,2026-12-24 14:26,"Dollar eases as China trade truce lifts yuan, inflation limits losses",https://www.investing.com/news/forex-news/asian-currencies-gain-as-dollar-retreats-after-us-inflation-data-won-yuan-lead-5103658
 Investing.com Forex,2026-12-24 08:20,Loonie steady as growth worries and firm US dollar restrain gains on Christmas Eve,https://www.investing.com/news/forex-news/loonie-steady-as-growth-worries-and-firm-us-dollar-restrain-gains-on-christmas-eve-5103966
-Investing.com Forex,2026-12-24 05:32,RBI sells net $23.8B in forex market in October,https://www.investing.com/news/forex-news/rbi-sells-net-238b-in-forex-market-in-october-93CH-5103862
-Investing.com Forex,2026-12-24 05:14,U.S. yields hover above 5% after hitting two-week highs on sticky inflation fears,https://www.investing.com/news/forex-news/us-yields-hover-above-5-after-hitting-twoweek-highs-on-sticky-inflation-fears-5103843
 CNBC Markets,2026-12-28 09:31,From AI bets to oil shocks: Turbulent 2026 in six charts,https://www.cnbc.com/2026/12/28/2026-markets-in-six-charts-sp-500-nvidia-oil-and-the-fed.html
 CNBC Markets,2026-12-28 06:33,"The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates",https://www.cnbc.com/2026/12/28/trump-fed-rates-inflation-warsh.html
 CNBC Markets,2026-12-24 08:34,"Weaponized AI makes cybersecurity my top play in 2027, says early Airbnb investor Rick Heitzmann",https://www.cnbc.com/2026/12/24/ai-thats-weaponized-makes-cybersecurity-2027s-top-play-heitzmann-.html
@@ -70,13 +70,13 @@ CNBC Markets,2026-12-18 20:28,U.S. soldier convicted of wire fraud in Polymarket
 CNBC Markets,2026-12-18 14:43,Prediction market odds of Lutnick leaving Commerce fall after Senate hearing,https://www.cnbc.com/2026/12/18/howard-lutnick-kalshi-odds-senate-hearing.html
 CNBC Markets,2026-12-18 09:11,The Fed is rethinking how it signals interest rates. What could replace the ‘dot plot’?,https://www.cnbc.com/2026/12/18/fed-dot-plot-interest-rate-projections-2027.html
 CNBC Markets,2026-12-18 11:54,New York Fed President Williams says AI-driven inflation likely will require higher interest rates,https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html
+BBC Business,2026-12-29 05:21,Discount retailer Poundstretcher on brink of administration,https://www.bbc.co.uk/news/articles/cq999y8ezkxxo?at_medium=RSS&at_campaign=rss
 BBC Business,2026-12-28 01:25,'I'm not a size 10!' - Your rights to return Christmas presents,https://www.bbc.co.uk/news/articles/cj5y1z6kzzxro?at_medium=RSS&at_campaign=rss
 BBC Business,2026-12-28 00:29,Trump says he will not sign bill that puts tight limits on AI chip exports,https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss
 BBC Business,2026-12-27 19:37,Singapore becomes first country to charge Megaspeed in Nvidia chip scandal,https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss
 BBC Business,2026-12-27 11:16,Rail passengers in parts of UK urged not to travel due to disruption and 'extremely busy' services,https://www.bbc.co.uk/news/articles/c3qjjvvqk0zqo?at_medium=RSS&at_campaign=rss
 BBC Business,2026-12-26 10:08,Boxing Day sales footfall down 11% year on year,https://www.bbc.co.uk/news/articles/cvy00939y8ydo?at_medium=RSS&at_campaign=rss
-BBC Business,2026-12-26 01:50,Keep the labels and sell it straight away - how to make money from unwanted Christmas presents,https://www.bbc.co.uk/news/articles/c35y19vlx8vpo?at_medium=RSS&at_campaign=rss
 BBC Business,2026-12-27 08:09,Historic Paris BHV department store closes after 170 years,https://www.bbc.co.uk/news/articles/c60rrq5gnxpro?at_medium=RSS&at_campaign=rss
+BBC Business,2026-12-26 01:50,Keep the labels and sell it straight away - how to make money from unwanted Christmas presents,https://www.bbc.co.uk/news/articles/c35y19vlx8vpo?at_medium=RSS&at_campaign=rss
 BBC Business,2026-12-27 00:03,Record rush to court before no-fault evictions ended,https://www.bbc.co.uk/news/articles/cqvg2y8lz9pdo?at_medium=RSS&at_campaign=rss
 BBC Business,2026-12-24 07:28,Tobacco giant Imperial Brands set to leave UK stock market in £30bn takeover,https://www.bbc.co.uk/news/articles/crpddvjpyx50o?at_medium=RSS&at_campaign=rss
-BBC Business,2026-12-24 11:16,Demand for cash jumps in Canada after cyber-attack warning,https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss
