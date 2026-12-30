@@ -1823,7 +1823,7 @@ Bitcoin / Gold ratio,20261226,13.5184
 Bitcoin / Gold ratio,20261227,13.5018
 Bitcoin / Gold ratio,20261228,13.5897
 Bitcoin / Gold ratio,20261229,13.4765
-Bitcoin / Gold ratio,20261230,13.7059
+Bitcoin / Gold ratio,20261230,13.6928
 High yield spread,20240102,3.54
 High yield spread,20240103,3.71
 High yield spread,20240104,3.69
@@ -4138,6 +4138,7 @@ US 10y real yield (TIPS),20261223,2.86
 US 10y real yield (TIPS),20261224,2.87
 US 10y real yield (TIPS),20261228,2.87
 US 10y real yield (TIPS),20261229,2.89
+US 10y real yield (TIPS),20261230,2.9
 US 10y breakeven inflation,20240102,2.21
 US 10y breakeven inflation,20240103,2.2
 US 10y breakeven inflation,20240104,2.22
@@ -4885,3 +4886,4 @@ US 10y breakeven inflation,20261223,2.17
 US 10y breakeven inflation,20261224,2.17
 US 10y breakeven inflation,20261228,2.17
 US 10y breakeven inflation,20261229,2.18
+US 10y breakeven inflation,20261230,2.16

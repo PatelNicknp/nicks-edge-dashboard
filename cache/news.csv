@@ -1,4 +1,5 @@
 source,published_pt,headline,link
+Federal Reserve,2026-12-30 11:00,"Minutes of the Federal Open Market Committee, December 8-9, 2026",https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm
 Federal Reserve,2026-12-29 11:00,Agencies release annual asset-size thresholds under Community Reinvestment Act regulations,https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261229a.htm
 Federal Reserve,2026-12-21 13:00,"Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect",https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261221a.htm
 Federal Reserve,2026-12-17 12:30,Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the economy,https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261217a.htm
@@ -8,7 +9,6 @@ Federal Reserve,2026-12-11 08:00,"Federal Reserve Board issues enforcement actio
 Federal Reserve,2026-12-10 08:45,Agencies issue final rules to modernize the regulatory capital framework and maintain the strength of the banking system,https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261210a.htm
 Federal Reserve,2026-12-09 11:00,Federal Reserve issues FOMC statement,https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm
 Federal Reserve,2026-12-09 11:00,Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting,https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm
-Federal Reserve,2026-12-04 13:30,Federal Reserve Board announces approval of application by First Bancorp,https://www.federalreserve.gov/newsevents/pressreleases/orders20261204a.htm
 Bank of England,2026-12-29 01:52,Minutes of the Standards Advisory Panel - November 2026,https://www.bankofengland.co.uk/minutes/2026/november/standards-advisory-panel-november-2026
 Bank of England,2026-12-23 06:00,Minutes of the Meeting of the Court of Directors held on 22 October 2026,https://www.bankofengland.co.uk/minutes/2026/december/court-minutes-22-october-2026
 Bank of England,2026-12-22 01:10,Bank of England statement: Persia International Bank Plc,https://www.bankofengland.co.uk/news/2026/december/bank-of-england-statement-persia-international-bank-plc
@@ -50,8 +50,8 @@ Bank of Japan,2026-12-23 15:50,Services Producer Price Index (Nov.),http://www.b
 Bank of Japan,2026-12-22 15:50,"Minutes of the Monetary Policy Meeting on October 29 and 30, 2026",http://www.boj.or.jp/en/mopo/mpmsche_minu/minu_2026/g261030.pdf
 Bank of Japan,2026-12-22 15:50,Results of BIS International Locational Banking Statistics and International Consolidated Banking Statistics in Japan,http://www.boj.or.jp/en/statistics/bis/ibs/index.htm
 Bank of Japan,2026-12-22 00:00,Japanese Government Bonds Held by the Bank of Japan,http://www.boj.or.jp/en/statistics/boj/other/mei/release/2026/mei261218.xlsx
+Investing.com Forex,2026-12-30 11:19,Dollar holds near 22-month high as Fed minutes show more rate hikes likely,https://www.investing.com/news/forex-news/asian-fx-yen-nears-intervention-levels-as-dollar-heads-for-decadebest-year-5107083
 Investing.com Forex,2026-12-30 06:20,Treasury yields rise for second day as investors brace for Fed minutes,https://www.investing.com/news/forex-news/euro-yields-hover-near-1month-highs-capping-inflationscarred-2026-5107181
-Investing.com Forex,2026-12-30 02:53,"Dollar hovers near 22-month high before minutes, on track for decade-best year",https://www.investing.com/news/forex-news/asian-fx-yen-nears-intervention-levels-as-dollar-heads-for-decadebest-year-5107083
 Investing.com Forex,2026-12-30 02:32,Sterling today: Pound hits 52-week low as dollar rallies on Fed hike bets,https://www.investing.com/news/forex-news/sterling-today-pound-hits-52week-low-as-dollar-rallies-on-fed-hike-bets-5107186
 Investing.com Forex,2026-12-29 14:11,Dollar holds firm as Cuba strike and chip dispute rattle markets,https://www.investing.com/news/forex-news/asia-fx-yen-nears-intervention-threshold-as-cuba-strikes-bolster-dollar-demand-5105733
 Investing.com Forex,2026-12-29 11:36,Dollar reaches 22-month high as Fed minutes loom,https://www.investing.com/news/forex-news/dollar-stands-strong-as-strikes-on-cuba-lift-safehaven-demand-yen-lingers-5105642
@@ -60,6 +60,8 @@ Investing.com Forex,2026-12-29 02:34,Sterling today: Pound inches up as Fed outl
 Investing.com Forex,2026-12-28 14:17,Dollar rises as chip curbs and US strike on Cuba hit risk appetite,https://www.investing.com/news/forex-news/asia-fx-yen-hits-5month-low-as-boj-flags-inflation-risks-from-currency-weakness-5104237
 Investing.com Forex,2026-12-27 18:21,Yen briefly hits 5-month low after BOJ policy signals,https://www.investing.com/news/forex-news/yen-briefly-hits-5month-low-after-boj-policy-signals-5104233
 Investing.com Forex,2026-12-25 23:33,Citi’s 2027 USD/JPY forecast: Key rate drivers and currency targets,https://www.investing.com/news/forex-news/citis-2027-usdjpy-forecast-key-rate-drivers-and-currency-targets-5104134
+CNBC Markets,2026-12-30 11:47,Prediction market traders are split on rate outlook for 2027,https://www.cnbc.com/2026/12/30/prediction-market-traders-are-split-on-rate-outlook-for-2027.html
+CNBC Markets,2026-12-30 11:43,"Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show",https://www.cnbc.com/2026/12/30/fed-officials-see-more-rate-hikes-ahead-with-some-open-to-bigger-moves-minutes-show.html
 CNBC Markets,2026-12-29 06:51,2026 was a pivotal year for prediction markets. What awaits them in 2027,https://www.cnbc.com/2026/12/29/what-2027-has-in-store-for-prediction-markets.html
 CNBC Markets,2026-12-28 09:31,From AI bets to oil shocks: Turbulent 2026 in six charts,https://www.cnbc.com/2026/12/28/2026-markets-in-six-charts-sp-500-nvidia-oil-and-the-fed.html
 CNBC Markets,2026-12-28 06:33,"The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates",https://www.cnbc.com/2026/12/28/trump-fed-rates-inflation-warsh.html
@@ -68,8 +70,6 @@ CNBC Markets,2026-12-21 21:53,"The price of risk: Insurers' 2027 outlook amid hu
 CNBC Markets,2026-12-22 07:27,Christmas tree indicator points to cautious consumer spending,https://www.cnbc.com/2026/12/21/christmas-tree-sales-holiday-spending-2026.html
 CNBC Markets,2026-12-21 13:05,Capital One to buy Cars.com for about $993 million,https://www.cnbc.com/2026/12/21/capital-one-cars-dot-com-acquisition.html
 CNBC Markets,2026-12-18 20:28,U.S. soldier convicted of wire fraud in Polymarket bets case over Maduro raid,https://www.cnbc.com/2026/12/18/polymarket-maduro-raid-gannon-van-dyke-wire-fraud-verdict.html
-CNBC Markets,2026-12-18 14:43,Prediction market odds of Lutnick leaving Commerce fall after Senate hearing,https://www.cnbc.com/2026/12/18/howard-lutnick-kalshi-odds-senate-hearing.html
-CNBC Markets,2026-12-18 09:11,The Fed is rethinking how it signals interest rates. What could replace the ‘dot plot’?,https://www.cnbc.com/2026/12/18/fed-dot-plot-interest-rate-projections-2027.html
 BBC Business,2026-12-30 08:27,Boss of Gucci owner apologises after saying they 'milk' big spenders like cows,https://www.bbc.co.uk/news/articles/c68jj04n48meo?at_medium=RSS&at_campaign=rss
 BBC Business,2026-12-30 07:32,Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio,https://www.bbc.co.uk/news/articles/c6877pgrel7jo?at_medium=RSS&at_campaign=rss
 BBC Business,2026-12-30 02:47,Google says cutting-edge AI code stolen in Christmas hack,https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss
