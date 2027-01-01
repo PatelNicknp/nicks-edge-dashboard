@@ -1,8 +1,3 @@
 time_pt,time_pt_sort,currency,impact,event,forecast,previous
-Thu 2026-12-31 11:00 PM PT,202612312300,CHF,Holiday,Bank Holiday,,
-Thu 2026-12-31 11:01 PM PT,202612312301,EUR,Holiday,French Bank Holiday,,
-Thu 2026-12-31 11:02 PM PT,202612312302,EUR,Holiday,German Bank Holiday,,
-Thu 2026-12-31 11:03 PM PT,202612312303,EUR,Holiday,Italian Bank Holiday,,
-Fri 2027-01-01 12:00 AM PT,202701010000,GBP,Holiday,Bank Holiday,,
 Fri 2027-01-01 05:00 AM PT,202701010500,CAD,Holiday,Bank Holiday,,
 Fri 2027-01-01 05:00 AM PT,202701010500,USD,Holiday,Bank Holiday,,
